@@ -1,9 +1,7 @@
 # Данные
 
-Датасеты лежат на Яндекс.Диске: 6 архивов, 2.44 ГБ.
+Датасеты лежат на Яндекс.Диске: 6 архивов.
 <https://disk.360.yandex.ru/d/BOVcwc0hyw5wcQ>
-
-Распаковать по таблице:
 
 | Архив | Что это | Размер | Куда распаковать | Реальное или синтетика |
 |---|---|---:|---|---|
@@ -41,7 +39,7 @@ git clone https://github.com/BABABUSOLA/lightweight-privacy-preserving-ai-uav-at
 git clone https://github.com/chickenbestlover/RNN-Time-series-Anomaly-Detection RNN-Time-series-Anomaly-Detection
 ```
 
-Распаковать архивы и запустить общий конвейер:
+общий конвейер:
 
 ```
 python scripts/run_mydata_pipeline.py
