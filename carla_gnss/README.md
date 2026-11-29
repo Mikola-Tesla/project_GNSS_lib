@@ -96,8 +96,13 @@ LiDAR odometry: KISS-ICP. See `code/` for the full collection + labelling pipeli
 
 ## Code and trained monitor
 
-`code/` holds the full pipeline (also on GitHub: https://github.com/hussain-azmat/carla-gnss-spoofing) and `models/`
-holds the trained GRU monitor (`gru_monitor_v11.pt`) with its train-only feature normalization. Result tables for the paper are in the GitHub repository.
+`code/` and `code/docs/` are the author's own files, taken from
+<https://github.com/hussain-azmat/carla-gnss-spoofing> unchanged; MIT licence, see
+`LICENSE`. `models/` holds the trained GRU monitor (`gru_monitor_v11.pt`) with its
+train-only feature normalization. Result tables for the paper are in the author's
+repository.
+
+The only local additions are in `scripts/` (thin wrappers) and `results_mine/` (our run).
 
 ## Our run
 
