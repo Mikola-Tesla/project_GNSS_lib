@@ -1,0 +1,17 @@
+# Подсчёт языков на GitHub.
+# Данные, результаты прогонов и отчёты не считаем кодом: в статистике
+# должен остаться только код прогона (Python и shell-скрипты).
+
+*.csv   linguist-documentation
+*.json  linguist-documentation
+*.jsonl linguist-documentation
+*.txt   linguist-documentation
+*.npz   linguist-documentation
+*.pt    linguist-documentation
+*.parquet linguist-documentation
+
+reports/                 linguist-documentation
+my_data/                 linguist-documentation
+ho_lln/mydata_run/       linguist-documentation
+carla_gnss/results_mine/ linguist-documentation
+mini_results/            linguist-documentation
