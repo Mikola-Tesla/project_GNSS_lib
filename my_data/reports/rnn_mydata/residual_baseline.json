@@ -1,0 +1,7 @@
+{
+  "resample": 10,
+  "window": 10,
+  "q99_residual": 0.09273061810393501,
+  "train_flights": 26,
+  "holdout_flights": 6
+}

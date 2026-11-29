@@ -1,0 +1,709 @@
+{
+  "dataset_results": {
+    "dataset1": {
+      "key": "dataset1",
+      "role": "main_development_mixed",
+      "path": "ho_lln\\mydata_run\\data\\raw\\AV-GPS-Dataset-1.csv",
+      "rows": 62042,
+      "columns": 47,
+      "duplicate_rows": 0,
+      "total_missing_cells": 40570,
+      "rows_with_missing": 33476,
+      "label_column": "Data Type",
+      "label_counts": {
+        "0": 46287,
+        "1": 15755
+      },
+      "label_percentages": {
+        "0": 74.6059,
+        "1": 25.3941
+      },
+      "has_ekf_detector": false,
+      "ekf_unique_values": [],
+      "shortcut_columns_present": [
+        "Clock Date",
+        "Clock Time",
+        "GPS MGRS",
+        "GPS HDOP",
+        "GPS VDOP",
+        "Satellite Count",
+        "Satellite Locks",
+        "Throttle (%)",
+        "Longitudinal Vibration",
+        "Lateral Vibration",
+        "Vertical Vibration",
+        "Distance To Home (m)",
+        "Travelled Distance (m)",
+        "Mission Index",
+        "Distance To GCS (m)"
+      ],
+      "shortcut_columns_missing": [
+        "X-Track Error",
+        "EKF Detector"
+      ],
+      "core_gnss_columns_present": [
+        "GPS Latitude",
+        "GPS Longitude"
+      ],
+      "core_motion_columns_present": [
+        "Velocity (m/s)",
+        "Heading (deg)",
+        "Yaw (deg)",
+        "Yaw Rate (deg/s)",
+        "Steering Angle (deg)"
+      ],
+      "missing_by_column_top": {
+        "Distance To GCS (m)": 25042,
+        "Heading To Next WP (deg)": 14865,
+        "Heading To Home (deg)": 641,
+        "Clock Time": 8,
+        "Clock Date": 8,
+        "Distance To Home (m)": 6
+      },
+      "dtypes": {
+        "raw_row_index": "int64",
+        "source_key": "str",
+        "source_file": "str",
+        "Roll (deg)": "float64",
+        "Pitch (deg)": "float64",
+        "Heading (deg)": "int64",
+        "Yaw (deg)": "int64",
+        "Yaw Rate (deg/s)": "int64",
+        "Velocity (m/s)": "float64",
+        "Steering Angle (deg)": "float64",
+        "Relative Altitude (m)": "float64",
+        "Altitude AMSL (m)": "float64",
+        "Altitude Tuning": "float64",
+        "Altitude Tuning Setpoint": "float64",
+        "X-Track Error (m)": "float64",
+        "Travelled Distance (m)": "float64",
+        "Run Time": "str",
+        "Distance To Home (m)": "float64",
+        "Mission Index": "int64",
+        "Heading To Next WP (deg)": "float64",
+        "Heading To Home (deg)": "float64",
+        "Distance To GCS (m)": "float64",
+        "Throttle (%)": "int64",
+        "Hobbs": "str",
+        "Clock Time": "str",
+        "Clock Date": "str",
+        "GPS Latitude": "float64",
+        "GPS Longitude": "float64",
+        "GPS MGRS": "str",
+        "GPS HDOP": "float64",
+        "GPS VDOP": "float64",
+        "GPS Course": "float64",
+        "Satellite Locks": "int64",
+        "Satellite Count": "int64",
+        "Longitudinal Position (m)": "float64",
+        "Lateral Position (m)": "float64",
+        "Vertical Position (m)": "float64",
+        "Longitudinal Velocity (m/s)": "float64",
+        "Absolute Longitudinal Velocity (m/s)": "float64",
+        "Lateral Velocity (m/s)": "float64",
+        "Absolute Lateral Velocity (m/s)": "float64",
+        "Vertical Velocity (m/s)": "float64",
+        "Temperature (F)": "float64",
+        "Longitudinal Vibration": "float64",
+        "Lateral Vibration": "float64",
+        "Vertical Vibration": "float64",
+        "Data Type": "int64"
+      }
+    },
+    "dataset1_normal": {
+      "key": "dataset1_normal",
+      "role": "normal_reference_not_independent",
+      "path": "ho_lln\\mydata_run\\data\\raw\\AV-GPS-Dataset-1-Normal-Data.csv",
+      "rows": 46287,
+      "columns": 47,
+      "duplicate_rows": 0,
+      "total_missing_cells": 20468,
+      "rows_with_missing": 17721,
+      "label_column": "Data Type",
+      "label_counts": {
+        "0": 46287
+      },
+      "label_percentages": {
+        "0": 100.0
+      },
+      "has_ekf_detector": false,
+      "ekf_unique_values": [],
+      "shortcut_columns_present": [
+        "Clock Date",
+        "Clock Time",
+        "GPS MGRS",
+        "GPS HDOP",
+        "GPS VDOP",
+        "Satellite Count",
+        "Satellite Locks",
+        "Throttle (%)",
+        "Longitudinal Vibration",
+        "Lateral Vibration",
+        "Vertical Vibration",
+        "Distance To Home (m)",
+        "Travelled Distance (m)",
+        "Mission Index",
+        "Distance To GCS (m)"
+      ],
+      "shortcut_columns_missing": [
+        "X-Track Error",
+        "EKF Detector"
+      ],
+      "core_gnss_columns_present": [
+        "GPS Latitude",
+        "GPS Longitude"
+      ],
+      "core_motion_columns_present": [
+        "Velocity (m/s)",
+        "Heading (deg)",
+        "Yaw (deg)",
+        "Yaw Rate (deg/s)",
+        "Steering Angle (deg)"
+      ],
+      "missing_by_column_top": {
+        "Heading To Next WP (deg)": 10708,
+        "Distance To GCS (m)": 9287,
+        "Heading To Home (deg)": 451,
+        "Clock Time": 8,
+        "Clock Date": 8,
+        "Distance To Home (m)": 6
+      },
+      "dtypes": {
+        "raw_row_index": "int64",
+        "source_key": "str",
+        "source_file": "str",
+        "Roll (deg)": "float64",
+        "Pitch (deg)": "float64",
+        "Heading (deg)": "int64",
+        "Yaw (deg)": "int64",
+        "Yaw Rate (deg/s)": "int64",
+        "Velocity (m/s)": "float64",
+        "Steering Angle (deg)": "float64",
+        "Relative Altitude (m)": "float64",
+        "Altitude AMSL (m)": "float64",
+        "Altitude Tuning": "float64",
+        "Altitude Tuning Setpoint": "float64",
+        "X-Track Error (m)": "float64",
+        "Travelled Distance (m)": "float64",
+        "Run Time": "str",
+        "Distance To Home (m)": "float64",
+        "Mission Index": "int64",
+        "Heading To Next WP (deg)": "float64",
+        "Heading To Home (deg)": "float64",
+        "Distance To GCS (m)": "float64",
+        "Throttle (%)": "int64",
+        "Hobbs": "str",
+        "Clock Time": "str",
+        "Clock Date": "str",
+        "GPS Latitude": "float64",
+        "GPS Longitude": "float64",
+        "GPS MGRS": "str",
+        "GPS HDOP": "float64",
+        "GPS VDOP": "float64",
+        "GPS Course": "float64",
+        "Satellite Locks": "int64",
+        "Satellite Count": "int64",
+        "Longitudinal Position (m)": "float64",
+        "Lateral Position (m)": "float64",
+        "Vertical Position (m)": "float64",
+        "Longitudinal Velocity (m/s)": "float64",
+        "Absolute Longitudinal Velocity (m/s)": "float64",
+        "Lateral Velocity (m/s)": "float64",
+        "Absolute Lateral Velocity (m/s)": "float64",
+        "Vertical Velocity (m/s)": "float64",
+        "Temperature (F)": "float64",
+        "Longitudinal Vibration": "float64",
+        "Lateral Vibration": "float64",
+        "Vertical Vibration": "float64",
+        "Data Type": "int64"
+      }
+    },
+    "dataset2": {
+      "key": "dataset2",
+      "role": "external_source_shift_test",
+      "path": "ho_lln\\mydata_run\\data\\raw\\AV-GPS-Dataset-2.csv",
+      "rows": 505287,
+      "columns": 24,
+      "duplicate_rows": 0,
+      "total_missing_cells": 505399,
+      "rows_with_missing": 505287,
+      "label_column": "Data Type",
+      "label_counts": {
+        "0": 301170,
+        "1": 204117
+      },
+      "label_percentages": {
+        "0": 59.6037,
+        "1": 40.3963
+      },
+      "has_ekf_detector": false,
+      "ekf_unique_values": [],
+      "shortcut_columns_present": [
+        "Clock Date",
+        "Clock Time",
+        "GPS HDOP",
+        "GPS VDOP",
+        "Satellite Count"
+      ],
+      "shortcut_columns_missing": [
+        "GPS MGRS",
+        "Satellite Locks",
+        "Throttle (%)",
+        "Longitudinal Vibration",
+        "Lateral Vibration",
+        "Vertical Vibration",
+        "Distance To Home (m)",
+        "Travelled Distance (m)",
+        "X-Track Error",
+        "Mission Index",
+        "Distance To GCS (m)",
+        "EKF Detector"
+      ],
+      "core_gnss_columns_present": [
+        "GPS Latitude",
+        "GPS Longitude"
+      ],
+      "core_motion_columns_present": [
+        "Velocity (m/s)",
+        "Heading (deg)",
+        "Yaw (deg)",
+        "Yaw Rate (deg/s)",
+        "Steering Angle (deg)"
+      ],
+      "missing_by_column_top": {
+        "Steering Angle (deg)": 505287,
+        "Yaw Rate (deg/s)": 112
+      },
+      "dtypes": {
+        "raw_row_index": "int64",
+        "source_key": "str",
+        "source_file": "str",
+        "Roll (deg)": "float64",
+        "Pitch (deg)": "float64",
+        "Heading (deg)": "float64",
+        "Yaw (deg)": "float64",
+        "Yaw Rate (deg/s)": "float64",
+        "Velocity (m/s)": "float64",
+        "Steering Angle (deg)": "float64",
+        "Relative Altitude (m)": "float64",
+        "Altitude AMSL (m)": "float64",
+        "Run Time": "str",
+        "Hobbs": "float64",
+        "Clock Time": "str",
+        "Clock Date": "str",
+        "GPS Latitude": "float64",
+        "GPS Longitude": "float64",
+        "GPS HDOP": "float64",
+        "GPS VDOP": "float64",
+        "Satellite Count": "float64",
+        "Longitudinal Velocity (m/s)": "float64",
+        "Lateral Velocity (m/s)": "float64",
+        "Data Type": "int64"
+      }
+    },
+    "dataset3": {
+      "key": "dataset3",
+      "role": "online_case_study_with_ekf",
+      "path": "ho_lln\\mydata_run\\data\\raw\\AV-GPS-Dataset-3.csv",
+      "rows": 636,
+      "columns": 48,
+      "duplicate_rows": 0,
+      "total_missing_cells": 747,
+      "rows_with_missing": 636,
+      "label_column": "Data Type",
+      "label_counts": {
+        "1": 405,
+        "0": 231
+      },
+      "label_percentages": {
+        "1": 63.6792,
+        "0": 36.3208
+      },
+      "has_ekf_detector": true,
+      "ekf_unique_values": [
+        "0",
+        "1"
+      ],
+      "shortcut_columns_present": [
+        "Clock Date",
+        "Clock Time",
+        "GPS MGRS",
+        "GPS HDOP",
+        "GPS VDOP",
+        "Satellite Count",
+        "Satellite Locks",
+        "Throttle (%)",
+        "Longitudinal Vibration",
+        "Lateral Vibration",
+        "Vertical Vibration",
+        "Distance To Home (m)",
+        "Travelled Distance (m)",
+        "Mission Index",
+        "Distance To GCS (m)",
+        "EKF Detector"
+      ],
+      "shortcut_columns_missing": [
+        "X-Track Error"
+      ],
+      "core_gnss_columns_present": [
+        "GPS Latitude",
+        "GPS Longitude"
+      ],
+      "core_motion_columns_present": [
+        "Velocity (m/s)",
+        "Heading (deg)",
+        "Yaw (deg)",
+        "Yaw Rate (deg/s)",
+        "Steering Angle (deg)"
+      ],
+      "missing_by_column_top": {
+        "Distance To GCS (m)": 636,
+        "Heading To Next WP (deg)": 107,
+        "Distance To Home (m)": 1,
+        "Heading To Home (deg)": 1,
+        "Clock Time": 1,
+        "Clock Date": 1
+      },
+      "dtypes": {
+        "raw_row_index": "int64",
+        "source_key": "str",
+        "source_file": "str",
+        "Roll (deg)": "float64",
+        "Pitch (deg)": "float64",
+        "Heading (deg)": "int64",
+        "Yaw (deg)": "int64",
+        "Yaw Rate (deg/s)": "int64",
+        "Velocity (m/s)": "float64",
+        "Steering Angle (deg)": "float64",
+        "Relative Altitude (m)": "float64",
+        "Altitude AMSL (m)": "float64",
+        "Altitude Tuning": "float64",
+        "Altitude Tuning Setpoint": "float64",
+        "X-Track Error (m)": "float64",
+        "Travelled Distance (m)": "float64",
+        "Run Time": "str",
+        "Distance To Home (m)": "float64",
+        "Mission Index": "int64",
+        "Heading To Next WP (deg)": "float64",
+        "Heading To Home (deg)": "float64",
+        "Distance To GCS (m)": "float64",
+        "Throttle (%)": "int64",
+        "Hobbs": "str",
+        "Clock Time": "str",
+        "Clock Date": "str",
+        "GPS Latitude": "float64",
+        "GPS Longitude": "float64",
+        "GPS MGRS": "str",
+        "GPS HDOP": "float64",
+        "GPS VDOP": "float64",
+        "GPS Course": "float64",
+        "Satellite Locks": "int64",
+        "Satellite Count": "int64",
+        "Longitudinal Position (m)": "float64",
+        "Lateral Position (m)": "float64",
+        "Vertical Position (m)": "float64",
+        "Longitudinal Velocity (m/s)": "float64",
+        "Absolute Longitudinal Velocity (m/s)": "float64",
+        "Lateral Velocity (m/s)": "float64",
+        "Absolute Lateral Velocity (m/s)": "float64",
+        "Vertical Velocity (m/s)": "float64",
+        "Temperature (F)": "float64",
+        "Longitudinal Vibration": "float64",
+        "Lateral Vibration": "float64",
+        "Vertical Vibration": "float64",
+        "Data Type": "int64",
+        "EKF Detector": "int64"
+      }
+    }
+  },
+  "schema_consistency": {
+    "reference_key": "dataset1",
+    "reference_column_count_excluding_metadata_and_ekf": 45,
+    "all_common_schema_excluding_ekf": false,
+    "mismatches": {
+      "dataset2": {
+        "missing_vs_reference": [
+          "Absolute Lateral Velocity (m/s)",
+          "Absolute Longitudinal Velocity (m/s)",
+          "Altitude Tuning",
+          "Altitude Tuning Setpoint",
+          "Distance To GCS (m)",
+          "Distance To Home (m)",
+          "GPS Course",
+          "GPS MGRS",
+          "Heading To Home (deg)",
+          "Heading To Next WP (deg)",
+          "Lateral Position (m)",
+          "Lateral Vibration",
+          "Longitudinal Position (m)",
+          "Longitudinal Vibration",
+          "Mission Index",
+          "Satellite Locks",
+          "Temperature (F)",
+          "Throttle (%)",
+          "Travelled Distance (m)",
+          "Vertical Position (m)",
+          "Vertical Velocity (m/s)",
+          "Vertical Vibration",
+          "X-Track Error (m)"
+        ],
+        "extra_vs_reference": []
+      }
+    }
+  },
+  "ekf_detector_check": {
+    "all_ok": true,
+    "ekf_column": "EKF Detector",
+    "per_dataset": {
+      "dataset1": {
+        "expected_has_ekf_detector": false,
+        "actual_has_ekf_detector": false,
+        "ok": true
+      },
+      "dataset1_normal": {
+        "expected_has_ekf_detector": false,
+        "actual_has_ekf_detector": false,
+        "ok": true
+      },
+      "dataset2": {
+        "expected_has_ekf_detector": false,
+        "actual_has_ekf_detector": false,
+        "ok": true
+      },
+      "dataset3": {
+        "expected_has_ekf_detector": true,
+        "actual_has_ekf_detector": true,
+        "ok": true
+      }
+    }
+  },
+  "shortcut_column_check": {
+    "note": "Shortcut-prone columns are inspected here only. They must not be used as direct model inputs later.",
+    "shortcut_columns": [
+      "Clock Date",
+      "Clock Time",
+      "GPS MGRS",
+      "GPS HDOP",
+      "GPS VDOP",
+      "Satellite Count",
+      "Satellite Locks",
+      "Throttle (%)",
+      "Longitudinal Vibration",
+      "Lateral Vibration",
+      "Vertical Vibration",
+      "Distance To Home (m)",
+      "Travelled Distance (m)",
+      "X-Track Error",
+      "Mission Index",
+      "Distance To GCS (m)",
+      "EKF Detector"
+    ],
+    "per_dataset": {
+      "dataset1": {
+        "present": [
+          "Clock Date",
+          "Clock Time",
+          "GPS MGRS",
+          "GPS HDOP",
+          "GPS VDOP",
+          "Satellite Count",
+          "Satellite Locks",
+          "Throttle (%)",
+          "Longitudinal Vibration",
+          "Lateral Vibration",
+          "Vertical Vibration",
+          "Distance To Home (m)",
+          "Travelled Distance (m)",
+          "Mission Index",
+          "Distance To GCS (m)"
+        ],
+        "missing": [
+          "X-Track Error",
+          "EKF Detector"
+        ],
+        "present_count": 15,
+        "missing_count": 2
+      },
+      "dataset1_normal": {
+        "present": [
+          "Clock Date",
+          "Clock Time",
+          "GPS MGRS",
+          "GPS HDOP",
+          "GPS VDOP",
+          "Satellite Count",
+          "Satellite Locks",
+          "Throttle (%)",
+          "Longitudinal Vibration",
+          "Lateral Vibration",
+          "Vertical Vibration",
+          "Distance To Home (m)",
+          "Travelled Distance (m)",
+          "Mission Index",
+          "Distance To GCS (m)"
+        ],
+        "missing": [
+          "X-Track Error",
+          "EKF Detector"
+        ],
+        "present_count": 15,
+        "missing_count": 2
+      },
+      "dataset2": {
+        "present": [
+          "Clock Date",
+          "Clock Time",
+          "GPS HDOP",
+          "GPS VDOP",
+          "Satellite Count"
+        ],
+        "missing": [
+          "GPS MGRS",
+          "Satellite Locks",
+          "Throttle (%)",
+          "Longitudinal Vibration",
+          "Lateral Vibration",
+          "Vertical Vibration",
+          "Distance To Home (m)",
+          "Travelled Distance (m)",
+          "X-Track Error",
+          "Mission Index",
+          "Distance To GCS (m)",
+          "EKF Detector"
+        ],
+        "present_count": 5,
+        "missing_count": 12
+      },
+      "dataset3": {
+        "present": [
+          "Clock Date",
+          "Clock Time",
+          "GPS MGRS",
+          "GPS HDOP",
+          "GPS VDOP",
+          "Satellite Count",
+          "Satellite Locks",
+          "Throttle (%)",
+          "Longitudinal Vibration",
+          "Lateral Vibration",
+          "Vertical Vibration",
+          "Distance To Home (m)",
+          "Travelled Distance (m)",
+          "Mission Index",
+          "Distance To GCS (m)",
+          "EKF Detector"
+        ],
+        "missing": [
+          "X-Track Error"
+        ],
+        "present_count": 16,
+        "missing_count": 1
+      }
+    }
+  },
+  "core_column_check": {
+    "all_ok": true,
+    "core_gnss_columns": [
+      "GPS Latitude",
+      "GPS Longitude"
+    ],
+    "core_motion_columns": [
+      "Velocity (m/s)",
+      "Heading (deg)",
+      "Yaw (deg)",
+      "Yaw Rate (deg/s)",
+      "Steering Angle (deg)"
+    ],
+    "per_dataset": {
+      "dataset1": {
+        "required": [
+          "GPS Latitude",
+          "GPS Longitude",
+          "Velocity (m/s)",
+          "Heading (deg)",
+          "Yaw (deg)",
+          "Yaw Rate (deg/s)",
+          "Steering Angle (deg)"
+        ],
+        "present": [
+          "GPS Latitude",
+          "GPS Longitude",
+          "Velocity (m/s)",
+          "Heading (deg)",
+          "Yaw (deg)",
+          "Yaw Rate (deg/s)",
+          "Steering Angle (deg)"
+        ],
+        "missing": [],
+        "ok": true
+      },
+      "dataset1_normal": {
+        "required": [
+          "GPS Latitude",
+          "GPS Longitude",
+          "Velocity (m/s)",
+          "Heading (deg)",
+          "Yaw (deg)",
+          "Yaw Rate (deg/s)",
+          "Steering Angle (deg)"
+        ],
+        "present": [
+          "GPS Latitude",
+          "GPS Longitude",
+          "Velocity (m/s)",
+          "Heading (deg)",
+          "Yaw (deg)",
+          "Yaw Rate (deg/s)",
+          "Steering Angle (deg)"
+        ],
+        "missing": [],
+        "ok": true
+      },
+      "dataset2": {
+        "required": [
+          "GPS Latitude",
+          "GPS Longitude",
+          "Velocity (m/s)",
+          "Heading (deg)",
+          "Yaw (deg)",
+          "Yaw Rate (deg/s)",
+          "Steering Angle (deg)"
+        ],
+        "present": [
+          "GPS Latitude",
+          "GPS Longitude",
+          "Velocity (m/s)",
+          "Heading (deg)",
+          "Yaw (deg)",
+          "Yaw Rate (deg/s)",
+          "Steering Angle (deg)"
+        ],
+        "missing": [],
+        "ok": true
+      },
+      "dataset3": {
+        "required": [
+          "GPS Latitude",
+          "GPS Longitude",
+          "Velocity (m/s)",
+          "Heading (deg)",
+          "Yaw (deg)",
+          "Yaw Rate (deg/s)",
+          "Steering Angle (deg)"
+        ],
+        "present": [
+          "GPS Latitude",
+          "GPS Longitude",
+          "Velocity (m/s)",
+          "Heading (deg)",
+          "Yaw (deg)",
+          "Yaw Rate (deg/s)",
+          "Steering Angle (deg)"
+        ],
+        "missing": [],
+        "ok": true
+      }
+    }
+  },
+  "final_step2_status": "WARNING_CHECK_REPORT"
+}

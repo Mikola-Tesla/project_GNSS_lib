@@ -1,0 +1,132 @@
+{
+  "_комментарий": "Карта колонок: слева каноническое имя AV-GPS, справа ваша колонка. Пустое значение = колонки нет, будет восстановлена или пропущена.",
+  "flight_id": "filename",
+
+  "time": {
+    "column": null,
+    "unit": "auto",
+    "_unit_options": "auto | s | ms | us | ns | iso | hhmmss"
+  },
+
+  "label": {
+    "column": null,
+    "_note": "0 = норма, 1 = атака. Если метки нет, оставьте null: все строки получат 0 и будет помечено как unlabelled.",
+    "attack_values": [1, "1", "attack", "spoof", "true", "True"],
+    "normal_values": [0, "0", "normal", "nominal", "false", "False"]
+  },
+
+  "columns": {
+    "GPS Latitude": null,
+    "GPS Longitude": null,
+    "Altitude AMSL (m)": null,
+    "Relative Altitude (m)": null,
+    "Velocity (m/s)": null,
+    "Heading (deg)": null,
+    "Yaw (deg)": null,
+    "Yaw Rate (deg/s)": null,
+    "Steering Angle (deg)": null,
+    "Roll (deg)": null,
+    "Pitch (deg)": null,
+    "Longitudinal Velocity (m/s)": null,
+    "Lateral Velocity (m/s)": null,
+    "Vertical Velocity (m/s)": null,
+    "GPS HDOP": null,
+    "GPS VDOP": null,
+    "Satellite Count": null,
+    "Satellite Locks": null,
+    "Throttle (%)": null,
+    "Distance To Home (m)": null,
+    "Travelled Distance (m)": null,
+    "X-Track Error": null,
+    "Mission Index": null,
+    "Temperature (F)": null,
+    "Longitudinal Vibration": null,
+    "Lateral Vibration": null,
+    "Vertical Vibration": null
+  },
+
+  "units": {
+    "_комментарий": "Множитель к значению перед записью. Например, если скорость в км/ч, поставьте 0.277778.",
+    "GPS Latitude": 1.0,
+    "GPS Longitude": 1.0,
+    "Altitude AMSL (m)": 1.0,
+    "Relative Altitude (m)": 1.0,
+    "Velocity (m/s)": 1.0,
+    "Heading (deg)": 1.0,
+    "Yaw (deg)": 1.0
+  },
+
+  "gps_quality": {
+    "_комментарий": "Как определить, что фикс валиден. Если колонок нет, все строки считаются валидными.",
+    "fix_column": null,
+    "fix_min": 3,
+    "satellites_column": null,
+    "satellites_min": 5,
+    "hdop_column": null,
+    "hdop_max": 5.0,
+    "eph_column": null
+  },
+
+  "channels": {
+    "_комментарий": "Необязательный блок для uav_gnss_triage: поля, которых нет в AV-GPS. Чем больше заполнено, тем меньше признаков окажется пустыми. Без них конвертер всё равно соберёт окна, но missing_frac будет высоким.",
+    "_источник": "Имена слева это каналы, которые читает window_features() из uav_gnss_triage/src/sih_features.py.",
+
+    "eN": null,
+    "eE": null,
+    "eD": null,
+    "_ekf_note": "eN/eE/eD это локальная оценка положения от EKF в метрах по осям север/восток/вниз. Если у вас NED или ENU с другими знаками, знаки важны: ось D смотрит вниз.",
+
+    "evN": null,
+    "evE": null,
+    "evD": null,
+    "_ekf_vel_note": "скорости EKF в тех же осях, м/с",
+
+    "ax": null,
+    "ay": null,
+    "az": null,
+    "_imu_note": "акселерометр, м/с2, в осях корпуса. Вместе с кватернионом даёт признаки acc_horiz_rms и dv_gps_imu_vecdiff.",
+
+    "gx": null,
+    "gy": null,
+    "gz": null,
+    "_gyro_note": "гироскоп, рад/с. Нужна хотя бы одна ось: считается норма и её разброс (gyro_std_mean).",
+
+    "mx": null,
+    "my": null,
+    "mz": null,
+    "_mag_note": "магнитометр в одних единицах на все оси. Даёт mag_norm_std и mag_norm_mean (признаки отказа магнитометра).",
+
+    "baroAlt": null,
+    "_baro_note": "высота по барометру в метрах. Даёт gps_baro_dz_rms и baro_std: сравнение с ГНСС ловит подмену высоты.",
+
+    "magRaw": null,
+    "baroRaw": null,
+    "_raw_note": "необязательно: модуль сырого магнитного поля и сырое давление, если они есть отдельными колонками. Дают mag_raw_std и baro_raw_std.",
+
+    "rx_eph": null,
+    "rx_sats": null,
+    "rx_fix": null,
+    "rx_jam": null,
+    "rx_noise": null,
+    "rx_svar": null,
+    "_rx_note": "самоотчёт приёмника: оценка горизонтальной ошибки, число спутников, тип фикса, индикатор глушения, уровень шума, дисперсия. Эти колонки не попадают в признаки детектора напрямую, но нужны E3 и E6.",
+
+    "inn_gpsHpos0": null,
+    "inn_gpsHpos1": null,
+    "inn_gpsVpos": null,
+    "inn_gpsHvel0": null,
+    "inn_gpsHvel1": null,
+    "inn_gpsVvel": null,
+    "inn_baroVpos": null,
+    "inn_heading": null,
+    "tr_gpsHpos0": null,
+    "tr_gpsHpos1": null,
+    "tr_gpsVpos": null,
+    "tr_gpsHvel0": null,
+    "tr_gpsHvel1": null,
+    "tr_gpsVvel": null,
+    "tr_baroVpos": null,
+    "tr_heading": null,
+    "_inn_note": "невязки (estimator_innovations) и тестовые отношения (estimator_innovation_test_ratios) EKF. Имена фиксированы: gpsHpos0, gpsHpos1, gpsVpos, gpsHvel0, gpsHvel1, gpsVvel, baroVpos, heading, mag0, mag1, mag2 с префиксом inn_ или tr_. Любой такой ключ подхватывается автоматически."
+  }
+}

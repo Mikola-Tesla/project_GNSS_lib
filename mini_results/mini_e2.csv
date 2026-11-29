@@ -1,0 +1,4 @@
+held_out_subtype,n,fine_acc,mean_conf,pred_dist
+drift_coherent,3,0.0,0.6002946116573767,"{""nominal"": 3}"
+drift_incoherent,3,0.0,0.9792309169587577,"{""gps_degrade"": 3}"
+jump,3,0.0,0.4984118695486537,"{""nominal"": 3}"

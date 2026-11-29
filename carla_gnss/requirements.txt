@@ -1,0 +1,28 @@
+# Окружение, на котором выполнен протокол испытаний carla-gnss-spoofing.
+# Python 3.14.3, Windows 11, CPU (GPU не использовалась).
+#
+# В авторской поставке файла нет: ни requirements.txt, ни environment.yml,
+# ни pyproject.toml. Версии ниже подобраны по фактически работающему стенду,
+# а не по README (README перечисляет пакеты без версий).
+#
+# Установка CPU-сборки torch:
+#   pip install torch==2.13.0 --index-url https://download.pytorch.org/whl/cpu
+#   pip install -r requirements.txt
+
+numpy==2.4.6
+pandas==3.0.3
+pyarrow==26.0.0
+scipy==1.17.1
+scikit-learn==1.8.0
+torch==2.13.0
+matplotlib==3.10.8
+tabulate==0.10.0
+tqdm==4.67.3
+
+# Примечания по совместимости:
+# 1. numpy 2.x удалил np.trapz, а metrics_detect.pr_auc его использует.
+#    Без правки кода расчёт PR-AUC падает с AttributeError; в испытаниях
+#    подмена на np.trapezoid выполнена обёрткой run_with_shim.py.
+# 2. tabulate требуется detectability.py для записи SUMMARY.md,
+#    в README не указан; без него скрипт падает после расчёта метрик.
+# 3. pyarrow отсутствовал в исходном окружении, но нужен для parquet.

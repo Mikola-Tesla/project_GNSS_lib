@@ -1,0 +1,5 @@
+,nominal,spoof,gps_degrade,sensor_fault
+nominal,80,7,2,1
+spoof,19,51,0,2
+gps_degrade,0,3,69,0
+sensor_fault,1,1,0,46

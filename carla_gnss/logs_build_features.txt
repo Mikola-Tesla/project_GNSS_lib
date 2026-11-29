@@ -1,0 +1,35 @@
+val sessions (6/39): ['Town03__clear_noon__s35__20260905T165733Z', 'Town03__clear_noon__s50__20260905T200947Z', 'Town05__clear_noon__s3__20260904T081854Z', 'Town05__clear_noon__s40__20260905T175709Z', 'Town05__clear_noon__s52__20260906T151626Z', 'Town10HD__clear_noon__s4__20260904T102302Z']
+  100/2793
+  200/2793
+  300/2793
+  400/2793
+  500/2793
+  600/2793
+  700/2793
+  800/2793
+  900/2793
+  1000/2793
+  1100/2793
+  1200/2793
+  1300/2793
+  1400/2793
+  1500/2793
+  1600/2793
+  1700/2793
+  1800/2793
+  1900/2793
+  2000/2793
+  2100/2793
+  2200/2793
+  2300/2793
+  2400/2793
+  2500/2793
+  2600/2793
+  2700/2793
+train       1089 seq   5662800 steps  4.56% attack
+val          198 seq   1425600 steps  3.26% attack
+test_town    594 seq   3504501 steps  3.98% attack
+test_attack  624 seq   3436800 steps  4.27% attack
+test_both    288 seq   1699152 steps  4.11% attack
+
+39 features -> carla_gnss/features

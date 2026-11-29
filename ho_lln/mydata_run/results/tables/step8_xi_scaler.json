@@ -1,0 +1,57 @@
+{
+  "method": "robust",
+  "continuous_feature_columns": [
+    "xi_eta_east",
+    "xi_eta_north",
+    "xi_eta_dot_east",
+    "xi_eta_dot_north",
+    "xi_eta_ddot_east",
+    "xi_eta_ddot_north",
+    "xi_q",
+    "xi_accum_log"
+  ],
+  "passthrough_feature_columns": [
+    "xi_nu"
+  ],
+  "scaled_feature_columns": [
+    "xi_eta_east_scaled",
+    "xi_eta_north_scaled",
+    "xi_eta_dot_east_scaled",
+    "xi_eta_dot_north_scaled",
+    "xi_eta_ddot_east_scaled",
+    "xi_eta_ddot_north_scaled",
+    "xi_q_scaled",
+    "xi_accum_log_scaled",
+    "xi_nu"
+  ],
+  "center": {
+    "xi_eta_east": 0.0,
+    "xi_eta_north": 0.0,
+    "xi_eta_dot_east": 0.0,
+    "xi_eta_dot_north": 0.0,
+    "xi_eta_ddot_east": 0.0,
+    "xi_eta_ddot_north": 0.0,
+    "xi_q": -0.106371429473,
+    "xi_accum_log": 3.390722068362
+  },
+  "scale": {
+    "xi_eta_east": 0.405746495212,
+    "xi_eta_north": 0.32345441974,
+    "xi_eta_dot_east": 0.308486564327,
+    "xi_eta_dot_north": 0.224663783113,
+    "xi_eta_ddot_east": 0.614220107029,
+    "xi_eta_ddot_north": 0.419101366561,
+    "xi_q": 0.513899267742,
+    "xi_accum_log": 3.138014180552
+  },
+  "clip_scaled_features": true,
+  "clip_value": 20.0,
+  "epsilon": 1e-08,
+  "fitted_on": {
+    "dataset": "dataset1",
+    "split": "train",
+    "rows": 43104,
+    "uses_labels": false,
+    "leakage_safe": true
+  }
+}

@@ -1,0 +1,12 @@
+  test_town 0/4
+test_town: 4 attack variants x 7 methods done
+    split       method  ate_attack  maxerr_attack  recovery_s  nees_attack  ate_full  n
+test_town  A0_ins_gnss    6.614842      10.430787       13.10   129.002087  2.235556  4
+test_town A_fixed_gate    6.610400      10.423904       13.15   128.944015  2.263997  4
+test_town       B_raim    6.551738      10.411338       22.55   127.531648  2.427494  4
+test_town  C_hard_gate   12.227174      21.546904       30.05    21.518754  5.124178  4
+test_town D_soft_adapt   10.025888      14.412739       12.70    12.555517  2.956658  4
+test_town     E_hybrid   12.085114      21.345765       17.90     5.491345  4.055812  4
+test_town     F_oracle   10.272554      17.793187        0.35     3.496375  1.937554  4
+
+wrote carla_gnss/results_mine/fusion_test/

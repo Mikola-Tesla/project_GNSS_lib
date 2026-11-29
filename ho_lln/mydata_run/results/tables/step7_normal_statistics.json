@@ -1,0 +1,101 @@
+{
+  "dataset_key": "dataset1",
+  "split_name": "train",
+  "residual_input_path": "ho_lln\\mydata_run\\data\\interim\\dataset1_residual.csv",
+  "train_segments_path": "ho_lln\\mydata_run\\data\\splits\\dataset1_train_segments.json",
+  "total_dataset1_rows": 62042,
+  "total_dataset1_segments": 27,
+  "train_segment_count": 19,
+  "train_row_count": 43104,
+  "train_normal_valid_count": 32281,
+  "train_attack_valid_count": 10770,
+  "covariance_epsilon": 1e-06,
+  "residual_mean": [
+    -0.0116924981,
+    0.1196430959
+  ],
+  "residual_covariance_raw": [
+    [
+      1.9605173489,
+      -0.1158051976
+    ],
+    [
+      -0.1158051976,
+      1.425079153
+    ]
+  ],
+  "residual_covariance_regularized": [
+    [
+      1.9605183489,
+      -0.1158051976
+    ],
+    [
+      -0.1158051976,
+      1.425080153
+    ]
+  ],
+  "residual_inverse_covariance": [
+    [
+      0.5125293542,
+      0.0416492806
+    ],
+    [
+      0.0416492806,
+      0.7050994297
+    ]
+  ],
+  "residual_inverse_sqrt_covariance": [
+    [
+      0.7154101446,
+      0.0267895356
+    ],
+    [
+      0.0267895356,
+      0.8392745382
+    ]
+  ],
+  "train_normal_energy_count": 32281,
+  "train_normal_energy_median_mu_e": 0.2435323264,
+  "train_normal_energy_mean": 2.009983493,
+  "train_normal_energy_std": 67.6625507702,
+  "train_normal_energy_quantiles": {
+    "q00": 0.0,
+    "q01": 0.0024560715,
+    "q05": 0.0135501884,
+    "q10": 0.0279779006,
+    "q25": 0.0789883274,
+    "q50": 0.2435323264,
+    "q75": 0.588606339,
+    "q90": 1.0743756893,
+    "q95": 2.3012801686,
+    "q99": 18.1935238424,
+    "q100": 10133.5509084974
+  },
+  "leakage_rule": {
+    "statistics_use_dataset1_only": true,
+    "statistics_use_train_split_only": true,
+    "statistics_use_normal_labels_only": true,
+    "statistics_use_valid_residuals_only": true,
+    "validation_split_used": false,
+    "internal_test_split_used": false,
+    "dataset1_normal_used_as_independent_training_data": false,
+    "dataset2_used": false,
+    "dataset3_used": false,
+    "train_segment_count": 19,
+    "train_segments_preview": [
+      "dataset1_seg_0000",
+      "dataset1_seg_0001",
+      "dataset1_seg_0002",
+      "dataset1_seg_0003",
+      "dataset1_seg_0005",
+      "dataset1_seg_0006",
+      "dataset1_seg_0007",
+      "dataset1_seg_0008",
+      "dataset1_seg_0009",
+      "dataset1_seg_0011"
+    ]
+  },
+  "output_statistics_path": "ho_lln\\mydata_run\\results\\tables\\step7_normal_statistics.json",
+  "output_train_normal_samples_path": "ho_lln\\mydata_run\\data\\processed\\dataset1_train_normal_residual_samples.csv",
+  "final_status": "PASSED"
+}

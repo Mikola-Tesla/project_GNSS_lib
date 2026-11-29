@@ -1,0 +1,22 @@
+val         raim_chi2      AUC 0.617  PR 0.102  TPR@1%FPR 0.063  medTTA 16.8s  miss 0.71  HN-FAR 666.7/h
+val         pairwise_z     AUC 0.640  PR 0.197  TPR@1%FPR 0.211  medTTA 1.6s  miss 0.68  HN-FAR 598.3/h
+val         cusum          AUC 0.584  PR 0.043  TPR@1%FPR 0.948  medTTA 0.0s  miss 0.00  HN-FAR 5.0/h
+val         huber_resid    AUC 0.665  PR 0.198  TPR@1%FPR 0.210  medTTA 1.6s  miss 0.69  HN-FAR 600.0/h
+val         logreg_1epoch  AUC 0.736  PR 0.312  TPR@1%FPR 0.266  medTTA 1.6s  miss 0.63  HN-FAR 61.7/h
+test_town   raim_chi2      AUC 0.690  PR 0.324  TPR@1%FPR 0.119  medTTA 11.8s  miss 0.68  HN-FAR nan/h
+test_town   pairwise_z     AUC 0.711  PR 0.260  TPR@1%FPR 0.206  medTTA 1.7s  miss 0.63  HN-FAR nan/h
+test_town   cusum          AUC 0.681  PR 0.056  TPR@1%FPR 0.796  medTTA 0.5s  miss 0.01  HN-FAR nan/h
+test_town   huber_resid    AUC 0.763  PR 0.390  TPR@1%FPR 0.205  medTTA 1.7s  miss 0.64  HN-FAR nan/h
+test_town   logreg_1epoch  AUC 0.764  PR 0.319  TPR@1%FPR 0.260  medTTA 1.8s  miss 0.51  HN-FAR nan/h
+test_attack raim_chi2      AUC 0.592  PR 0.095  TPR@1%FPR 0.070  medTTA 0.0s  miss 0.51  HN-FAR nan/h
+test_attack pairwise_z     AUC 0.662  PR 0.208  TPR@1%FPR 0.231  medTTA 0.0s  miss 0.50  HN-FAR nan/h
+test_attack cusum          AUC 0.532  PR 0.044  TPR@1%FPR 0.884  medTTA 0.0s  miss 0.01  HN-FAR nan/h
+test_attack huber_resid    AUC 0.673  PR 0.209  TPR@1%FPR 0.231  medTTA 0.0s  miss 0.50  HN-FAR nan/h
+test_attack logreg_1epoch  AUC 0.656  PR 0.345  TPR@1%FPR 0.243  medTTA 0.0s  miss 0.49  HN-FAR nan/h
+test_both   raim_chi2      AUC 0.693  PR 0.342  TPR@1%FPR 0.087  medTTA 0.0s  miss 0.51  HN-FAR nan/h
+test_both   pairwise_z     AUC 0.731  PR 0.316  TPR@1%FPR 0.285  medTTA 0.0s  miss 0.50  HN-FAR nan/h
+test_both   cusum          AUC 0.630  PR 0.057  TPR@1%FPR 0.752  medTTA 0.0s  miss 0.08  HN-FAR nan/h
+test_both   huber_resid    AUC 0.763  PR 0.385  TPR@1%FPR 0.282  medTTA 0.0s  miss 0.50  HN-FAR nan/h
+test_both   logreg_1epoch  AUC 0.687  PR 0.432  TPR@1%FPR 0.286  medTTA 0.0s  miss 0.44  HN-FAR nan/h
+
+wrote carla_gnss/results_mine/baselines/baselines.csv

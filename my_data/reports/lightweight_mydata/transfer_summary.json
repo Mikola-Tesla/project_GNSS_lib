@@ -1,0 +1,37 @@
+{
+  "mode": "author_checkpoint_as_is",
+  "checkpoint": "lightweight_privacy\\cpts_539_drone\\models\\gru_autoencoder.pth",
+  "author_threshold": 3.403265,
+  "flights": 112,
+  "alarm_frac_mean": 1.0,
+  "flights_all_alarm": 112,
+  "mse_median_over_flights": 65646205337600.0,
+  "mse_over_threshold": 19289184162150.168,
+  "by_folder": {
+    "1 нормальный полет": {
+      "flights": 32,
+      "alarm_frac_mean": 1.0,
+      "mse_median": 65795981836288.0
+    },
+    "2 асинхронные атаки": {
+      "flights": 12,
+      "alarm_frac_mean": 1.0,
+      "mse_median": 65646146617344.0
+    },
+    "3 синхронные атаки": {
+      "flights": 29,
+      "alarm_frac_mean": 1.0,
+      "mse_median": 65646004011008.0
+    },
+    "4 аномалия гпс": {
+      "flights": 29,
+      "alarm_frac_mean": 1.0,
+      "mse_median": 65874220285952.0
+    },
+    "5. Глушение GPS": {
+      "flights": 10,
+      "alarm_frac_mean": 1.0,
+      "mse_median": 65150725914624.0
+    }
+  }
+}

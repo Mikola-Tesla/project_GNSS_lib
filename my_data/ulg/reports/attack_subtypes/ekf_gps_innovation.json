@@ -1,0 +1,39 @@
+{
+ "source": "vehicle_gps_position против vehicle_local_position и estimator_innovations, multi_id=0, нативные отсчёты",
+ "flights": 112,
+ "skipped": [
+  "test"
+ ],
+ "by_folder": [
+  {
+   "cat": "1 нормальный полет",
+   "flights": 32,
+   "dev_p95": 0.2555,
+   "innov_median": 0.0593
+  },
+  {
+   "cat": "2 асинхронные атаки",
+   "flights": 12,
+   "dev_p95": 7.759,
+   "innov_median": 0.4939
+  },
+  {
+   "cat": "3 синхронные атаки",
+   "flights": 29,
+   "dev_p95": 1.1694,
+   "innov_median": 0.2342
+  },
+  {
+   "cat": "4 аномалия гпс",
+   "flights": 29,
+   "dev_p95": 0.7881,
+   "innov_median": 0.2517
+  },
+  {
+   "cat": "5. Глушение GPS",
+   "flights": 10,
+   "dev_p95": 30.5991,
+   "innov_median": 0.4403
+  }
+ ]
+}

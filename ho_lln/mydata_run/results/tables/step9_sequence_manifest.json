@@ -1,0 +1,561 @@
+{
+  "train": {
+    "segment_count": 19,
+    "train_window_count": 325,
+    "eval_window_count": 95,
+    "segments": [
+      {
+        "segment_id": "dataset1_seg_0000",
+        "source_dataset": "dataset1",
+        "length": 326,
+        "normal_count": 9,
+        "attack_count": 317,
+        "valid_count": 325,
+        "invalid_count": 1,
+        "first_order_index": 0,
+        "last_order_index": 325
+      },
+      {
+        "segment_id": "dataset1_seg_0001",
+        "source_dataset": "dataset1",
+        "length": 1584,
+        "normal_count": 0,
+        "attack_count": 1584,
+        "valid_count": 1583,
+        "invalid_count": 1,
+        "first_order_index": 0,
+        "last_order_index": 1583
+      },
+      {
+        "segment_id": "dataset1_seg_0002",
+        "source_dataset": "dataset1",
+        "length": 2792,
+        "normal_count": 0,
+        "attack_count": 2792,
+        "valid_count": 2779,
+        "invalid_count": 13,
+        "first_order_index": 0,
+        "last_order_index": 2791
+      },
+      {
+        "segment_id": "dataset1_seg_0003",
+        "source_dataset": "dataset1",
+        "length": 432,
+        "normal_count": 432,
+        "attack_count": 0,
+        "valid_count": 430,
+        "invalid_count": 2,
+        "first_order_index": 0,
+        "last_order_index": 431
+      },
+      {
+        "segment_id": "dataset1_seg_0005",
+        "source_dataset": "dataset1",
+        "length": 1006,
+        "normal_count": 1006,
+        "attack_count": 0,
+        "valid_count": 1004,
+        "invalid_count": 2,
+        "first_order_index": 0,
+        "last_order_index": 1005
+      },
+      {
+        "segment_id": "dataset1_seg_0006",
+        "source_dataset": "dataset1",
+        "length": 3941,
+        "normal_count": 3941,
+        "attack_count": 0,
+        "valid_count": 3940,
+        "invalid_count": 1,
+        "first_order_index": 0,
+        "last_order_index": 3940
+      },
+      {
+        "segment_id": "dataset1_seg_0007",
+        "source_dataset": "dataset1",
+        "length": 4361,
+        "normal_count": 4361,
+        "attack_count": 0,
+        "valid_count": 4360,
+        "invalid_count": 1,
+        "first_order_index": 0,
+        "last_order_index": 4360
+      },
+      {
+        "segment_id": "dataset1_seg_0008",
+        "source_dataset": "dataset1",
+        "length": 4328,
+        "normal_count": 4328,
+        "attack_count": 0,
+        "valid_count": 4327,
+        "invalid_count": 1,
+        "first_order_index": 0,
+        "last_order_index": 4327
+      },
+      {
+        "segment_id": "dataset1_seg_0009",
+        "source_dataset": "dataset1",
+        "length": 3626,
+        "normal_count": 3626,
+        "attack_count": 0,
+        "valid_count": 3623,
+        "invalid_count": 3,
+        "first_order_index": 0,
+        "last_order_index": 3625
+      },
+      {
+        "segment_id": "dataset1_seg_0011",
+        "source_dataset": "dataset1",
+        "length": 590,
+        "normal_count": 0,
+        "attack_count": 590,
+        "valid_count": 589,
+        "invalid_count": 1,
+        "first_order_index": 0,
+        "last_order_index": 589
+      },
+      {
+        "segment_id": "dataset1_seg_0013",
+        "source_dataset": "dataset1",
+        "length": 2524,
+        "normal_count": 2524,
+        "attack_count": 0,
+        "valid_count": 2523,
+        "invalid_count": 1,
+        "first_order_index": 0,
+        "last_order_index": 2523
+      },
+      {
+        "segment_id": "dataset1_seg_0016",
+        "source_dataset": "dataset1",
+        "length": 4222,
+        "normal_count": 4222,
+        "attack_count": 0,
+        "valid_count": 4221,
+        "invalid_count": 1,
+        "first_order_index": 0,
+        "last_order_index": 4221
+      },
+      {
+        "segment_id": "dataset1_seg_0018",
+        "source_dataset": "dataset1",
+        "length": 609,
+        "normal_count": 0,
+        "attack_count": 609,
+        "valid_count": 608,
+        "invalid_count": 1,
+        "first_order_index": 0,
+        "last_order_index": 608
+      },
+      {
+        "segment_id": "dataset1_seg_0021",
+        "source_dataset": "dataset1",
+        "length": 1247,
+        "normal_count": 0,
+        "attack_count": 1247,
+        "valid_count": 1237,
+        "invalid_count": 10,
+        "first_order_index": 0,
+        "last_order_index": 1246
+      },
+      {
+        "segment_id": "dataset1_seg_0022",
+        "source_dataset": "dataset1",
+        "length": 1247,
+        "normal_count": 0,
+        "attack_count": 1247,
+        "valid_count": 1237,
+        "invalid_count": 10,
+        "first_order_index": 0,
+        "last_order_index": 1246
+      },
+      {
+        "segment_id": "dataset1_seg_0023",
+        "source_dataset": "dataset1",
+        "length": 838,
+        "normal_count": 0,
+        "attack_count": 838,
+        "valid_count": 837,
+        "invalid_count": 1,
+        "first_order_index": 0,
+        "last_order_index": 837
+      },
+      {
+        "segment_id": "dataset1_seg_0024",
+        "source_dataset": "dataset1",
+        "length": 1584,
+        "normal_count": 0,
+        "attack_count": 1584,
+        "valid_count": 1583,
+        "invalid_count": 1,
+        "first_order_index": 0,
+        "last_order_index": 1583
+      },
+      {
+        "segment_id": "dataset1_seg_0025",
+        "source_dataset": "dataset1",
+        "length": 3676,
+        "normal_count": 3676,
+        "attack_count": 0,
+        "valid_count": 3675,
+        "invalid_count": 1,
+        "first_order_index": 0,
+        "last_order_index": 3675
+      },
+      {
+        "segment_id": "dataset1_seg_0026",
+        "source_dataset": "dataset1",
+        "length": 4171,
+        "normal_count": 4171,
+        "attack_count": 0,
+        "valid_count": 4170,
+        "invalid_count": 1,
+        "first_order_index": 0,
+        "last_order_index": 4170
+      }
+    ]
+  },
+  "val": {
+    "segment_count": 4,
+    "train_window_count": 72,
+    "eval_window_count": 20,
+    "segments": [
+      {
+        "segment_id": "dataset1_seg_0004",
+        "source_dataset": "dataset1",
+        "length": 1132,
+        "normal_count": 1132,
+        "attack_count": 0,
+        "valid_count": 1131,
+        "invalid_count": 1,
+        "first_order_index": 0,
+        "last_order_index": 1131
+      },
+      {
+        "segment_id": "dataset1_seg_0014",
+        "source_dataset": "dataset1",
+        "length": 784,
+        "normal_count": 784,
+        "attack_count": 0,
+        "valid_count": 781,
+        "invalid_count": 3,
+        "first_order_index": 0,
+        "last_order_index": 783
+      },
+      {
+        "segment_id": "dataset1_seg_0017",
+        "source_dataset": "dataset1",
+        "length": 5110,
+        "normal_count": 5110,
+        "attack_count": 0,
+        "valid_count": 5109,
+        "invalid_count": 1,
+        "first_order_index": 0,
+        "last_order_index": 5109
+      },
+      {
+        "segment_id": "dataset1_seg_0020",
+        "source_dataset": "dataset1",
+        "length": 2511,
+        "normal_count": 0,
+        "attack_count": 2511,
+        "valid_count": 2506,
+        "invalid_count": 5,
+        "first_order_index": 0,
+        "last_order_index": 2510
+      }
+    ]
+  },
+  "test": {
+    "segment_count": 4,
+    "train_window_count": 73,
+    "eval_window_count": 20,
+    "segments": [
+      {
+        "segment_id": "dataset1_seg_0010",
+        "source_dataset": "dataset1",
+        "length": 5034,
+        "normal_count": 5034,
+        "attack_count": 0,
+        "valid_count": 5033,
+        "invalid_count": 1,
+        "first_order_index": 0,
+        "last_order_index": 5033
+      },
+      {
+        "segment_id": "dataset1_seg_0012",
+        "source_dataset": "dataset1",
+        "length": 1845,
+        "normal_count": 1845,
+        "attack_count": 0,
+        "valid_count": 1844,
+        "invalid_count": 1,
+        "first_order_index": 0,
+        "last_order_index": 1844
+      },
+      {
+        "segment_id": "dataset1_seg_0015",
+        "source_dataset": "dataset1",
+        "length": 5,
+        "normal_count": 5,
+        "attack_count": 0,
+        "valid_count": 4,
+        "invalid_count": 1,
+        "first_order_index": 0,
+        "last_order_index": 4
+      },
+      {
+        "segment_id": "dataset1_seg_0019",
+        "source_dataset": "dataset1",
+        "length": 2517,
+        "normal_count": 81,
+        "attack_count": 2436,
+        "valid_count": 2514,
+        "invalid_count": 3,
+        "first_order_index": 0,
+        "last_order_index": 2516
+      }
+    ]
+  },
+  "external": {
+    "segment_count": 1,
+    "train_window_count": 4,
+    "eval_window_count": 2,
+    "segments": [
+      {
+        "segment_id": "dataset2_seg_0000",
+        "source_dataset": "dataset2",
+        "length": 600,
+        "normal_count": 480,
+        "attack_count": 120,
+        "valid_count": 598,
+        "invalid_count": 2,
+        "first_order_index": 0,
+        "last_order_index": 599
+      }
+    ]
+  },
+  "online": {
+    "segment_count": 1,
+    "train_window_count": 1,
+    "eval_window_count": 1,
+    "segments": [
+      {
+        "segment_id": "dataset3_seg_0000",
+        "source_dataset": "dataset3",
+        "length": 636,
+        "normal_count": 231,
+        "attack_count": 405,
+        "valid_count": 634,
+        "invalid_count": 2,
+        "first_order_index": 0,
+        "last_order_index": 635
+      }
+    ]
+  },
+  "normal_reference": {
+    "segment_count": 18,
+    "train_window_count": 355,
+    "eval_window_count": 100,
+    "segments": [
+      {
+        "segment_id": "dataset1_normal_seg_0000",
+        "source_dataset": "dataset1_normal",
+        "length": 9,
+        "normal_count": 9,
+        "attack_count": 0,
+        "valid_count": 8,
+        "invalid_count": 1,
+        "first_order_index": 0,
+        "last_order_index": 8
+      },
+      {
+        "segment_id": "dataset1_normal_seg_0001",
+        "source_dataset": "dataset1_normal",
+        "length": 432,
+        "normal_count": 432,
+        "attack_count": 0,
+        "valid_count": 430,
+        "invalid_count": 2,
+        "first_order_index": 0,
+        "last_order_index": 431
+      },
+      {
+        "segment_id": "dataset1_normal_seg_0002",
+        "source_dataset": "dataset1_normal",
+        "length": 1132,
+        "normal_count": 1132,
+        "attack_count": 0,
+        "valid_count": 1131,
+        "invalid_count": 1,
+        "first_order_index": 0,
+        "last_order_index": 1131
+      },
+      {
+        "segment_id": "dataset1_normal_seg_0003",
+        "source_dataset": "dataset1_normal",
+        "length": 1006,
+        "normal_count": 1006,
+        "attack_count": 0,
+        "valid_count": 1004,
+        "invalid_count": 2,
+        "first_order_index": 0,
+        "last_order_index": 1005
+      },
+      {
+        "segment_id": "dataset1_normal_seg_0004",
+        "source_dataset": "dataset1_normal",
+        "length": 3941,
+        "normal_count": 3941,
+        "attack_count": 0,
+        "valid_count": 3940,
+        "invalid_count": 1,
+        "first_order_index": 0,
+        "last_order_index": 3940
+      },
+      {
+        "segment_id": "dataset1_normal_seg_0005",
+        "source_dataset": "dataset1_normal",
+        "length": 4361,
+        "normal_count": 4361,
+        "attack_count": 0,
+        "valid_count": 4360,
+        "invalid_count": 1,
+        "first_order_index": 0,
+        "last_order_index": 4360
+      },
+      {
+        "segment_id": "dataset1_normal_seg_0006",
+        "source_dataset": "dataset1_normal",
+        "length": 4328,
+        "normal_count": 4328,
+        "attack_count": 0,
+        "valid_count": 4327,
+        "invalid_count": 1,
+        "first_order_index": 0,
+        "last_order_index": 4327
+      },
+      {
+        "segment_id": "dataset1_normal_seg_0007",
+        "source_dataset": "dataset1_normal",
+        "length": 3626,
+        "normal_count": 3626,
+        "attack_count": 0,
+        "valid_count": 3623,
+        "invalid_count": 3,
+        "first_order_index": 0,
+        "last_order_index": 3625
+      },
+      {
+        "segment_id": "dataset1_normal_seg_0008",
+        "source_dataset": "dataset1_normal",
+        "length": 5034,
+        "normal_count": 5034,
+        "attack_count": 0,
+        "valid_count": 5033,
+        "invalid_count": 1,
+        "first_order_index": 0,
+        "last_order_index": 5033
+      },
+      {
+        "segment_id": "dataset1_normal_seg_0009",
+        "source_dataset": "dataset1_normal",
+        "length": 1845,
+        "normal_count": 1845,
+        "attack_count": 0,
+        "valid_count": 1844,
+        "invalid_count": 1,
+        "first_order_index": 0,
+        "last_order_index": 1844
+      },
+      {
+        "segment_id": "dataset1_normal_seg_0010",
+        "source_dataset": "dataset1_normal",
+        "length": 2524,
+        "normal_count": 2524,
+        "attack_count": 0,
+        "valid_count": 2523,
+        "invalid_count": 1,
+        "first_order_index": 0,
+        "last_order_index": 2523
+      },
+      {
+        "segment_id": "dataset1_normal_seg_0011",
+        "source_dataset": "dataset1_normal",
+        "length": 784,
+        "normal_count": 784,
+        "attack_count": 0,
+        "valid_count": 781,
+        "invalid_count": 3,
+        "first_order_index": 0,
+        "last_order_index": 783
+      },
+      {
+        "segment_id": "dataset1_normal_seg_0012",
+        "source_dataset": "dataset1_normal",
+        "length": 5,
+        "normal_count": 5,
+        "attack_count": 0,
+        "valid_count": 4,
+        "invalid_count": 1,
+        "first_order_index": 0,
+        "last_order_index": 4
+      },
+      {
+        "segment_id": "dataset1_normal_seg_0013",
+        "source_dataset": "dataset1_normal",
+        "length": 4222,
+        "normal_count": 4222,
+        "attack_count": 0,
+        "valid_count": 4221,
+        "invalid_count": 1,
+        "first_order_index": 0,
+        "last_order_index": 4221
+      },
+      {
+        "segment_id": "dataset1_normal_seg_0014",
+        "source_dataset": "dataset1_normal",
+        "length": 5110,
+        "normal_count": 5110,
+        "attack_count": 0,
+        "valid_count": 5109,
+        "invalid_count": 1,
+        "first_order_index": 0,
+        "last_order_index": 5109
+      },
+      {
+        "segment_id": "dataset1_normal_seg_0015",
+        "source_dataset": "dataset1_normal",
+        "length": 81,
+        "normal_count": 81,
+        "attack_count": 0,
+        "valid_count": 80,
+        "invalid_count": 1,
+        "first_order_index": 0,
+        "last_order_index": 80
+      },
+      {
+        "segment_id": "dataset1_normal_seg_0016",
+        "source_dataset": "dataset1_normal",
+        "length": 3676,
+        "normal_count": 3676,
+        "attack_count": 0,
+        "valid_count": 3675,
+        "invalid_count": 1,
+        "first_order_index": 0,
+        "last_order_index": 3675
+      },
+      {
+        "segment_id": "dataset1_normal_seg_0017",
+        "source_dataset": "dataset1_normal",
+        "length": 4171,
+        "normal_count": 4171,
+        "attack_count": 0,
+        "valid_count": 4170,
+        "invalid_count": 1,
+        "first_order_index": 0,
+        "last_order_index": 4170
+      }
+    ]
+  }
+}

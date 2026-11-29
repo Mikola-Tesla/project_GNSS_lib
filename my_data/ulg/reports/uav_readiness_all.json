@@ -1,0 +1,532 @@
+{
+  "reference": "my_data/ref/t1_windows.csv",
+  "real": "my_data/ulg/features_all",
+  "reference_flights_by_family": {
+    "gps_degrade": 3,
+    "nominal": 1,
+    "sensor_fault": 2,
+    "spoof": 3
+  },
+  "n_features": 120,
+  "n_base_features": 64,
+  "present_base_features": [
+    "gps_gap_frac",
+    "gps_nofix_frac",
+    "gps_silent_frac",
+    "posvel_rms",
+    "step_speed_max",
+    "step_minus_vel_max",
+    "gps_speed_mean",
+    "gps_baro_dz_rms",
+    "dv_gps_imu_vecdiff",
+    "acc_horiz_rms",
+    "cog_yaw_absdiff_deg",
+    "gps_ekf_dpos_rms",
+    "baro_std",
+    "baro_gap_frac",
+    "mag_norm_std",
+    "mag_norm_mean",
+    "mag_gap_frac",
+    "mag_raw_std",
+    "baro_raw_std",
+    "gyro_std_mean",
+    "inn_gpsHpos0_absmean",
+    "inn_gpsHpos0_absmax",
+    "inn_gpsHpos1_absmean",
+    "inn_gpsHpos1_absmax",
+    "inn_gpsVpos_absmean",
+    "inn_gpsVpos_absmax",
+    "inn_gpsHvel0_absmean",
+    "inn_gpsHvel0_absmax",
+    "inn_gpsHvel1_absmean",
+    "inn_gpsHvel1_absmax",
+    "inn_gpsVvel_absmean",
+    "inn_gpsVvel_absmax",
+    "inn_baroVpos_absmean",
+    "inn_baroVpos_absmax",
+    "inn_heading_absmean",
+    "inn_heading_absmax",
+    "inn_mag0_absmean",
+    "inn_mag0_absmax",
+    "inn_mag1_absmean",
+    "inn_mag1_absmax",
+    "inn_mag2_absmean",
+    "inn_mag2_absmax",
+    "tr_gpsHpos0_absmean",
+    "tr_gpsHpos0_absmax",
+    "tr_gpsHpos1_absmean",
+    "tr_gpsHpos1_absmax",
+    "tr_gpsVpos_absmean",
+    "tr_gpsVpos_absmax",
+    "tr_gpsHvel0_absmean",
+    "tr_gpsHvel0_absmax",
+    "tr_gpsHvel1_absmean",
+    "tr_gpsHvel1_absmax",
+    "tr_gpsVvel_absmean",
+    "tr_gpsVvel_absmax",
+    "tr_baroVpos_absmean",
+    "tr_baroVpos_absmax",
+    "tr_heading_absmean",
+    "tr_heading_absmax",
+    "tr_mag0_absmean",
+    "tr_mag0_absmax",
+    "tr_mag1_absmean",
+    "tr_mag1_absmax",
+    "tr_mag2_absmean",
+    "tr_mag2_absmax"
+  ],
+  "missing_base_features": [],
+  "missing_hints": [],
+  "missing_frac": [
+    {
+      "flight_id": "log_192_2023-8-10-16-01-48",
+      "missing_frac": 0.0026041666666666665
+    },
+    {
+      "flight_id": "log_193_2023-8-10-16-05-40",
+      "missing_frac": 0.002403846153846154
+    },
+    {
+      "flight_id": "log_195_2023-8-10-16-13-56",
+      "missing_frac": 0.004136029411764706
+    },
+    {
+      "flight_id": "log_196_2023-8-10-16-17-58",
+      "missing_frac": 0.004464285714285714
+    },
+    {
+      "flight_id": "log_197_2023-8-10-16-21-08",
+      "missing_frac": 0.001953125
+    },
+    {
+      "flight_id": "log_199_2023-8-10-16-38-16",
+      "missing_frac": 0.00390625
+    },
+    {
+      "flight_id": "log_200_2023-8-10-16-43-58",
+      "missing_frac": 0.0034427966101694915
+    },
+    {
+      "flight_id": "log_201_2023-8-10-16-50-22",
+      "missing_frac": 0.011160714285714286
+    },
+    {
+      "flight_id": "log_202_2023-8-10-17-04-18",
+      "missing_frac": 0.009159482758620689
+    },
+    {
+      "flight_id": "log_203_2023-8-10-17-11-02",
+      "missing_frac": 0.00641025641025641
+    },
+    {
+      "flight_id": "log_215_2022-6-9-17-22-02",
+      "missing_frac": 0.01328125
+    },
+    {
+      "flight_id": "log_219_2022-6-9-17-31-42",
+      "missing_frac": 0.009375
+    },
+    {
+      "flight_id": "log_220_2022-6-9-17-34-40",
+      "missing_frac": 0.012661637931034482
+    },
+    {
+      "flight_id": "log_223_2022-6-9-17-38-24",
+      "missing_frac": 0.010416666666666666
+    },
+    {
+      "flight_id": "log_275_2023-10-4-16-03-32",
+      "missing_frac": 0.011363636363636364
+    },
+    {
+      "flight_id": "log_276_2023-10-4-16-07-08",
+      "missing_frac": 0.00625
+    },
+    {
+      "flight_id": "log_277_2023-10-4-16-10-56",
+      "missing_frac": 0.015625
+    },
+    {
+      "flight_id": "log_278_2023-10-4-16-15-30",
+      "missing_frac": 0.015625
+    },
+    {
+      "flight_id": "log_279_2023-10-4-16-19-58",
+      "missing_frac": 0.009375
+    },
+    {
+      "flight_id": "log_280_2023-10-4-16-28-30",
+      "missing_frac": 0.010044642857142858
+    },
+    {
+      "flight_id": "log_281_2023-10-4-16-35-38",
+      "missing_frac": 0.011160714285714286
+    },
+    {
+      "flight_id": "log_282_2023-10-4-16-45-56",
+      "missing_frac": 0.007692307692307693
+    },
+    {
+      "flight_id": "log_284_2023-10-11-13-39-20-оффборд",
+      "missing_frac": 0.01452020202020202
+    },
+    {
+      "flight_id": "log_285_2023-10-11-13-42-24-оффборд",
+      "missing_frac": 0.008620689655172414
+    },
+    {
+      "flight_id": "log_286_2023-10-11-13-49-18-оффборд",
+      "missing_frac": 0.010023584905660377
+    },
+    {
+      "flight_id": "log_287_2023-10-11-14-20-36-миссия",
+      "missing_frac": 0.004807692307692308
+    },
+    {
+      "flight_id": "log_288_2023-10-11-14-22-10-миссия",
+      "missing_frac": 0.007352941176470588
+    },
+    {
+      "flight_id": "log_289_2023-10-11-14-27-10-миссия",
+      "missing_frac": 0.004595588235294118
+    },
+    {
+      "flight_id": "log_290_2023-10-11-14-31-56-мисси",
+      "missing_frac": 0.00625
+    },
+    {
+      "flight_id": "log_322_2022-8-2-19-29-10",
+      "missing_frac": 0.0071875
+    },
+    {
+      "flight_id": "log_324_2022-8-2-19-45-50",
+      "missing_frac": 0.008549528301886792
+    },
+    {
+      "flight_id": "log_325_2022-8-2-19-51-02",
+      "missing_frac": 0.01
+    },
+    {
+      "flight_id": "log_326_2022-8-2-19-53-44",
+      "missing_frac": 0.007415254237288136
+    },
+    {
+      "flight_id": "log_327_2022-8-2-19-57-44",
+      "missing_frac": 0.01015625
+    },
+    {
+      "flight_id": "log_331_2022-8-2-20-03-06",
+      "missing_frac": 0.006578947368421052
+    },
+    {
+      "flight_id": "log_332_2022-8-2-20-06-08",
+      "missing_frac": 0.008884803921568627
+    },
+    {
+      "flight_id": "log_334_2022-8-2-20-09-56",
+      "missing_frac": 0.009943181818181818
+    },
+    {
+      "flight_id": "log_340_2022-8-25-17-50-38",
+      "missing_frac": 0.00792910447761194
+    },
+    {
+      "flight_id": "log_343_2022-8-25-18-08-44",
+      "missing_frac": 0.008620689655172414
+    },
+    {
+      "flight_id": "log_344_2022-8-25-18-14-40",
+      "missing_frac": 0.006756756756756757
+    },
+    {
+      "flight_id": "log_345_2022-8-25-18-20-20",
+      "missing_frac": 0.005926724137931034
+    },
+    {
+      "flight_id": "log_346_2022-8-25-18-28-22",
+      "missing_frac": 0.008984375
+    },
+    {
+      "flight_id": "log_347_2022-8-25-18-38-14",
+      "missing_frac": 0.004523026315789474
+    },
+    {
+      "flight_id": "log_348_2022-8-25-18-43-26",
+      "missing_frac": 0.006558641975308642
+    },
+    {
+      "flight_id": "log_356_2022-8-26-18-24-00",
+      "missing_frac": 0.015625
+    },
+    {
+      "flight_id": "log_358_2022-8-26-18-36-06",
+      "missing_frac": 0.00946969696969697
+    },
+    {
+      "flight_id": "log_391_2022-9-22-10-32-40полет в режиме миссии-атакасотключениями",
+      "missing_frac": 0.008333333333333333
+    },
+    {
+      "flight_id": "log_392_2022-9-22-10-37-54атакаврежиме миссии отключение вконце",
+      "missing_frac": 0.001893939393939394
+    },
+    {
+      "flight_id": "log_393_2022-9-22-10-40-22-полетврежиме миссии атака незначительно повлияла-спуфинг",
+      "missing_frac": 0.001953125
+    },
+    {
+      "flight_id": "log_394_2022-9-22-10-50-18полетврежимемиссии-атакасоднимотключениемв конце",
+      "missing_frac": 0.001953125
+    },
+    {
+      "flight_id": "log_395_2022-9-22-11-04-24атака с отключением в конце небольшое отклонение",
+      "missing_frac": 0.00146484375
+    },
+    {
+      "flight_id": "log_396_2022-9-22-11-33-24",
+      "missing_frac": 0.001953125
+    },
+    {
+      "flight_id": "log_397_2022-9-22-11-40-34",
+      "missing_frac": 0.0068359375
+    },
+    {
+      "flight_id": "log_417_2022-11-9-16-02-14-полет в режиме миссии нестабилньый низкое число спутников",
+      "missing_frac": 0.011160714285714286
+    },
+    {
+      "flight_id": "log_418_2022-11-9-16-06-02",
+      "missing_frac": 0.008223684210526315
+    },
+    {
+      "flight_id": "log_419_2022-11-9-16-09-20-полет по миссии с небоьлшим отклонением-низкое число сспутников",
+      "missing_frac": 0.005681818181818182
+    },
+    {
+      "flight_id": "log_420_2022-11-9-16-11-04-полет помиссии не очень точный низкое число спутников",
+      "missing_frac": 0.0046875
+    },
+    {
+      "flight_id": "log_421_2022-11-9-16-18-52",
+      "missing_frac": 0.005208333333333333
+    },
+    {
+      "flight_id": "log_422_2022-11-9-16-20-06",
+      "missing_frac": 0.00625
+    },
+    {
+      "flight_id": "log_424_2022-11-9-16-26-38",
+      "missing_frac": 0.013513513513513514
+    },
+    {
+      "flight_id": "log_425_2022-11-9-16-29-28",
+      "missing_frac": 0.011363636363636364
+    },
+    {
+      "flight_id": "log_426_2022-11-9-16-34-04-сменарежимов",
+      "missing_frac": 0.01308139534883721
+    },
+    {
+      "flight_id": "log_427_2022-11-9-16-43-30",
+      "missing_frac": 0.006944444444444444
+    },
+    {
+      "flight_id": "log_428_2022-11-9-16-46-44",
+      "missing_frac": 0.006944444444444444
+    },
+    {
+      "flight_id": "log_429_2022-11-9-16-48-08",
+      "missing_frac": 0.0046875
+    },
+    {
+      "flight_id": "log_430_2022-11-9-16-50-26",
+      "missing_frac": 0.005859375
+    },
+    {
+      "flight_id": "log_431_2022-11-9-16-51-08",
+      "missing_frac": 0.008413461538461538
+    },
+    {
+      "flight_id": "log_432_2022-11-9-16-53-06",
+      "missing_frac": 0.009765625
+    },
+    {
+      "flight_id": "log_434_2022-11-9-16-54-16",
+      "missing_frac": 0.006944444444444444
+    },
+    {
+      "flight_id": "log_439_2023-1-26-15-17-32",
+      "missing_frac": 0.003826530612244898
+    },
+    {
+      "flight_id": "log_440_2023-1-26-15-26-34",
+      "missing_frac": 0.011824324324324325
+    },
+    {
+      "flight_id": "log_442_2023-1-26-15-33-40",
+      "missing_frac": 0.009510869565217392
+    },
+    {
+      "flight_id": "log_445_2023-1-26-15-43-00",
+      "missing_frac": 0.010080645161290322
+    },
+    {
+      "flight_id": "log_448_2023-1-26-16-14-02",
+      "missing_frac": 0.012295081967213115
+    },
+    {
+      "flight_id": "log_450_2023-1-26-16-20-32- атака с начала 16.20 - дрон упал",
+      "missing_frac": 0.007102272727272727
+    },
+    {
+      "flight_id": "log_452_2023-1-26-16-29-28-глушение20-атака в 1628",
+      "missing_frac": 0.009548611111111112
+    },
+    {
+      "flight_id": "log_453_2023-1-26-16-34-36",
+      "missing_frac": 0.006009615384615385
+    },
+    {
+      "flight_id": "log_454_2023-1-26-16-44-54",
+      "missing_frac": 0.01065340909090909
+    },
+    {
+      "flight_id": "log_455_2023-1-26-16-57-50",
+      "missing_frac": 0.011296452702702704
+    },
+    {
+      "flight_id": "log_456_2023-1-26-17-07-40",
+      "missing_frac": 0.011671686746987951
+    },
+    {
+      "flight_id": "log_542_2023-3-15-12-59-16-позишн",
+      "missing_frac": 0.011029411764705883
+    },
+    {
+      "flight_id": "log_543_2023-3-15-13-19-52-позишн",
+      "missing_frac": 0.01069078947368421
+    },
+    {
+      "flight_id": "log_544_2023-3-15-13-26-42-миссияпозишн",
+      "missing_frac": 0.01046195652173913
+    },
+    {
+      "flight_id": "log_545_2023-3-15-13-31-30-миссия-позишн",
+      "missing_frac": 0.010788690476190476
+    },
+    {
+      "flight_id": "log_546_2023-3-15-13-41-46-миссия-позишн",
+      "missing_frac": 0.01065340909090909
+    },
+    {
+      "flight_id": "log_547_2023-3-15-13-45-58",
+      "missing_frac": 0.007543103448275862
+    },
+    {
+      "flight_id": "log_548_2023-3-15-13-50-42",
+      "missing_frac": 0.008928571428571428
+    },
+    {
+      "flight_id": "log_549_2023-3-15-13-53-48",
+      "missing_frac": 0.011067708333333334
+    },
+    {
+      "flight_id": "log_550_2023-3-15-13-56-16",
+      "missing_frac": 0.006009615384615385
+    },
+    {
+      "flight_id": "log_552_2023-3-15-14-03-06",
+      "missing_frac": 0.008620689655172414
+    },
+    {
+      "flight_id": "log_554_2023-3-15-14-14-50",
+      "missing_frac": 0.012766768292682926
+    },
+    {
+      "flight_id": "log_555_2023-3-15-14-17-56",
+      "missing_frac": 0.006793478260869565
+    },
+    {
+      "flight_id": "log_659_2023-5-17-15-45-04",
+      "missing_frac": 0.011458333333333333
+    },
+    {
+      "flight_id": "log_660_2023-5-17-15-55-04",
+      "missing_frac": 0.01171875
+    },
+    {
+      "flight_id": "log_661_2023-5-17-15-59-18",
+      "missing_frac": 0.00875
+    },
+    {
+      "flight_id": "log_662_2023-5-17-16-02-04",
+      "missing_frac": 0.007161458333333333
+    },
+    {
+      "flight_id": "log_663_2023-5-17-16-04-44",
+      "missing_frac": 0.010190217391304348
+    },
+    {
+      "flight_id": "log_665_2023-5-17-16-14-40",
+      "missing_frac": 0.009375
+    },
+    {
+      "flight_id": "log_666_2023-5-17-16-25-00",
+      "missing_frac": 0.008152173913043478
+    },
+    {
+      "flight_id": "log_668_2023-5-17-16-32-22",
+      "missing_frac": 0.010416666666666666
+    },
+    {
+      "flight_id": "log_669_2023-5-17-16-34-58",
+      "missing_frac": 0.0125
+    },
+    {
+      "flight_id": "log_670_2023-5-17-16-39-34",
+      "missing_frac": 0.01
+    },
+    {
+      "flight_id": "log_671_2023-5-17-16-41-30",
+      "missing_frac": 0.012152777777777778
+    },
+    {
+      "flight_id": "log_673_2023-5-17-16-50-14",
+      "missing_frac": 0.005681818181818182
+    },
+    {
+      "flight_id": "log_674_2023-5-17-16-53-52",
+      "missing_frac": 0.012044270833333334
+    },
+    {
+      "flight_id": "log_675_2023-5-17-16-56-02",
+      "missing_frac": 0.01065340909090909
+    },
+    {
+      "flight_id": "log_676_2023-5-17-16-58-44",
+      "missing_frac": 0.010416666666666666
+    },
+    {
+      "flight_id": "log_678_2023-5-17-17-03-14",
+      "missing_frac": 0.011904761904761904
+    },
+    {
+      "flight_id": "log_679_2023-5-17-17-05-02",
+      "missing_frac": 0.009046052631578948
+    },
+    {
+      "flight_id": "log_680_2023-5-17-17-07-18",
+      "missing_frac": 0.007161458333333333
+    },
+    {
+      "flight_id": "log_681_2023-5-17-17-10-46",
+      "missing_frac": 0.007056451612903226
+    },
+    {
+      "flight_id": "log_701_2023-6-14-15-23-06",
+      "missing_frac": 0.010016025641025642
+    }
+  ],
+  "reference_enough_for_e6": false,
+  "verdict": "NOT_READY"
+}

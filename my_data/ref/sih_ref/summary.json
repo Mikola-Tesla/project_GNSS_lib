@@ -1,0 +1,10 @@
+{
+  "windows": 8986,
+  "flights": 94,
+  "per_family": {
+    "gps_degrade": 24,
+    "nominal": 30,
+    "sensor_fault": 16,
+    "spoof": 24
+  }
+}

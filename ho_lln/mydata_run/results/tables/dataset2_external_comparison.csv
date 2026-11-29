@@ -1,0 +1,2 @@
+Model,AUROC,AUPRC,F1,Recall,FPR,Precision,Attack Detection Rate,Detection Delay,Runtime,Threshold,Persistence,Checkpoint,Notes
+Proposed,0.4393871708902102,0.34694236325818384,0.0057896947008211005,0.003186608376649242,0.06627264379330496,0.03161746767504269,0.047829937998228524,0.16962962583811195,138.99157919999925,0.6,8,ho_lln\mydata_run\results\models\proposed_best.pt,Full proposed model; theta and N_p selected on Dataset-1 validation only; Dataset-2 external/source-shift evaluation only.

@@ -1,0 +1,15 @@
+split,family,method,ate_attack
+test_town,gradual_pulloff,A0_ins_gnss,6.385293985027481
+test_town,gradual_pulloff,A_fixed_gate,6.379307780629071
+test_town,gradual_pulloff,B_raim,6.379307780629071
+test_town,gradual_pulloff,C_hard_gate,11.18036670777693
+test_town,gradual_pulloff,D_soft_adapt,7.134504211548981
+test_town,gradual_pulloff,E_hybrid,11.116996135930142
+test_town,gradual_pulloff,F_oracle,11.04491778672509
+test_town,random_walk,A0_ins_gnss,6.614842457610551
+test_town,random_walk,A_fixed_gate,6.610400158467782
+test_town,random_walk,B_raim,6.551737781317131
+test_town,random_walk,C_hard_gate,12.22717398409463
+test_town,random_walk,D_soft_adapt,10.02588784368105
+test_town,random_walk,E_hybrid,12.085114003972073
+test_town,random_walk,F_oracle,10.27255403457528

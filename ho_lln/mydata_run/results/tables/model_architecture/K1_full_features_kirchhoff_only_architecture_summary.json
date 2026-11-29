@@ -1,0 +1,434 @@
+{
+  "variant_name": "K1_full_features_kirchhoff_only",
+  "build_info": {
+    "model_name": "KirchhoffLiquidSpoofDetector",
+    "variant_name": "K1_full_features_kirchhoff_only",
+    "variant_group": "high_order_comparison",
+    "model_type": "proposed",
+    "use_residual_evolution": true,
+    "use_weak_accumulation": true,
+    "use_kirchhoff_exchange": true,
+    "use_third_order": false,
+    "temporal_block": "gru",
+    "input_dim": 9,
+    "feature_columns": [
+      "xi_eta_east_scaled",
+      "xi_eta_north_scaled",
+      "xi_eta_dot_east_scaled",
+      "xi_eta_dot_north_scaled",
+      "xi_eta_ddot_east_scaled",
+      "xi_eta_ddot_north_scaled",
+      "xi_q_scaled",
+      "xi_accum_log_scaled",
+      "xi_nu"
+    ],
+    "total_parameters": 44034,
+    "trainable_parameters": 44034,
+    "status": "PASSED"
+  },
+  "module_summary": {
+    "model": "ProposedSpoofingModel",
+    "model_config": {
+      "model_name": "KirchhoffLiquidSpoofDetector",
+      "model_type": "proposed",
+      "input_dim": 9,
+      "feature_columns": [
+        "xi_eta_east_scaled",
+        "xi_eta_north_scaled",
+        "xi_eta_dot_east_scaled",
+        "xi_eta_dot_north_scaled",
+        "xi_eta_ddot_east_scaled",
+        "xi_eta_ddot_north_scaled",
+        "xi_q_scaled",
+        "xi_accum_log_scaled",
+        "xi_nu"
+      ],
+      "hidden_dim": 64,
+      "branch_state_dim": 32,
+      "fusion_dim": 64,
+      "dropout": 0.1,
+      "use_residual_evolution": true,
+      "use_weak_accumulation": true,
+      "use_kirchhoff_exchange": true,
+      "use_third_order": false,
+      "temporal_block": "gru",
+      "output_head_input": "hidden_and_velocity",
+      "causal_history_only": true,
+      "raw_shortcut_columns_used": false,
+      "threshold_applied_inside_model": false,
+      "alarm_rule_applied_inside_model": false
+    },
+    "parameter_counts": {
+      "total_parameters": 44034,
+      "trainable_parameters": 44034,
+      "non_trainable_parameters": 0
+    },
+    "input_contract": {
+      "input_dim": 9,
+      "feature_columns": [
+        "xi_eta_east_scaled",
+        "xi_eta_north_scaled",
+        "xi_eta_dot_east_scaled",
+        "xi_eta_dot_north_scaled",
+        "xi_eta_ddot_east_scaled",
+        "xi_eta_ddot_north_scaled",
+        "xi_q_scaled",
+        "xi_accum_log_scaled",
+        "xi_nu"
+      ],
+      "uses_only_scaled_xi": true,
+      "raw_shortcut_columns_used": false
+    },
+    "ablation_summary": {
+      "is_full_model": false,
+      "disabled_components": [
+        "third_order",
+        "liquid_second_order_dynamics"
+      ],
+      "runtime_intervention_variant": "full",
+      "runtime_intervention_active": false,
+      "use_residual_evolution": true,
+      "use_weak_accumulation": true,
+      "use_kirchhoff_exchange": true,
+      "use_third_order": false,
+      "temporal_block": "gru",
+      "threshold_inside_model": false,
+      "alarm_rule_inside_model": false
+    },
+    "runtime_intervention_variant": "full",
+    "modules": {
+      "evidence_encoder": {
+        "module": "EvidenceEncoder",
+        "config": {
+          "input_dim": 9,
+          "instantaneous_input_dim": 3,
+          "evolution_input_dim": 4,
+          "persistence_input_dim": 2,
+          "instantaneous_branch_dim": 32,
+          "evolution_branch_dim": 32,
+          "persistence_branch_dim": 32,
+          "dropout": 0.1,
+          "use_residual_evolution": true,
+          "use_weak_accumulation": true,
+          "require_exact_input_dim": true,
+          "feature_columns": [
+            "xi_eta_east_scaled",
+            "xi_eta_north_scaled",
+            "xi_eta_dot_east_scaled",
+            "xi_eta_dot_north_scaled",
+            "xi_eta_ddot_east_scaled",
+            "xi_eta_ddot_north_scaled",
+            "xi_q_scaled",
+            "xi_accum_log_scaled",
+            "xi_nu"
+          ]
+        },
+        "branch_dims": {
+          "instantaneous": 32,
+          "evolution": 32,
+          "persistence": 32
+        },
+        "shared_state_dim": 32,
+        "input_feature_columns": [
+          "xi_eta_east_scaled",
+          "xi_eta_north_scaled",
+          "xi_eta_dot_east_scaled",
+          "xi_eta_dot_north_scaled",
+          "xi_eta_ddot_east_scaled",
+          "xi_eta_ddot_north_scaled",
+          "xi_q_scaled",
+          "xi_accum_log_scaled",
+          "xi_nu"
+        ],
+        "ablation_support": {
+          "use_residual_evolution": true,
+          "use_weak_accumulation": true
+        },
+        "raw_shortcut_columns_used": false
+      },
+      "kirchhoff_exchange": {
+        "module": "KirchhoffExchange",
+        "config": {
+          "state_dim": 32,
+          "conductance_hidden_dim": 32,
+          "dropout": 0.1,
+          "enabled": true,
+          "symmetric_conductance": true,
+          "exchange_scale": 0.5,
+          "clamp_conductance_min": 0.0,
+          "clamp_conductance_max": 1.0
+        },
+        "enabled": true,
+        "symmetric_conductance": true,
+        "exchange_formula": "s_i_bar = s_i + 0.5 * sum_j C_ij * (s_j - s_i)",
+        "ablation_support": {
+          "use_kirchhoff_exchange_false_identity_pass_through": true
+        }
+      },
+      "high_order_fusion": {
+        "module": "HighOrderFusion",
+        "config": {
+          "state_dim": 32,
+          "fusion_dim": 64,
+          "dropout": 0.1,
+          "use_third_order": false,
+          "use_third_order_bottleneck": false,
+          "pairwise_bottleneck_scale": 0.15,
+          "activation": "tanh"
+        },
+        "fusion_mode": "standard",
+        "fusion_input_dim": 128,
+        "fusion_output_dim": 64,
+        "third_order_formula": "j_t = I * E * P",
+        "fusion_formula": "zeta_t = tanh(W_H [I, E, P, I*E*P] + b_H)",
+        "runtime_disable_third_order": false,
+        "ablation_support": {
+          "use_third_order_true_uses_j_t": false,
+          "runtime_no_third_order_sets_j_t_zero": false,
+          "interaction_bottleneck_uses_raw_branch_bypass": true,
+          "interaction_bottleneck_pairwise_scale": 0.15
+        }
+      },
+      "temporal_block": {
+        "module": "GRUTemporalBlock",
+        "temporal_block": "gru",
+        "config": {
+          "temporal_block": "gru",
+          "input_dim": 64,
+          "hidden_dim": 64,
+          "velocity_dim": 64,
+          "dropout": 0.1,
+          "gru_num_layers": 1,
+          "gru_bidirectional": false,
+          "simple_tau_min": 0.05,
+          "simple_tau_max": 10.0,
+          "use_delta_t": true,
+          "max_delta_t": 5.0,
+          "reset_state_at_segment_start": true
+        },
+        "uses_second_order_velocity": false,
+        "velocity_sequence_is_zero": true,
+        "ablation_role": "no_liquid_dynamics",
+        "causal": true,
+        "bidirectional": false,
+        "uses_future_rows": false
+      },
+      "output_head": {
+        "module": "OutputHead",
+        "config": {
+          "hidden_dim": 64,
+          "velocity_dim": 64,
+          "input_mode": "hidden_and_velocity",
+          "head_hidden_dim": 64,
+          "dropout": 0.1,
+          "use_layer_norm": false,
+          "output_dim": 1,
+          "probability_activation": "sigmoid"
+        },
+        "head_input_dim": 128,
+        "formula": "p_hat_t = sigmoid(w_o^T [h_t, v_t] + b_o)",
+        "threshold_applied_here": false,
+        "alarm_rule_applied_here": false,
+        "note": "Threshold and N_p alarm confirmation are handled by Step 10 evaluation code."
+      }
+    },
+    "evaluation_note": {
+      "threshold_inside_model": false,
+      "alarm_rule_inside_model": false,
+      "step10_used_for_threshold_and_alarm": true,
+      "synthetic_step10_theta_not_final_model_threshold": true,
+      "runtime_intervention_for_frozen_ablation_only": true
+    }
+  },
+  "forward_sanity_check": {
+    "status": "PASSED",
+    "expected_probability_shape": [
+      2,
+      16
+    ],
+    "actual_probability_shape": [
+      2,
+      16
+    ],
+    "finite_probabilities": true,
+    "finite_logits": true,
+    "probability_min": 0.0,
+    "probability_max": 0.5014211535453796,
+    "probability_mean": 0.473430335521698,
+    "probability_range_ok": true,
+    "output_shape_summary": {
+      "logits": [
+        2,
+        16
+      ],
+      "probabilities": [
+        2,
+        16
+      ],
+      "hidden_sequence": [
+        2,
+        16,
+        64
+      ],
+      "velocity_sequence": [
+        2,
+        16,
+        64
+      ],
+      "padding_mask": [
+        2,
+        16
+      ],
+      "loss_mask": [
+        2,
+        16
+      ],
+      "labels": [
+        2,
+        16
+      ],
+      "delta_t": [
+        2,
+        16
+      ]
+    },
+    "diagnostics": {
+      "shape_summary": {
+        "logits": [
+          2,
+          16
+        ],
+        "probabilities": [
+          2,
+          16
+        ],
+        "hidden_sequence": [
+          2,
+          16,
+          64
+        ],
+        "velocity_sequence": [
+          2,
+          16,
+          64
+        ],
+        "padding_mask": [
+          2,
+          16
+        ],
+        "loss_mask": [
+          2,
+          16
+        ],
+        "labels": [
+          2,
+          16
+        ],
+        "delta_t": [
+          2,
+          16
+        ]
+      },
+      "runtime_intervention_variant": "full",
+      "probability_summary": {
+        "count": 31,
+        "mean": 0.48870226740837097,
+        "std": 0.005457502789795399,
+        "min": 0.48111656308174133,
+        "max": 0.5014211535453796
+      },
+      "conductance_statistics": {
+        "conductance_ie": {
+          "count": 31,
+          "mean": 0.5107055902481079,
+          "std": 0.0252633485943079,
+          "min": 0.4536379277706146,
+          "max": 0.5696594715118408
+        },
+        "conductance_ip": {
+          "count": 31,
+          "mean": 0.5231966376304626,
+          "std": 0.022666560485959053,
+          "min": 0.4701263904571533,
+          "max": 0.571983814239502
+        },
+        "conductance_ep": {
+          "count": 31,
+          "mean": 0.5318908095359802,
+          "std": 0.017109757289290428,
+          "min": 0.48940229415893555,
+          "max": 0.5663231015205383
+        }
+      },
+      "fusion_statistics": {
+        "fused_state": {
+          "count": 1984,
+          "mean": -0.06308522075414658,
+          "std": 0.4059749245643616,
+          "min": -0.8503915071487427,
+          "max": 0.7265808582305908
+        },
+        "third_order_state": {
+          "count": 992,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "fusion_input": {
+          "count": 3968,
+          "mean": 0.37233224511146545,
+          "std": 0.2203882336616516,
+          "min": 0.0,
+          "max": 0.6857192516326904
+        }
+      },
+      "temporal_statistics": {
+        "hidden_sequence": {
+          "count": 1984,
+          "mean": 0.02694571390748024,
+          "std": 0.256937175989151,
+          "min": -0.7194318771362305,
+          "max": 0.6864440441131592
+        },
+        "velocity_sequence": {
+          "count": 1984,
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "gru_final_layer_hidden": {
+          "count": 128,
+          "mean": 0.00809737853705883,
+          "std": 0.22243541479110718,
+          "min": -0.7025353312492371,
+          "max": 0.6492758393287659
+        }
+      },
+      "head_statistics": {
+        "logits": {
+          "count": 31,
+          "mean": -0.04520309343934059,
+          "std": 0.021838951855897903,
+          "min": -0.07556965947151184,
+          "max": 0.005684558302164078
+        },
+        "probabilities": {
+          "count": 31,
+          "mean": 0.48870226740837097,
+          "std": 0.005457502789795399,
+          "min": 0.48111656308174133,
+          "max": 0.5014211535453796
+        },
+        "head_input": {
+          "count": 3968,
+          "mean": 0.013472856022417545,
+          "std": 0.18218088150024414,
+          "min": -0.7194318771362305,
+          "max": 0.6864440441131592
+        }
+      }
+    }
+  }
+}

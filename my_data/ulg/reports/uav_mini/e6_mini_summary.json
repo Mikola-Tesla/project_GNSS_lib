@@ -1,0 +1,19 @@
+{
+  "mode": "reduced_no_crossfit",
+  "reference_flights": 9,
+  "reference_windows": 875,
+  "real_flights": 5,
+  "real_windows": 129,
+  "missing_features": 56,
+  "missing_frac_mean": 0.006835227272727273,
+  "mean_conf": 0.9823791667394289,
+  "verdict_frac": {
+    "nominal": 0.0,
+    "spoof": 1.0,
+    "gps_degrade": 0.0,
+    "sensor_fault": 0.0
+  },
+  "frac_with_alert_episode": 1.0,
+  "verdicts_reliable": true,
+  "note": "Сокращённый режим: обучение без кросс-валидации, без конформных множеств и без гейта распределения. Числа несопоставимы с E6 отчёта."
+}

@@ -1,0 +1,4 @@
+family,gps_degrade,nominal,sensor_fault,spoof
+gps_degrade,2,100,248,1277
+nominal,0,470,296,1093
+spoof,0,24,24,299

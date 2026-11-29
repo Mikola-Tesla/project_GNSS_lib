@@ -1,0 +1,20 @@
+{
+ "author_dataset": {
+  "source": "lightweight_privacy/cpts_539_drone/data.zip",
+  "files": 119,
+  "normal_files": 48,
+  "attack_files": 71,
+  "skipped_files": 6,
+  "windows": 26742,
+  "mse_median_normal_files": 0.4755,
+  "mse_median_attack_files": 7564.1411,
+  "alarm_frac_normal_files": 0.1348,
+  "alarm_frac_attack_files": 0.9042,
+  "mse_median_normal_windows": 0.6113,
+  "mse_median_attack_windows": 72095.3047,
+  "alarm_frac_normal_windows": 0.2788,
+  "alarm_frac_attack_windows": 0.9388,
+  "auroc_windows": 0.9468
+ },
+ "note": "Авторский чекпойнт и авторский скалер на авторских же файлах. Пропущенные файлы записаны без заряда батареи. Ошибка и доля тревог в таблице отчёта это медиана и среднее по файлам, AUROC считается по окнам."
+}

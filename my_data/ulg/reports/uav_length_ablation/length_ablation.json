@@ -1,0 +1,73 @@
+{
+  "reference": {
+    "flights": 94,
+    "windows": 8986,
+    "windows_per_flight_median": 96.5,
+    "windows_per_flight_min": 54,
+    "windows_per_flight_max": 140
+  },
+  "real": {
+    "flights": 112,
+    "windows": 3866,
+    "windows_per_flight_median": 24.5,
+    "windows_per_flight_min": 5,
+    "windows_per_flight_max": 166
+  },
+  "verdicts_plain": {
+    "nominal": 100,
+    "spoof": 0,
+    "gps_degrade": 10,
+    "sensor_fault": 2
+  },
+  "verdicts_run_normalised": {
+    "nominal": 101,
+    "spoof": 0,
+    "gps_degrade": 9,
+    "sensor_fault": 2
+  },
+  "by_folder_plain": {
+    "1 нормальный полет": {
+      "nominal": 32
+    },
+    "2 асинхронные атаки": {
+      "nominal": 11,
+      "gps_degrade": 1
+    },
+    "3 синхронные атаки": {
+      "nominal": 27,
+      "gps_degrade": 2
+    },
+    "4 аномалия гпс": {
+      "nominal": 25,
+      "sensor_fault": 2,
+      "gps_degrade": 2
+    },
+    "5. Глушение GPS": {
+      "nominal": 5,
+      "gps_degrade": 5
+    }
+  },
+  "by_folder_run_normalised": {
+    "1 нормальный полет": {
+      "nominal": 32
+    },
+    "2 асинхронные атаки": {
+      "nominal": 12
+    },
+    "3 синхронные атаки": {
+      "nominal": 27,
+      "gps_degrade": 2
+    },
+    "4 аномалия гпс": {
+      "nominal": 25,
+      "sensor_fault": 2,
+      "gps_degrade": 2
+    },
+    "5. Глушение GPS": {
+      "nominal": 5,
+      "gps_degrade": 5
+    }
+  },
+  "mean_conf_plain": 0.983,
+  "mean_conf_run_normalised": 0.991
+}

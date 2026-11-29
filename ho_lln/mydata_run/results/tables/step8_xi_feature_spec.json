@@ -1,0 +1,52 @@
+{
+  "raw_xi_feature_columns": [
+    "xi_eta_east",
+    "xi_eta_north",
+    "xi_eta_dot_east",
+    "xi_eta_dot_north",
+    "xi_eta_ddot_east",
+    "xi_eta_ddot_north",
+    "xi_q",
+    "xi_accum_log",
+    "xi_nu"
+  ],
+  "scaled_xi_feature_columns": [
+    "xi_eta_east_scaled",
+    "xi_eta_north_scaled",
+    "xi_eta_dot_east_scaled",
+    "xi_eta_dot_north_scaled",
+    "xi_eta_ddot_east_scaled",
+    "xi_eta_ddot_north_scaled",
+    "xi_q_scaled",
+    "xi_accum_log_scaled",
+    "xi_nu"
+  ],
+  "recommended_model_input_columns": [
+    "xi_eta_east_scaled",
+    "xi_eta_north_scaled",
+    "xi_eta_dot_east_scaled",
+    "xi_eta_dot_north_scaled",
+    "xi_eta_ddot_east_scaled",
+    "xi_eta_ddot_north_scaled",
+    "xi_q_scaled",
+    "xi_accum_log_scaled",
+    "xi_nu"
+  ],
+  "label_column": "Data Type",
+  "group_columns": [
+    "segment_id",
+    "xi_split",
+    "xi_source_dataset"
+  ],
+  "time_columns": [
+    "within_segment_index",
+    "delta_t_seconds"
+  ],
+  "usage_rule": {
+    "proposed_model_uses_same_xi_as_baselines": true,
+    "baselines_use_same_scaled_xi_columns": true,
+    "raw_shortcut_columns_not_used": true,
+    "scaler_fit_on_dataset1_train_only": true,
+    "validation_test_external_not_used_for_scaler_fit": true
+  }
+}

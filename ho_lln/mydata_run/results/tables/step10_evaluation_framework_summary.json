@@ -1,0 +1,61 @@
+{
+  "step": "step10",
+  "purpose": "evaluation metrics, threshold selection, and alarm-rule sanity check",
+  "note": "This is a synthetic framework sanity check only. Final model thresholds will be selected later using real validation predictions.",
+  "selected_threshold": 0.55,
+  "selected_persistence": 1,
+  "selection_report_path": "ho_lln\\mydata_run\\results\\tables\\threshold_selection\\step10_sanity_check_threshold_selection.json",
+  "selected_candidate": {
+    "threshold": 0.55,
+    "persistence": 1,
+    "auprc": 1.0,
+    "auroc": 1.0,
+    "f1": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "fpr": 0.0,
+    "attack_detection_rate": 1.0,
+    "mean_detection_delay_seconds": 0.0,
+    "mean_detection_delay_rows": 0.0,
+    "normal_segment_far": 0.0,
+    "tp": 4,
+    "fp": 0,
+    "tn": 18,
+    "fn": 0,
+    "support": 22,
+    "feasible": true,
+    "feasibility_reason": "passed_constraints",
+    "objective_value": 1.0
+  },
+  "selected_eval_primary_metrics": {
+    "AUPRC": 1.0,
+    "F1": 1.0,
+    "FPR": 0.0,
+    "Attack Detection Rate": 1.0,
+    "Detection Delay": 0.0
+  },
+  "selected_eval_secondary_metrics": {
+    "AUROC": 1.0,
+    "Precision": 1.0,
+    "Recall": 1.0,
+    "Runtime": 0.0,
+    "Normal-Segment FAR": 0.0
+  },
+  "validation_only_guard_passed": true,
+  "validation_only_guard_error": "Invalid threshold selection split. Validation-only rule failed: {'passed': False, 'selection_split': 'test', 'is_validation_split': False, 'violations': [\"Threshold selection must use validation only, got split='test'.\", 'Internal test split cannot be used for threshold selection.'], 'forbid_train_selection': True, 'forbid_test_selection': True, 'forbid_external_selection': True, 'forbid_online_selection': True}",
+  "locked_primary_metrics": [
+    "AUPRC",
+    "F1",
+    "FPR",
+    "Attack Detection Rate",
+    "Detection Delay"
+  ],
+  "secondary_metrics": [
+    "AUROC",
+    "Precision",
+    "Recall",
+    "Runtime",
+    "Normal-Segment FAR"
+  ],
+  "final_step10_status": "PASSED"
+}

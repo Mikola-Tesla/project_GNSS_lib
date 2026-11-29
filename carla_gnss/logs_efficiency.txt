@@ -1,0 +1,47 @@
+python.exe : carla_gnss/scripts/eff_check.py:49: DeprecationWarning: torch.ao.quantizatio
+n is deprecated and will be removed in 2.10.
+строка:3 знак:1
++ & $py -u "$d/scripts/eff_check.py" --repo $d --features "$d/features" ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (removed in 2.10. :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+For migrations of users:
+1. Eager mode quantization (torch.ao.quantization.quantize, torch.ao.quantization.quantize_dynamic), please migrate to
+use torchao eager mode quantize_ API instead
+2. FX graph mode quantization (torch.ao.quantization.quantize_fx.prepare_fx,torch.ao.quantization.quantize_fx.convert_f
+x, please migrate to use torchao pt2e quantization API instead (prepare_pt2e, convert_pt2e)
+3. pt2e quantization has been migrated to torchao (https://github.com/pytorch/ao/tree/main/torchao/quantization/pt2e)
+see https://github.com/pytorch/ao/issues/2259 for more details
+  variants["int8_dynamic"] = torch.ao.quantization.quantize_dynamic(
+<venv>/Lib/site-packages/torch/ao/nn/quantized/dynamic/modules/rnn.py:162:
+UserWarning: torch.quantize_per_tensor, torch.quantize_per_channel and other quantized tensor creation functions that p
+roduce tensors with dtype torch.quint8, torch.qint8, and torch.qint32 are deprecated and will be removed in a future Py
+Torch release. Please see https://github.com/pytorch/pytorch/issues/184982 for more information. (Triggered internally
+at C:/actions-runner/_work/pytorch/pytorch/aten/src/ATen/quantized/Quantizer.cpp:116.)
+  w_ih = torch.quantize_per_tensor(
+  val 100/198
+  test_town 100/594
+  test_town 200/594
+  test_town 300/594
+  test_town 400/594
+  test_town 500/594
+fp32: scored test_town in 537s
+fp32          size  412.9 KB  lat 0.382/0.726 ms  AUC 0.9636  PR 0.7706  TPR@1% 0.7606
+  test_town 100/594
+  test_town 200/594
+  test_town 300/594
+  test_town 400/594
+  test_town 500/594
+fp16: scored test_town in 1133s
+fp16          size  208.3 KB  lat 0.646/1.236 ms  AUC 0.9636  PR 0.7707  TPR@1% 0.7605
+  test_town 100/594
+  test_town 200/594
+  test_town 300/594
+  test_town 400/594
+  test_town 500/594
+int8_dynamic: scored test_town in 1746s
+int8_dynamic  size  111.8 KB  lat 1.353/2.996 ms  AUC 0.9512  PR 0.7442  TPR@1% 0.7352
+
+wrote carla_gnss/results_mine/efficiency/efficiency_check.csv
+threshold (val 1% FPR) = 0.9371; torch 2.13.0+cpu; threads 1

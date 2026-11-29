@@ -1,0 +1,64 @@
+{
+  "files": 112,
+  "rows_total": 505287,
+  "rows_valid": 502826,
+  "threshold": 0.6,
+  "persistence": 8,
+  "order_agreement": 1.0,
+  "overall_threshold": {
+    "rows": 502826,
+    "positives": 203351,
+    "auroc": 0.439387,
+    "auprc": 0.346942,
+    "f1": 0.00579,
+    "precision": 0.031617,
+    "recall": 0.003187,
+    "fpr": 0.066273
+  },
+  "overall_best_threshold": {
+    "threshold": 0.1461,
+    "f1": 0.404856,
+    "precision": 0.366187,
+    "recall": 0.452656,
+    "fpr": 0.532001
+  },
+  "by_family": {
+    "nominal": {
+      "rows": 292941,
+      "share": 0.5826,
+      "mean_prob": 0.2569,
+      "alarm_frac": 0.0627
+    },
+    "spoof": {
+      "rows": 39107,
+      "share": 0.0778,
+      "mean_prob": 0.2092,
+      "alarm_frac": 0.0007,
+      "detect_rate_at_theta": 0.0007
+    },
+    "gps_degrade": {
+      "rows": 164244,
+      "share": 0.3266,
+      "mean_prob": 0.2044,
+      "alarm_frac": 0.0038,
+      "detect_rate_at_theta": 0.0038
+    },
+    "unlabelled": {
+      "rows": 4394,
+      "share": 0.0087,
+      "mean_prob": 0.2243,
+      "alarm_frac": 0.0303,
+      "detect_rate_at_theta": 0.0303
+    }
+  },
+  "family_vs_nominal": {
+    "spoof": {
+      "auroc": 0.445667,
+      "auprc": 0.097778
+    },
+    "gps_degrade": {
+      "auroc": 0.440888,
+      "auprc": 0.306824
+    }
+  }
+}

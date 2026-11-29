@@ -1,0 +1,325 @@
+{
+  "residual_builder_report": {
+    "dataset_summaries": {
+      "dataset1": {
+        "dataset_key": "dataset1",
+        "input_path": "ho_lln\\mydata_run\\data\\interim\\dataset1_physical.csv",
+        "output_path": "ho_lln\\mydata_run\\data\\interim\\dataset1_residual.csv",
+        "input_rows": 62042,
+        "output_rows": 62042,
+        "input_columns": 52,
+        "output_columns": 58,
+        "segments": 27,
+        "total_rows": 62042,
+        "residual_finite_rows": 62010,
+        "valid_residual_rows": 61973,
+        "invalid_residual_rows": 69,
+        "valid_normal_residual_rows": 46263,
+        "valid_attack_residual_rows": 15710,
+        "gnss_valid_rows": 62010,
+        "motion_valid_rows": 61973,
+        "preliminary_nu_rows": 62010,
+        "invalid_reason_counts": {
+          "invalid_delta_t": 32,
+          "invalid_gnss_displacement": 32,
+          "invalid_motion_displacement": 69,
+          "invalid_preliminary_transition": 32,
+          "nonfinite_residual": 32
+        },
+        "required_columns_present": [
+          "segment_id",
+          "within_segment_index",
+          "Data Type",
+          "delta_t_seconds",
+          "delta_pos_g_east_m",
+          "delta_pos_g_north_m",
+          "delta_pos_u_east_m",
+          "delta_pos_u_north_m",
+          "gnss_displacement_valid",
+          "motion_displacement_valid",
+          "nu_prelim"
+        ],
+        "required_columns_missing": [],
+        "output_columns_added": [
+          "residual_east_m",
+          "residual_north_m",
+          "residual_norm_m",
+          "residual_finite",
+          "nu",
+          "residual_invalid_reason"
+        ],
+        "final_status": "PASSED"
+      },
+      "dataset1_normal": {
+        "dataset_key": "dataset1_normal",
+        "input_path": "ho_lln\\mydata_run\\data\\interim\\dataset1_normal_physical.csv",
+        "output_path": "ho_lln\\mydata_run\\data\\interim\\dataset1_normal_residual.csv",
+        "input_rows": 46287,
+        "output_rows": 46287,
+        "input_columns": 52,
+        "output_columns": 58,
+        "segments": 18,
+        "total_rows": 46287,
+        "residual_finite_rows": 46265,
+        "valid_residual_rows": 46263,
+        "invalid_residual_rows": 24,
+        "valid_normal_residual_rows": 46263,
+        "valid_attack_residual_rows": 0,
+        "gnss_valid_rows": 46265,
+        "motion_valid_rows": 46263,
+        "preliminary_nu_rows": 46265,
+        "invalid_reason_counts": {
+          "invalid_delta_t": 22,
+          "invalid_gnss_displacement": 22,
+          "invalid_motion_displacement": 24,
+          "invalid_preliminary_transition": 22,
+          "nonfinite_residual": 22
+        },
+        "required_columns_present": [
+          "segment_id",
+          "within_segment_index",
+          "Data Type",
+          "delta_t_seconds",
+          "delta_pos_g_east_m",
+          "delta_pos_g_north_m",
+          "delta_pos_u_east_m",
+          "delta_pos_u_north_m",
+          "gnss_displacement_valid",
+          "motion_displacement_valid",
+          "nu_prelim"
+        ],
+        "required_columns_missing": [],
+        "output_columns_added": [
+          "residual_east_m",
+          "residual_north_m",
+          "residual_norm_m",
+          "residual_finite",
+          "nu",
+          "residual_invalid_reason"
+        ],
+        "final_status": "PASSED"
+      },
+      "dataset2": {
+        "dataset_key": "dataset2",
+        "input_path": "ho_lln\\mydata_run\\data\\interim\\dataset2_physical.csv",
+        "output_path": "ho_lln\\mydata_run\\data\\interim\\dataset2_residual.csv",
+        "input_rows": 505287,
+        "output_rows": 505287,
+        "input_columns": 52,
+        "output_columns": 58,
+        "segments": 2139,
+        "total_rows": 505287,
+        "residual_finite_rows": 503148,
+        "valid_residual_rows": 502826,
+        "invalid_residual_rows": 2461,
+        "valid_normal_residual_rows": 299475,
+        "valid_attack_residual_rows": 203351,
+        "gnss_valid_rows": 503148,
+        "motion_valid_rows": 503148,
+        "preliminary_nu_rows": 502826,
+        "invalid_reason_counts": {
+          "invalid_delta_t": 2139,
+          "invalid_gnss_displacement": 2139,
+          "invalid_motion_displacement": 2139,
+          "invalid_preliminary_transition": 2461,
+          "nonfinite_residual": 2139
+        },
+        "required_columns_present": [
+          "segment_id",
+          "within_segment_index",
+          "Data Type",
+          "delta_t_seconds",
+          "delta_pos_g_east_m",
+          "delta_pos_g_north_m",
+          "delta_pos_u_east_m",
+          "delta_pos_u_north_m",
+          "gnss_displacement_valid",
+          "motion_displacement_valid",
+          "nu_prelim"
+        ],
+        "required_columns_missing": [],
+        "output_columns_added": [
+          "residual_east_m",
+          "residual_north_m",
+          "residual_norm_m",
+          "residual_finite",
+          "nu",
+          "residual_invalid_reason"
+        ],
+        "final_status": "PASSED"
+      },
+      "dataset3": {
+        "dataset_key": "dataset3",
+        "input_path": "ho_lln\\mydata_run\\data\\interim\\dataset3_physical.csv",
+        "output_path": "ho_lln\\mydata_run\\data\\interim\\dataset3_residual.csv",
+        "input_rows": 636,
+        "output_rows": 636,
+        "input_columns": 52,
+        "output_columns": 58,
+        "segments": 1,
+        "total_rows": 636,
+        "residual_finite_rows": 635,
+        "valid_residual_rows": 634,
+        "invalid_residual_rows": 2,
+        "valid_normal_residual_rows": 229,
+        "valid_attack_residual_rows": 405,
+        "gnss_valid_rows": 635,
+        "motion_valid_rows": 635,
+        "preliminary_nu_rows": 634,
+        "invalid_reason_counts": {
+          "invalid_delta_t": 1,
+          "invalid_gnss_displacement": 1,
+          "invalid_motion_displacement": 1,
+          "invalid_preliminary_transition": 2,
+          "nonfinite_residual": 1
+        },
+        "required_columns_present": [
+          "segment_id",
+          "within_segment_index",
+          "Data Type",
+          "delta_t_seconds",
+          "delta_pos_g_east_m",
+          "delta_pos_g_north_m",
+          "delta_pos_u_east_m",
+          "delta_pos_u_north_m",
+          "gnss_displacement_valid",
+          "motion_displacement_valid",
+          "nu_prelim"
+        ],
+        "required_columns_missing": [],
+        "output_columns_added": [
+          "residual_east_m",
+          "residual_north_m",
+          "residual_norm_m",
+          "residual_finite",
+          "nu",
+          "residual_invalid_reason"
+        ],
+        "final_status": "PASSED"
+      }
+    },
+    "residual_builder_config": {
+      "segment_column": "segment_id",
+      "order_column": "within_segment_index",
+      "label_column": "Data Type",
+      "delta_t_column": "delta_t_seconds",
+      "gnss_delta_east_column": "delta_pos_g_east_m",
+      "gnss_delta_north_column": "delta_pos_g_north_m",
+      "motion_delta_east_column": "delta_pos_u_east_m",
+      "motion_delta_north_column": "delta_pos_u_north_m",
+      "gnss_valid_column": "gnss_displacement_valid",
+      "motion_valid_column": "motion_displacement_valid",
+      "preliminary_nu_column": "nu_prelim",
+      "residual_east_column": "residual_east_m",
+      "residual_north_column": "residual_north_m",
+      "residual_norm_column": "residual_norm_m",
+      "residual_finite_column": "residual_finite",
+      "residual_valid_column": "nu",
+      "residual_invalid_reason_column": "residual_invalid_reason",
+      "max_delta_seconds": 5.0
+    },
+    "final_residual_builder_status": "PASSED"
+  },
+  "normal_statistics_summary": {
+    "dataset_key": "dataset1",
+    "split_name": "train",
+    "residual_input_path": "ho_lln\\mydata_run\\data\\interim\\dataset1_residual.csv",
+    "train_segments_path": "ho_lln\\mydata_run\\data\\splits\\dataset1_train_segments.json",
+    "total_dataset1_rows": 62042,
+    "total_dataset1_segments": 27,
+    "train_segment_count": 19,
+    "train_row_count": 43104,
+    "train_normal_valid_count": 32281,
+    "train_attack_valid_count": 10770,
+    "covariance_epsilon": 1e-06,
+    "residual_mean": [
+      -0.0116924981,
+      0.1196430959
+    ],
+    "residual_covariance_raw": [
+      [
+        1.9605173489,
+        -0.1158051976
+      ],
+      [
+        -0.1158051976,
+        1.425079153
+      ]
+    ],
+    "residual_covariance_regularized": [
+      [
+        1.9605183489,
+        -0.1158051976
+      ],
+      [
+        -0.1158051976,
+        1.425080153
+      ]
+    ],
+    "residual_inverse_covariance": [
+      [
+        0.5125293542,
+        0.0416492806
+      ],
+      [
+        0.0416492806,
+        0.7050994297
+      ]
+    ],
+    "residual_inverse_sqrt_covariance": [
+      [
+        0.7154101446,
+        0.0267895356
+      ],
+      [
+        0.0267895356,
+        0.8392745382
+      ]
+    ],
+    "train_normal_energy_count": 32281,
+    "train_normal_energy_median_mu_e": 0.2435323264,
+    "train_normal_energy_mean": 2.009983493,
+    "train_normal_energy_std": 67.6625507702,
+    "train_normal_energy_quantiles": {
+      "q00": 0.0,
+      "q01": 0.0024560715,
+      "q05": 0.0135501884,
+      "q10": 0.0279779006,
+      "q25": 0.0789883274,
+      "q50": 0.2435323264,
+      "q75": 0.588606339,
+      "q90": 1.0743756893,
+      "q95": 2.3012801686,
+      "q99": 18.1935238424,
+      "q100": 10133.5509084974
+    },
+    "leakage_rule": {
+      "statistics_use_dataset1_only": true,
+      "statistics_use_train_split_only": true,
+      "statistics_use_normal_labels_only": true,
+      "statistics_use_valid_residuals_only": true,
+      "validation_split_used": false,
+      "internal_test_split_used": false,
+      "dataset1_normal_used_as_independent_training_data": false,
+      "dataset2_used": false,
+      "dataset3_used": false,
+      "train_segment_count": 19,
+      "train_segments_preview": [
+        "dataset1_seg_0000",
+        "dataset1_seg_0001",
+        "dataset1_seg_0002",
+        "dataset1_seg_0003",
+        "dataset1_seg_0005",
+        "dataset1_seg_0006",
+        "dataset1_seg_0007",
+        "dataset1_seg_0008",
+        "dataset1_seg_0009",
+        "dataset1_seg_0011"
+      ]
+    },
+    "output_statistics_path": "ho_lln\\mydata_run\\results\\tables\\step7_normal_statistics.json",
+    "output_train_normal_samples_path": "ho_lln\\mydata_run\\data\\processed\\dataset1_train_normal_residual_samples.csv",
+    "final_status": "PASSED"
+  },
+  "final_step7_status": "PASSED"
+}

@@ -1,0 +1,12 @@
+features: 39  ckpt: carla_gnss/models/gru_monitor_v11.pt
+loaded: params 104737  file 413.8 KB
+val          198 seq   1425600 steps   260.5s
+test_town    594 seq   3504501 steps   646.2s
+test_attack  624 seq   3436800 steps   635.9s
+test_both    288 seq   1699152 steps   312.3s
+val         AUC 0.9632  PR 0.7559  TPR@1% 0.7058  TTA 1.00s  miss 0.0312  FAR 23.3/h
+test_town   AUC 0.9636  PR 0.7706  TPR@1% 0.7606  TTA 0.70s  miss 0.0069  FAR nan/h
+test_attack AUC 0.9170  PR 0.6570  TPR@1% 0.5050  TTA 1.60s  miss 0.1554  FAR nan/h
+test_both   AUC 0.8880  PR 0.5203  TPR@1% 0.5105  TTA 2.25s  miss 0.0556  FAR nan/h
+
+wrote carla_gnss/results_mine/metrics_gru_shipped.csv and metrics_by_family.csv

@@ -1,0 +1,2 @@
+Method,False Alarms,Attack-1 Delay,Attack-2 Delay,Mean Delay,Attack Detection Rate,F1,Precision,Recall,FPR,Threshold,Persistence,Checkpoint,Notes
+Proposed,29,16.0,54.0,35.0,1.0,0.8727272727272727,0.9205479452054794,0.8296296296296296,0.12663755458515283,0.6,8,ho_lln\mydata_run\results\models\proposed_best.pt,Full proposed model; theta and N_p selected on Dataset-1 validation only; Dataset-3 evaluated as one online ordered sequence.

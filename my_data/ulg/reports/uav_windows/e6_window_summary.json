@@ -1,0 +1,53 @@
+{
+  "reference_flights": 9,
+  "reference_windows": 875,
+  "real_flights": 112,
+  "real_windows": 3866,
+  "labelled_windows": 3833,
+  "window_accuracy": 0.201148,
+  "window_pred_frac": {
+    "nominal": 0.1539,
+    "spoof": 0.6961,
+    "gps_degrade": 0.0008,
+    "sensor_fault": 0.1492
+  },
+  "mean_conf": 0.70506,
+  "segments_total": 433,
+  "segments_scored": 326,
+  "segment_accuracy": 0.187117,
+  "segments_by_family": {
+    "nominal": {
+      "segments": 132,
+      "detected_as_self": 21,
+      "recall": 0.1591,
+      "pred_frac": {
+        "nominal": 0.159,
+        "spoof": 0.735,
+        "gps_degrade": 0.0,
+        "sensor_fault": 0.106
+      }
+    },
+    "spoof": {
+      "segments": 42,
+      "detected_as_self": 40,
+      "recall": 0.9524,
+      "pred_frac": {
+        "nominal": 0.048,
+        "spoof": 0.952,
+        "gps_degrade": 0.0,
+        "sensor_fault": 0.0
+      }
+    },
+    "gps_degrade": {
+      "segments": 152,
+      "detected_as_self": 0,
+      "recall": 0.0,
+      "pred_frac": {
+        "nominal": 0.046,
+        "spoof": 0.809,
+        "gps_degrade": 0.0,
+        "sensor_fault": 0.145
+      }
+    }
+  }
+}

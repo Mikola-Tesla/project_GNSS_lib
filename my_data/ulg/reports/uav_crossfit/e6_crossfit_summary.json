@@ -1,0 +1,111 @@
+{
+  "mode": "crossfit_no_conformal_no_gate",
+  "note": "Кросс-валидация по полётам внутри эталона, температура на out-of-fold вероятностях. Конформные множества и гейт распределения не строятся: для них нужны 20 калибровочных полётов на семейство.",
+  "reference_flights": 35,
+  "reference_windows": 3260,
+  "reference_per_family": {
+    "spoof": 9,
+    "gps_degrade": 9,
+    "nominal": 9,
+    "sensor_fault": 8
+  },
+  "reference_selfcheck": {
+    "flights": 35,
+    "windows": 3260,
+    "window_accuracy": 0.7156,
+    "window_macro_f1": 0.6676,
+    "flight_accuracy": 0.7714,
+    "flight_macro_f1": 0.7607,
+    "by_family": {
+      "nominal": {
+        "flights": 9,
+        "recall": 0.778,
+        "pred_frac": {
+          "nominal": 0.778,
+          "spoof": 0.222,
+          "gps_degrade": 0.0,
+          "sensor_fault": 0.0
+        }
+      },
+      "spoof": {
+        "flights": 9,
+        "recall": 0.333,
+        "pred_frac": {
+          "nominal": 0.556,
+          "spoof": 0.333,
+          "gps_degrade": 0.111,
+          "sensor_fault": 0.0
+        }
+      },
+      "gps_degrade": {
+        "flights": 9,
+        "recall": 1.0,
+        "pred_frac": {
+          "nominal": 0.0,
+          "spoof": 0.0,
+          "gps_degrade": 1.0,
+          "sensor_fault": 0.0
+        }
+      },
+      "sensor_fault": {
+        "flights": 8,
+        "recall": 1.0,
+        "pred_frac": {
+          "nominal": 0.0,
+          "spoof": 0.0,
+          "gps_degrade": 0.0,
+          "sensor_fault": 1.0
+        }
+      }
+    }
+  },
+  "real": {
+    "flights": 112,
+    "windows": 3866,
+    "labelled_windows": 3833,
+    "window_accuracy": 0.4902,
+    "segments_total": 433,
+    "segments_scored": 326,
+    "segment_accuracy": 0.4509,
+    "verdict_frac": {
+      "nominal": 0.509,
+      "spoof": 0.098,
+      "gps_degrade": 0.045,
+      "sensor_fault": 0.348
+    },
+    "mean_conf": 0.719,
+    "mean_missing_frac": 0.008,
+    "segments_by_family": {
+      "nominal": {
+        "segments": 132,
+        "recall": 0.947,
+        "pred_frac": {
+          "nominal": 0.947,
+          "spoof": 0.038,
+          "gps_degrade": 0.0,
+          "sensor_fault": 0.015
+        }
+      },
+      "spoof": {
+        "segments": 42,
+        "recall": 0.476,
+        "pred_frac": {
+          "nominal": 0.452,
+          "spoof": 0.476,
+          "gps_degrade": 0.048,
+          "sensor_fault": 0.024
+        }
+      },
+      "gps_degrade": {
+        "segments": 152,
+        "recall": 0.013,
+        "pred_frac": {
+          "nominal": 0.697,
+          "spoof": 0.27,
+          "gps_degrade": 0.013,
+          "sensor_fault": 0.02
+        }
+      }
+    }
+  }
+}

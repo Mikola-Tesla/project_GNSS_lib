@@ -1,0 +1,42 @@
+{
+  "final_status": "PASSED",
+  "checks": {
+    "dataset_key_is_expected": true,
+    "split_name_is_expected": true,
+    "step7_final_status_passed": true,
+    "enough_train_normal_samples": true,
+    "mu_e_is_finite_nonnegative": true,
+    "covariance_positive_definite": true,
+    "inverse_covariance_positive_definite": true,
+    "inverse_sqrt_covariance_positive_definite": true,
+    "all_leakage_checks_passed": true
+  },
+  "leakage_checks": {
+    "statistics_use_dataset1_only": true,
+    "statistics_use_train_split_only": true,
+    "statistics_use_normal_labels_only": true,
+    "statistics_use_valid_residuals_only": true,
+    "validation_split_used_false": true,
+    "internal_test_split_used_false": true,
+    "dataset1_normal_used_false": true,
+    "dataset2_used_false": true,
+    "dataset3_used_false": true
+  },
+  "dataset_key": "dataset1",
+  "split_name": "train",
+  "train_normal_valid_count": 32281,
+  "mu_e": 0.2435323264,
+  "covariance_min_eigenvalue": 1.4011070173,
+  "covariance_max_eigenvalue": 1.9844914846,
+  "covariance_condition_estimate": 1.416373953,
+  "inverse_covariance_min_eigenvalue": 0.5039074281,
+  "inverse_sqrt_covariance_min_eigenvalue": 0.709864373,
+  "energy_quantiles": {
+    "q50": 0.2435323264,
+    "q95": 2.3012801686,
+    "q99": 18.1935238424,
+    "q100": 10133.5509084974
+  },
+  "energy_outlier_warning": true,
+  "energy_outlier_note": "Extreme training-normal residual energy exists. This is not an automatic failure because Step 8 uses median mu_e and robust train-only xi scaling."
+}

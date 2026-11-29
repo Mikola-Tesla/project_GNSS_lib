@@ -1,0 +1,53 @@
+# служебное
+__pycache__/
+*.pyc
+.venv-tsad/
+.git_old/
+Thumbs.db
+desktop.ini
+
+# --- тяжёлые данные и сторонние клоны: в git не идут ---
+
+# реальные логи БПЛА (112 .ulg + метки, ~700 МБ)
+dataReal/
+
+# данные carla_gnss (пересобираются code/build_features.py)
+carla_gnss/dataset.zip
+carla_gnss/dataset/
+carla_gnss/data/
+carla_gnss/features/
+carla_gnss/features_smoke/
+carla_gnss/models/
+carla_gnss/results_mine/*.npz
+
+# данные ho_lln (публичный набор AV-GPS), описание в ho_lln/data_README.md
+ho_lln/data/
+
+# сторонние клоны репозиториев авторов
+ho_lln/repo/
+ho_lln/repo_paper/
+RNN-Time-series-Anomaly-Detection/
+uav_gnss_triage/
+lightweight_privacy/
+
+# --- рабочие артефакты прогона ---
+my_data/raw/
+my_data/ulg/*
+!my_data/ulg/reports/
+!my_data/ulg/*.csv
+!my_data/ulg/*.json
+my_data/mapped/*_avgps.csv
+my_data/mapped/convert_summary.json
+my_data/features/
+my_data/features_sih/
+my_data/reports/*
+!my_data/reports/rnn_mydata/
+!my_data/reports/lightweight_mydata/
+ho_lln/mydata_run/*
+!ho_lln/mydata_run/results/
+!ho_lln/mydata_run/results/tables/
+
+# тяжёлые сборки, дублирующие reports/
+carla_gnss/carla_gnss_report.zip
+carla_gnss/test_report_carla_gnss_spoofing.html
+protocols/report_task4_protocol.pdf

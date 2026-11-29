@@ -1,0 +1,243 @@
+{
+  "result": {
+    "model_name": "Proposed",
+    "split_name": "Dataset-1 Test",
+    "metrics": {
+      "auprc": 0.9845129157381368,
+      "auroc": 0.9933355068861767,
+      "theta": 0.6,
+      "persistence": 8,
+      "tp": 2065,
+      "fp": 19,
+      "tn": 6942,
+      "fn": 369,
+      "precision": 0.9908829174664108,
+      "recall": 0.8483976992604766,
+      "f1": 0.9141212926073484,
+      "fpr": 0.0027294928889527365,
+      "confirmed_positive_count": 2084,
+      "false_alarms": 19,
+      "attack_event_count": 2,
+      "detected_attack_event_count": 2,
+      "attack_detection_rate": 1.0,
+      "mean_detection_delay": 3.5,
+      "detection_delays": [
+        0.0,
+        7.0
+      ],
+      "attack_events": [
+        {
+          "event_id": 0,
+          "segment_id": "dataset1_seg_0019",
+          "start_index": 6965,
+          "end_index": 6994,
+          "start_position": 6965,
+          "end_position": 6994,
+          "detected": true,
+          "delay_seconds": 0.0
+        },
+        {
+          "event_id": 1,
+          "segment_id": "dataset1_seg_0019",
+          "start_index": 6997,
+          "end_index": 9400,
+          "start_position": 6997,
+          "end_position": 9400,
+          "detected": true,
+          "delay_seconds": 7.0
+        }
+      ],
+      "runtime_seconds": 11.060453800000687
+    },
+    "threshold": 0.6,
+    "persistence": 8,
+    "checkpoint_path": "ho_lln\\mydata_run\\results\\models\\proposed_best.pt",
+    "prediction_summary": {
+      "split_name": "test",
+      "rows": 9401,
+      "valid_rows": 9395,
+      "invalid_rows": 6,
+      "normal_valid_rows": 6961,
+      "attack_valid_rows": 2434,
+      "segments": 4,
+      "probability_min": 0.0014419256476685405,
+      "probability_max": 1.0,
+      "probability_mean": 0.26490432024002075,
+      "checkpoint_path": "ho_lln\\mydata_run\\results\\models\\proposed_best.pt",
+      "model_name": "Proposed"
+    },
+    "artifact_paths": {
+      "dataset1_table": "ho_lln\\mydata_run\\results\\tables\\dataset1_main_comparison.csv",
+      "dataset1_summary_json": "ho_lln\\mydata_run\\results\\tables\\dataset1_proposed_summary.json",
+      "validation_predictions_npz": "ho_lln\\mydata_run\\results\\tables\\dataset1_val_predictions.npz",
+      "test_predictions_npz": "ho_lln\\mydata_run\\results\\tables\\dataset1_test_predictions.npz",
+      "threshold_selection_json": "ho_lln\\mydata_run\\results\\tables\\proposed_threshold_selection.json",
+      "threshold_candidates_csv": "ho_lln\\mydata_run\\results\\tables\\proposed_threshold_candidates.csv"
+    }
+  },
+  "validation_prediction_summary": {
+    "split_name": "val",
+    "rows": 9537,
+    "valid_rows": 9527,
+    "invalid_rows": 10,
+    "normal_valid_rows": 7021,
+    "attack_valid_rows": 2506,
+    "segments": 4,
+    "probability_min": 0.0014639217406511307,
+    "probability_max": 1.0,
+    "probability_mean": 0.2712124288082123,
+    "checkpoint_path": "ho_lln\\mydata_run\\results\\models\\proposed_best.pt",
+    "model_name": "Proposed"
+  },
+  "test_prediction_summary": {
+    "split_name": "test",
+    "rows": 9401,
+    "valid_rows": 9395,
+    "invalid_rows": 6,
+    "normal_valid_rows": 6961,
+    "attack_valid_rows": 2434,
+    "segments": 4,
+    "probability_min": 0.0014419256476685405,
+    "probability_max": 1.0,
+    "probability_mean": 0.26490432024002075,
+    "checkpoint_path": "ho_lln\\mydata_run\\results\\models\\proposed_best.pt",
+    "model_name": "Proposed"
+  },
+  "threshold_selection": {
+    "theta": 0.6,
+    "persistence": 8,
+    "objective": "maximize_f1",
+    "monitor_split": "val",
+    "selected_metric_value": 0.9028279821390602,
+    "selected_candidate": {
+      "split": "val",
+      "theta": 0.6,
+      "persistence": 8,
+      "auprc": 0.9492220351707548,
+      "auroc": 0.9638039478645354,
+      "tp": 2123,
+      "fp": 74,
+      "tn": 6947,
+      "fn": 383,
+      "precision": 0.9663177059626764,
+      "recall": 0.8471667996807661,
+      "f1": 0.9028279821390602,
+      "fpr": 0.010539809143996581,
+      "confirmed_positive_count": 2197,
+      "false_alarms": 74,
+      "attack_event_count": 3,
+      "detected_attack_event_count": 3,
+      "attack_detection_rate": 1.0,
+      "mean_detection_delay": 56.666666666666664,
+      "detection_delays": [
+        154.0,
+        8.0,
+        8.0
+      ],
+      "attack_events": [
+        {
+          "event_id": 0,
+          "segment_id": "dataset1_seg_0020",
+          "start_index": 7027,
+          "end_index": 7470,
+          "start_position": 7027,
+          "end_position": 7470,
+          "detected": true,
+          "delay_seconds": 154.0
+        },
+        {
+          "event_id": 1,
+          "segment_id": "dataset1_seg_0020",
+          "start_index": 7474,
+          "end_index": 8109,
+          "start_position": 7474,
+          "end_position": 8109,
+          "detected": true,
+          "delay_seconds": 8.0
+        },
+        {
+          "event_id": 2,
+          "segment_id": "dataset1_seg_0020",
+          "start_index": 8111,
+          "end_index": 9536,
+          "start_position": 8111,
+          "end_position": 9536,
+          "detected": true,
+          "delay_seconds": 8.0
+        }
+      ],
+      "runtime_seconds": 0.04951170000094862,
+      "constraints_ok": true
+    },
+    "candidate_count": 190
+  },
+  "checkpoint_metadata": {
+    "checkpoint_path": "ho_lln\\mydata_run\\results\\models\\proposed_best.pt",
+    "checkpoint_epoch": 16,
+    "active_seed": 42,
+    "variant_name": "full",
+    "model_build_info": {
+      "model_name": "KirchhoffLiquidSpoofDetector",
+      "variant_name": "full",
+      "variant_group": "full",
+      "model_type": "proposed",
+      "use_residual_evolution": true,
+      "use_weak_accumulation": true,
+      "use_kirchhoff_exchange": true,
+      "use_third_order": true,
+      "temporal_block": "liquid_second_order",
+      "input_dim": 9,
+      "feature_columns": [
+        "xi_eta_east_scaled",
+        "xi_eta_north_scaled",
+        "xi_eta_dot_east_scaled",
+        "xi_eta_dot_north_scaled",
+        "xi_eta_ddot_east_scaled",
+        "xi_eta_ddot_north_scaled",
+        "xi_q_scaled",
+        "xi_accum_log_scaled",
+        "xi_nu"
+      ],
+      "total_parameters": 31554,
+      "trainable_parameters": 31554,
+      "status": "PASSED"
+    }
+  },
+  "val_dataset_summary": {
+    "split": "val",
+    "rows": 9537,
+    "segments": 4,
+    "windows": 20,
+    "feature_dim": 9,
+    "normal_rows": 7026,
+    "attack_rows": 2511,
+    "valid_rows": 9527,
+    "invalid_rows": 10,
+    "window_length": 512,
+    "stride": 512,
+    "include_last_partial": true,
+    "independent_windows": true
+  },
+  "test_dataset_summary": {
+    "split": "test",
+    "rows": 9401,
+    "segments": 4,
+    "windows": 20,
+    "feature_dim": 9,
+    "normal_rows": 6965,
+    "attack_rows": 2436,
+    "valid_rows": 9395,
+    "invalid_rows": 6,
+    "window_length": 512,
+    "stride": 512,
+    "include_last_partial": true,
+    "independent_windows": true
+  },
+  "leakage_rules": {
+    "threshold_selected_on_validation_only": true,
+    "test_not_used_for_threshold_selection": true,
+    "dataset2_not_used_for_threshold_selection": true,
+    "dataset3_not_used_for_threshold_selection": true,
+    "synthetic_step10_theta_not_used": true
+  }
+}

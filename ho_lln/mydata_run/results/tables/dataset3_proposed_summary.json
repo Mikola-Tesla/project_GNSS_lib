@@ -1,0 +1,286 @@
+{
+  "result": {
+    "model_name": "Proposed",
+    "split_name": "Dataset-3 Online",
+    "metrics": {
+      "auprc": 0.9660905625611926,
+      "auroc": 0.9227343792118173,
+      "theta": 0.6,
+      "persistence": 8,
+      "tp": 336,
+      "fp": 29,
+      "tn": 200,
+      "fn": 69,
+      "precision": 0.9205479452054794,
+      "recall": 0.8296296296296296,
+      "f1": 0.8727272727272727,
+      "fpr": 0.12663755458515283,
+      "confirmed_positive_count": 365,
+      "false_alarms": 29,
+      "attack_event_count": 2,
+      "detected_attack_event_count": 2,
+      "attack_detection_rate": 1.0,
+      "mean_detection_delay": 35.0,
+      "detection_delays": [
+        16.0,
+        54.0
+      ],
+      "attack_events": [
+        {
+          "event_id": 0,
+          "segment_id": "dataset3_seg_0000",
+          "start_index": 142,
+          "end_index": 322,
+          "start_position": 142,
+          "end_position": 322,
+          "detected": true,
+          "delay_seconds": 16.0
+        },
+        {
+          "event_id": 1,
+          "segment_id": "dataset3_seg_0000",
+          "start_index": 412,
+          "end_index": 635,
+          "start_position": 412,
+          "end_position": 635,
+          "detected": true,
+          "delay_seconds": 54.0
+        }
+      ],
+      "runtime_seconds": 0.45761039999706554,
+      "attack_1_delay": 16.0,
+      "attack_2_delay": 54.0,
+      "false_alarm_events": 2,
+      "false_alarm_event_details": [
+        {
+          "event_id": 0,
+          "segment_id": "dataset3_seg_0000",
+          "start_position": 8,
+          "end_position": 21,
+          "duration_steps": 14
+        },
+        {
+          "event_id": 1,
+          "segment_id": "dataset3_seg_0000",
+          "start_position": 331,
+          "end_position": 345,
+          "duration_steps": 15
+        }
+      ],
+      "dataset3_attack_event_details": [
+        {
+          "event_id": 0,
+          "segment_id": "dataset3_seg_0000",
+          "start_index": 142,
+          "end_index": 322,
+          "start_position": 142,
+          "end_position": 322,
+          "detected": true,
+          "delay_seconds": 16.0
+        },
+        {
+          "event_id": 1,
+          "segment_id": "dataset3_seg_0000",
+          "start_index": 412,
+          "end_index": 635,
+          "start_position": 412,
+          "end_position": 635,
+          "detected": true,
+          "delay_seconds": 54.0
+        }
+      ],
+      "row_level_false_alarms": 29,
+      "normal_alarm_event_count": 2
+    },
+    "threshold": 0.6,
+    "persistence": 8,
+    "checkpoint_path": "ho_lln\\mydata_run\\results\\models\\proposed_best.pt",
+    "prediction_summary": {
+      "split_name": "online",
+      "rows": 636,
+      "valid_rows": 634,
+      "invalid_rows": 2,
+      "normal_valid_rows": 229,
+      "attack_valid_rows": 405,
+      "segments": 1,
+      "probability_min": 0.003505336819216609,
+      "probability_max": 1.0,
+      "probability_mean": 0.626441478729248,
+      "checkpoint_path": "ho_lln\\mydata_run\\results\\models\\proposed_best.pt",
+      "model_name": "Proposed"
+    },
+    "artifact_paths": {
+      "dataset3_table": "ho_lln\\mydata_run\\results\\tables\\dataset3_online_case_study.csv",
+      "dataset3_summary_json": "ho_lln\\mydata_run\\results\\tables\\dataset3_proposed_summary.json",
+      "dataset3_predictions_npz": "ho_lln\\mydata_run\\results\\tables\\dataset3_online_predictions.npz",
+      "dataset3_predictions_csv": "ho_lln\\mydata_run\\results\\tables\\dataset3_online_predictions.csv",
+      "threshold_selection_json": "ho_lln\\mydata_run\\results\\tables\\proposed_threshold_selection.json"
+    }
+  },
+  "online_prediction_summary": {
+    "split_name": "online",
+    "rows": 636,
+    "valid_rows": 634,
+    "invalid_rows": 2,
+    "normal_valid_rows": 229,
+    "attack_valid_rows": 405,
+    "segments": 1,
+    "probability_min": 0.003505336819216609,
+    "probability_max": 1.0,
+    "probability_mean": 0.626441478729248,
+    "checkpoint_path": "ho_lln\\mydata_run\\results\\models\\proposed_best.pt",
+    "model_name": "Proposed"
+  },
+  "selected_threshold": {
+    "theta": 0.6,
+    "persistence": 8,
+    "source": "ho_lln\\mydata_run\\results\\tables\\proposed_threshold_selection.json",
+    "objective": "maximize_f1",
+    "selected_metric_value": 0.9028279821390602
+  },
+  "checkpoint_metadata": {
+    "checkpoint_path": "ho_lln\\mydata_run\\results\\models\\proposed_best.pt",
+    "checkpoint_epoch": 16,
+    "active_seed": 42,
+    "variant_name": "full",
+    "model_build_info": {
+      "model_name": "KirchhoffLiquidSpoofDetector",
+      "variant_name": "full",
+      "variant_group": "full",
+      "model_type": "proposed",
+      "use_residual_evolution": true,
+      "use_weak_accumulation": true,
+      "use_kirchhoff_exchange": true,
+      "use_third_order": true,
+      "temporal_block": "liquid_second_order",
+      "input_dim": 9,
+      "feature_columns": [
+        "xi_eta_east_scaled",
+        "xi_eta_north_scaled",
+        "xi_eta_dot_east_scaled",
+        "xi_eta_dot_north_scaled",
+        "xi_eta_ddot_east_scaled",
+        "xi_eta_ddot_north_scaled",
+        "xi_q_scaled",
+        "xi_accum_log_scaled",
+        "xi_nu"
+      ],
+      "total_parameters": 31554,
+      "trainable_parameters": 31554,
+      "status": "PASSED"
+    }
+  },
+  "online_dataset_summary": {
+    "split": "online",
+    "rows": 636,
+    "segments": 1,
+    "windows": 1,
+    "feature_dim": 9,
+    "normal_rows": 231,
+    "attack_rows": 405,
+    "valid_rows": 634,
+    "invalid_rows": 2,
+    "window_length": 636,
+    "stride": 636,
+    "include_last_partial": true,
+    "independent_windows": true
+  },
+  "dataset3_online_metrics": {
+    "auprc": 0.9660905625611926,
+    "auroc": 0.9227343792118173,
+    "theta": 0.6,
+    "persistence": 8,
+    "tp": 336,
+    "fp": 29,
+    "tn": 200,
+    "fn": 69,
+    "precision": 0.9205479452054794,
+    "recall": 0.8296296296296296,
+    "f1": 0.8727272727272727,
+    "fpr": 0.12663755458515283,
+    "confirmed_positive_count": 365,
+    "false_alarms": 29,
+    "attack_event_count": 2,
+    "detected_attack_event_count": 2,
+    "attack_detection_rate": 1.0,
+    "mean_detection_delay": 35.0,
+    "detection_delays": [
+      16.0,
+      54.0
+    ],
+    "attack_events": [
+      {
+        "event_id": 0,
+        "segment_id": "dataset3_seg_0000",
+        "start_index": 142,
+        "end_index": 322,
+        "start_position": 142,
+        "end_position": 322,
+        "detected": true,
+        "delay_seconds": 16.0
+      },
+      {
+        "event_id": 1,
+        "segment_id": "dataset3_seg_0000",
+        "start_index": 412,
+        "end_index": 635,
+        "start_position": 412,
+        "end_position": 635,
+        "detected": true,
+        "delay_seconds": 54.0
+      }
+    ],
+    "runtime_seconds": 0.45761039999706554,
+    "attack_1_delay": 16.0,
+    "attack_2_delay": 54.0,
+    "false_alarm_events": 2,
+    "false_alarm_event_details": [
+      {
+        "event_id": 0,
+        "segment_id": "dataset3_seg_0000",
+        "start_position": 8,
+        "end_position": 21,
+        "duration_steps": 14
+      },
+      {
+        "event_id": 1,
+        "segment_id": "dataset3_seg_0000",
+        "start_position": 331,
+        "end_position": 345,
+        "duration_steps": 15
+      }
+    ],
+    "dataset3_attack_event_details": [
+      {
+        "event_id": 0,
+        "segment_id": "dataset3_seg_0000",
+        "start_index": 142,
+        "end_index": 322,
+        "start_position": 142,
+        "end_position": 322,
+        "detected": true,
+        "delay_seconds": 16.0
+      },
+      {
+        "event_id": 1,
+        "segment_id": "dataset3_seg_0000",
+        "start_index": 412,
+        "end_index": 635,
+        "start_position": 412,
+        "end_position": 635,
+        "detected": true,
+        "delay_seconds": 54.0
+      }
+    ],
+    "row_level_false_alarms": 29,
+    "normal_alarm_event_count": 2
+  },
+  "leakage_rules": {
+    "dataset3_used_for_training": false,
+    "dataset3_used_for_validation": false,
+    "dataset3_used_for_threshold_selection": false,
+    "threshold_selected_on_dataset1_validation_only": true,
+    "synthetic_step10_theta_not_used": true,
+    "online_order_preserved": true
+  }
+}

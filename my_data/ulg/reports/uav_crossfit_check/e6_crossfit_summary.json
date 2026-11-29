@@ -1,0 +1,169 @@
+{
+  "mode": "crossfit_no_conformal_no_gate",
+  "note": "Кросс-валидация по полётам внутри эталона, температура на out-of-fold вероятностях, вероятности на своих логах усреднены по зёрнам. Конформные множества и гейт распределения не строятся: для них нужны 20 калибровочных полётов на семейство.",
+  "seeds": [
+    0
+  ],
+  "reference_flights": 35,
+  "reference_windows": 3260,
+  "reference_per_family": {
+    "spoof": 9,
+    "gps_degrade": 9,
+    "nominal": 9,
+    "sensor_fault": 8
+  },
+  "reference_selfcheck": {
+    "flights": 35,
+    "windows": 3260,
+    "evaluated_flight_folds": 35,
+    "window_accuracy": 0.7156,
+    "window_macro_f1": 0.6676,
+    "flight_accuracy_mean": 0.7714,
+    "flight_accuracy_min": 0.7714,
+    "flight_accuracy_max": 0.7714,
+    "per_seed": {
+      "0": {
+        "flight_accuracy": 0.7714,
+        "flight_macro_f1": 0.7607
+      }
+    },
+    "by_family": {
+      "nominal": {
+        "flights": 9,
+        "recall_mean": 0.778,
+        "recall_min": 0.778,
+        "recall_max": 0.778
+      },
+      "spoof": {
+        "flights": 9,
+        "recall_mean": 0.333,
+        "recall_min": 0.333,
+        "recall_max": 0.333
+      },
+      "gps_degrade": {
+        "flights": 9,
+        "recall_mean": 1.0,
+        "recall_min": 1.0,
+        "recall_max": 1.0
+      },
+      "sensor_fault": {
+        "flights": 8,
+        "recall_mean": 1.0,
+        "recall_min": 1.0,
+        "recall_max": 1.0
+      }
+    }
+  },
+  "real": {
+    "flights": 112,
+    "windows": 3866,
+    "labelled_windows": 3833,
+    "window_accuracy": 0.4902,
+    "window_accuracy_by_family": {
+      "gps_degrade": {
+        "windows": 1627,
+        "accuracy": 0.018,
+        "pred_frac": {
+          "nominal": 0.581,
+          "spoof": 0.322,
+          "gps_degrade": 0.018,
+          "sensor_fault": 0.079
+        }
+      },
+      "nominal": {
+        "windows": 1859,
+        "accuracy": 0.916,
+        "pred_frac": {
+          "nominal": 0.916,
+          "spoof": 0.052,
+          "gps_degrade": 0.0,
+          "sensor_fault": 0.032
+        }
+      },
+      "spoof": {
+        "windows": 347,
+        "accuracy": 0.424,
+        "pred_frac": {
+          "nominal": 0.476,
+          "spoof": 0.424,
+          "gps_degrade": 0.046,
+          "sensor_fault": 0.055
+        }
+      }
+    },
+    "segments_total": 433,
+    "segments_scored": 326,
+    "segment_accuracy": 0.4509,
+    "verdict_frac": {
+      "nominal": 0.509,
+      "spoof": 0.098,
+      "gps_degrade": 0.045,
+      "sensor_fault": 0.348
+    },
+    "mean_conf": 0.719,
+    "mean_missing_frac": 0.008,
+    "gate_mahal_frac": 0.955,
+    "gate_mahal_median_percentile": 1.0,
+    "segments_by_family": {
+      "nominal": {
+        "segments": 132,
+        "recall": 0.947,
+        "pred_frac": {
+          "nominal": 0.947,
+          "spoof": 0.038,
+          "gps_degrade": 0.0,
+          "sensor_fault": 0.015
+        }
+      },
+      "spoof": {
+        "segments": 42,
+        "recall": 0.476,
+        "pred_frac": {
+          "nominal": 0.452,
+          "spoof": 0.476,
+          "gps_degrade": 0.048,
+          "sensor_fault": 0.024
+        }
+      },
+      "gps_degrade": {
+        "segments": 152,
+        "recall": 0.013,
+        "pred_frac": {
+          "nominal": 0.697,
+          "spoof": 0.27,
+          "gps_degrade": 0.013,
+          "sensor_fault": 0.02
+        }
+      }
+    },
+    "window_auroc_attack": 0.7483,
+    "window_auroc_one_vs_rest": {
+      "nominal": 0.7483,
+      "spoof": 0.6385,
+      "gps_degrade": 0.6388
+    },
+    "folder_auroc": {
+      "2 асинхронные атаки": {
+        "windows": 505,
+        "auroc_attack": 0.782,
+        "frac_windows_attack": 0.701
+      },
+      "3 синхронные атаки": {
+        "windows": 978,
+        "auroc_attack": 0.617,
+        "frac_windows_attack": 0.464
+      },
+      "4 аномалия гпс": {
+        "windows": 600,
+        "auroc_attack": 0.629,
+        "frac_windows_attack": 0.468
+      },
+      "5. Глушение GPS": {
+        "windows": 386,
+        "auroc_attack": 0.688,
+        "frac_windows_attack": 0.565
+      }
+    },
+    "normal_windows": 1397
+  }
+}

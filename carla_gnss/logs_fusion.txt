@@ -1,0 +1,34 @@
+tuned PARAMS = {'kappa': 6.0, 'ema': 0.2, 'tau_hi': 0.55, 'tau_lo': 0.275}  (val E_hybrid median ATE 4.61 m)
+  test_town 0/60
+  test_town 40/60
+test_town: 60 attack variants x 7 methods done
+  test_attack 0/60
+  test_attack 40/60
+test_attack: 60 attack variants x 7 methods done
+  test_both 0/60
+  test_both 40/60
+test_both: 60 attack variants x 7 methods done
+      split       method  ate_attack  maxerr_attack  recovery_s  nees_attack  ate_full  n
+test_attack  A0_ins_gnss    2.708535       4.520007        3.20     9.021610  1.277086 60
+test_attack A_fixed_gate    2.448188       4.095123        2.80     8.232683  1.267500 60
+test_attack       B_raim    3.030932       4.406073        4.95    11.813841  4.214484 60
+test_attack  C_hard_gate    2.656318       4.659293        6.05     4.296972  1.452317 60
+test_attack D_soft_adapt    3.549104       6.210207        8.10     5.831553  1.720366 60
+test_attack     E_hybrid    2.708185       4.712145        8.15     3.297650  1.584487 60
+test_attack     F_oracle    3.251102       5.635176        1.40     2.186327  1.248534 60
+  test_both  A0_ins_gnss    3.096865       4.959532        2.15    11.012935  1.056823 60
+  test_both A_fixed_gate    3.029867       4.810356        2.05    11.474119  1.024767 60
+  test_both       B_raim    2.991220       4.704616        2.05    10.805746  1.004173 60
+  test_both  C_hard_gate    3.063772       5.257847        8.45     4.647418  2.920186 60
+  test_both D_soft_adapt    3.668843       7.146959        8.95     6.056517  1.912468 60
+  test_both     E_hybrid    3.160812       5.638295       10.25     3.362586  2.109156 60
+  test_both     F_oracle    3.457566       7.824401        0.40     1.159746  1.171151 60
+  test_town  A0_ins_gnss    5.996754       8.778851        5.60    47.596470  1.390860 60
+  test_town A_fixed_gate    5.401809       8.456537        5.40    54.519454  1.397134 60
+  test_town       B_raim    5.231680       8.559534        8.90    34.845430  1.597818 60
+  test_town  C_hard_gate    4.384673       8.045854        9.25     3.146833  2.456359 60
+  test_town D_soft_adapt    5.362069       8.743945        8.75     3.368762  1.819252 60
+  test_town     E_hybrid    4.432315       8.523836       10.05     2.734403  2.313199 60
+  test_town     F_oracle    4.124692       7.285527        0.40     1.572244  1.201888 60
+
+wrote carla_gnss/results_mine/fusion/

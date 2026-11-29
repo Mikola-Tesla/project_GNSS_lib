@@ -1,0 +1,193 @@
+{
+  "dataset_summaries": {
+    "dataset1": {
+      "dataset_key": "dataset1",
+      "role": "main_development_mixed",
+      "output_path": "ho_lln\\mydata_run\\data\\interim\\dataset1_segmented.csv",
+      "rows": 62042,
+      "segment_count": 27,
+      "min_segment_length": 5,
+      "median_segment_length": 1845.0,
+      "max_segment_length": 5110,
+      "label_counts": {
+        "0": 46287,
+        "1": 15755
+      },
+      "boundary_reason_counts": {
+        "first_row": 1,
+        "runtime_reset": 25,
+        "hobbs_reset": 24,
+        "clock_backward": 5,
+        "large_runtime_gap": 3,
+        "large_clock_gap": 15,
+        "date_change": 10
+      },
+      "time_diagnostics": {
+        "missing_runtime_pair": 1,
+        "missing_hobbs_pair": 1,
+        "missing_clock_pair": 17,
+        "runtime_reset": 25,
+        "hobbs_reset": 24,
+        "clock_backward": 5,
+        "large_runtime_gap": 3,
+        "large_clock_gap": 15,
+        "nonpositive_runtime_delta": 473,
+        "nonpositive_clock_delta": 126
+      },
+      "validity_summary": {
+        "valid_transition_count": 62010,
+        "invalid_transition_count": 32,
+        "nu_prelim_ones": 62010,
+        "nu_prelim_zeros": 32,
+        "invalid_reason_counts": {
+          "segment_start": 27,
+          "invalid_delta_t": 32,
+          "attack_to_normal_recovery_boundary": 4
+        },
+        "segment_start_count": 27,
+        "attack_to_normal_transition_count": 4,
+        "normal_to_attack_transition_count": 4
+      }
+    },
+    "dataset1_normal": {
+      "dataset_key": "dataset1_normal",
+      "role": "normal_reference_not_independent",
+      "output_path": "ho_lln\\mydata_run\\data\\interim\\dataset1_normal_segmented.csv",
+      "rows": 46287,
+      "segment_count": 18,
+      "min_segment_length": 5,
+      "median_segment_length": 3075.0,
+      "max_segment_length": 5110,
+      "label_counts": {
+        "0": 46287
+      },
+      "boundary_reason_counts": {
+        "first_row": 1,
+        "runtime_reset": 16,
+        "hobbs_reset": 15,
+        "clock_backward": 3,
+        "large_runtime_gap": 3,
+        "large_clock_gap": 8,
+        "date_change": 4
+      },
+      "time_diagnostics": {
+        "missing_runtime_pair": 1,
+        "missing_hobbs_pair": 1,
+        "missing_clock_pair": 17,
+        "runtime_reset": 16,
+        "hobbs_reset": 15,
+        "clock_backward": 3,
+        "large_runtime_gap": 3,
+        "large_clock_gap": 8,
+        "nonpositive_runtime_delta": 211,
+        "nonpositive_clock_delta": 53
+      },
+      "validity_summary": {
+        "valid_transition_count": 46265,
+        "invalid_transition_count": 22,
+        "nu_prelim_ones": 46265,
+        "nu_prelim_zeros": 22,
+        "invalid_reason_counts": {
+          "segment_start": 18,
+          "invalid_delta_t": 22
+        },
+        "segment_start_count": 18,
+        "attack_to_normal_transition_count": 0,
+        "normal_to_attack_transition_count": 0
+      }
+    },
+    "dataset2": {
+      "dataset_key": "dataset2",
+      "role": "external_source_shift_test",
+      "output_path": "ho_lln\\mydata_run\\data\\interim\\dataset2_segmented.csv",
+      "rows": 505287,
+      "segment_count": 2139,
+      "min_segment_length": 15,
+      "median_segment_length": 50.0,
+      "max_segment_length": 18749,
+      "label_counts": {
+        "0": 301170,
+        "1": 204117
+      },
+      "boundary_reason_counts": {
+        "first_row": 1,
+        "runtime_reset": 2139,
+        "hobbs_reset": 112,
+        "clock_backward": 2028,
+        "large_runtime_gap": 1,
+        "large_clock_gap": 112,
+        "date_change": 111
+      },
+      "time_diagnostics": {
+        "missing_runtime_pair": 1,
+        "missing_hobbs_pair": 1,
+        "missing_clock_pair": 1,
+        "runtime_reset": 2139,
+        "hobbs_reset": 112,
+        "clock_backward": 2028,
+        "large_runtime_gap": 1,
+        "large_clock_gap": 112,
+        "nonpositive_runtime_delta": 2139,
+        "nonpositive_clock_delta": 2028
+      },
+      "validity_summary": {
+        "valid_transition_count": 502826,
+        "invalid_transition_count": 2461,
+        "nu_prelim_ones": 502826,
+        "nu_prelim_zeros": 2461,
+        "invalid_reason_counts": {
+          "segment_start": 2139,
+          "invalid_delta_t": 2139,
+          "attack_to_normal_recovery_boundary": 364
+        },
+        "segment_start_count": 2139,
+        "attack_to_normal_transition_count": 364,
+        "normal_to_attack_transition_count": 364
+      }
+    },
+    "dataset3": {
+      "dataset_key": "dataset3",
+      "role": "online_case_study_with_ekf",
+      "output_path": "ho_lln\\mydata_run\\data\\interim\\dataset3_segmented.csv",
+      "rows": 636,
+      "segment_count": 1,
+      "min_segment_length": 636,
+      "median_segment_length": 636.0,
+      "max_segment_length": 636,
+      "label_counts": {
+        "1": 405,
+        "0": 231
+      },
+      "boundary_reason_counts": {
+        "first_row": 1
+      },
+      "time_diagnostics": {
+        "missing_runtime_pair": 1,
+        "missing_hobbs_pair": 1,
+        "missing_clock_pair": 2,
+        "runtime_reset": 1,
+        "hobbs_reset": 1,
+        "clock_backward": 1,
+        "large_runtime_gap": 1,
+        "large_clock_gap": 1,
+        "nonpositive_runtime_delta": 3,
+        "nonpositive_clock_delta": 1
+      },
+      "validity_summary": {
+        "valid_transition_count": 634,
+        "invalid_transition_count": 2,
+        "nu_prelim_ones": 634,
+        "nu_prelim_zeros": 2,
+        "invalid_reason_counts": {
+          "segment_start": 1,
+          "invalid_delta_t": 1,
+          "attack_to_normal_recovery_boundary": 1
+        },
+        "segment_start_count": 1,
+        "attack_to_normal_transition_count": 1,
+        "normal_to_attack_transition_count": 2
+      }
+    }
+  },
+  "final_step3_status": "PASSED"
+}

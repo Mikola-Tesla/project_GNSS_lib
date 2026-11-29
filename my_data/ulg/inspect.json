@@ -1,0 +1,4571 @@
+{
+  "files": [
+    {
+      "file": "my_data\\ulg\\sample\\log_192_2023-8-10-16-01-48.csv",
+      "size_mb": 1.15,
+      "meta": {
+        "encoding": "utf-8-sig",
+        "delimiter": ",",
+        "has_header": true,
+        "rows": 1727,
+        "cols": 69
+      },
+      "time": {
+        "time_column": "timestamp_us",
+        "unit": "us",
+        "median_step_s": 0.02,
+        "rate_hz": 50.0,
+        "duration_s": 34.52,
+        "n_gaps": 0,
+        "gap_positions": [],
+        "max_gap_s": 0.02,
+        "monotonic": true
+      },
+      "label_column": "label",
+      "label_counts": {
+        "0": 1177,
+        "1": 550
+      },
+      "columns": [
+        {
+          "column": "timestamp_us",
+          "dtype": "int64",
+          "n_nan": 0,
+          "n_unique": 1727,
+          "min": 255034356.0,
+          "max": 289554356.0,
+          "mean": 272294356.0,
+          "p01": 255379556.0,
+          "p99": 289209156.0
+        },
+        {
+          "column": "time_s",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 1727,
+          "min": 0.0,
+          "max": 34.52,
+          "mean": 17.26,
+          "p01": 0.34520000000000006,
+          "p99": 34.1748
+        },
+        {
+          "column": "GPS Latitude",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 1034,
+          "min": 47.3242543,
+          "max": 47.3243692,
+          "mean": 47.32430543306311,
+          "p01": 47.3242543,
+          "p99": 47.3243692
+        },
+        {
+          "column": "GPS Longitude",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 1256,
+          "min": 38.7743972,
+          "max": 38.775637,
+          "mean": 38.77517231378113,
+          "p01": 38.7743972,
+          "p99": 38.775637
+        },
+        {
+          "column": "Altitude AMSL (m)",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 1548,
+          "min": 36.069,
+          "max": 41.6424499,
+          "mean": 39.10592716068327,
+          "p01": 36.069,
+          "p99": 41.630511702
+        },
+        {
+          "column": "GPS HDOP",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 8,
+          "min": 0.560000002,
+          "max": 99.9899979,
+          "mean": 40.82409295247829,
+          "p01": 0.560000002,
+          "p99": 99.9899979
+        },
+        {
+          "column": "GPS VDOP",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 8,
+          "min": 0.969999969,
+          "max": 99.9899979,
+          "mean": 41.07679704544354,
+          "p01": 0.969999969,
+          "p99": 99.9899979
+        },
+        {
+          "column": "Satellite Count",
+          "dtype": "int64",
+          "n_nan": 0,
+          "n_unique": 8,
+          "min": 0.0,
+          "max": 19.0,
+          "mean": 10.614939200926463,
+          "p01": 0.0,
+          "p99": 19.0
+        },
+        {
+          "column": "rx_eph",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 49,
+          "min": 0.786000013,
+          "max": 127.42701,
+          "mean": 24.38004069035321,
+          "p01": 0.786000013,
+          "p99": 127.42701
+        },
+        {
+          "column": "rx_sats",
+          "dtype": "int64",
+          "n_nan": 0,
+          "n_unique": 8,
+          "min": 0.0,
+          "max": 19.0,
+          "mean": 10.614939200926463,
+          "p01": 0.0,
+          "p99": 19.0
+        },
+        {
+          "column": "rx_fix",
+          "dtype": "int64",
+          "n_nan": 0,
+          "n_unique": 2,
+          "min": 0.0,
+          "max": 4.0,
+          "mean": 2.3810075275043427,
+          "p01": 0.0,
+          "p99": 4.0
+        },
+        {
+          "column": "rx_jam",
+          "dtype": "int64",
+          "n_nan": 0,
+          "n_unique": 11,
+          "min": 3.0,
+          "max": 14.0,
+          "mean": 5.7405906195715115,
+          "p01": 3.0,
+          "p99": 14.0
+        },
+        {
+          "column": "rx_noise",
+          "dtype": "int64",
+          "n_nan": 0,
+          "n_unique": 8,
+          "min": 51.0,
+          "max": 107.0,
+          "mean": 77.77012159814707,
+          "p01": 51.0,
+          "p99": 107.0
+        },
+        {
+          "column": "rx_svar",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 61,
+          "min": 0.131999999,
+          "max": 8.58000088,
+          "mean": 2.7155878518274466,
+          "p01": 0.131999999,
+          "p99": 8.58000088
+        },
+        {
+          "column": "localN",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1723,
+          "min": 0.53122421,
+          "max": 6.08675201,
+          "mean": 2.8112219090719677,
+          "p01": 0.61529229488,
+          "p99": 6.0819874176
+        },
+        {
+          "column": "localE",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1723,
+          "min": -47.1646118,
+          "max": 1.20609742,
+          "mean": -20.39253949652862,
+          "p01": -47.12156847,
+          "p99": 1.2057007354
+        },
+        {
+          "column": "localD",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1723,
+          "min": -3.03286996,
+          "max": -0.135302919,
+          "mean": -1.7611471155368543,
+          "p01": -3.0231278992,
+          "p99": -0.13612030098
+        },
+        {
+          "column": "velN",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1723,
+          "min": -1.26784943,
+          "max": 0.966054668,
+          "mean": -0.05024867416540365,
+          "p01": -1.1574281666,
+          "p99": 0.93984731864
+        },
+        {
+          "column": "velE",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1723,
+          "min": -3.26154016,
+          "max": 0.0230092419,
+          "mean": -1.4269683895332872,
+          "p01": -3.234932127,
+          "p99": 0.01704014347
+        },
+        {
+          "column": "velD",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1723,
+          "min": -1.15363834,
+          "max": 1.0027941,
+          "mean": 0.029301850441455186,
+          "p01": -1.0956817558,
+          "p99": 0.8593234641199998
+        },
+        {
+          "column": "Relative Altitude (m)",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1723,
+          "min": 0.135302919,
+          "max": 3.03286996,
+          "mean": 1.7611471155368543,
+          "p01": 0.13612030098,
+          "p99": 3.0231278992
+        },
+        {
+          "column": "Roll (deg)",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1723,
+          "min": -5.22231792,
+          "max": 58.9596344,
+          "mean": 10.682321977510407,
+          "p01": -5.1687288044,
+          "p99": 57.038560214
+        },
+        {
+          "column": "Pitch (deg)",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1723,
+          "min": -9.99640288,
+          "max": 30.9790957,
+          "mean": 1.628075692055757,
+          "p01": -9.1115430308,
+          "p99": 23.743951574
+        },
+        {
+          "column": "Yaw (deg)",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1723,
+          "min": 274.684201,
+          "max": 319.258824,
+          "mean": 290.6303789698201,
+          "p01": 275.09019312000004,
+          "p99": 319.07812238
+        },
+        {
+          "column": "Velocity (m/s)",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1723,
+          "min": 0.00224168813,
+          "max": 3.49244864,
+          "mean": 1.5281143886336914,
+          "p01": 0.008534941660400001,
+          "p99": 3.4356614287999996
+        },
+        {
+          "column": "Heading (deg)",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1722,
+          "min": 274.685721,
+          "max": 319.221912,
+          "mean": 290.62858982704586,
+          "p01": 275.1178154,
+          "p99": 319.04475022
+        },
+        {
+          "column": "baroAlt",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1685,
+          "min": 27.8038981,
+          "max": 31.7003164,
+          "mean": 29.79007398630296,
+          "p01": 27.895117717999998,
+          "p99": 31.634419804
+        },
+        {
+          "column": "baroRaw",
+          "dtype": "float64",
+          "n_nan": 27,
+          "n_unique": 1527,
+          "min": 100938.022,
+          "max": 100993.909,
+          "mean": 100967.56670705882,
+          "p01": 100939.2152,
+          "p99": 100992.2214
+        },
+        {
+          "column": "mx",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1723,
+          "min": -0.123862718,
+          "max": 0.132787736,
+          "mean": 0.02364613554758729,
+          "p01": -0.097701937994,
+          "p99": 0.13115186348
+        },
+        {
+          "column": "my",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1723,
+          "min": 0.148722801,
+          "max": 0.497115462,
+          "mean": 0.2510634422269298,
+          "p01": 0.15012042306,
+          "p99": 0.48704186606
+        },
+        {
+          "column": "mz",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1723,
+          "min": 0.0950311864,
+          "max": 0.565148368,
+          "mean": 0.40175992697556584,
+          "p01": 0.097410806802,
+          "p99": 0.54030827172
+        },
+        {
+          "column": "magRaw",
+          "dtype": "float64",
+          "n_nan": 27,
+          "n_unique": 1700,
+          "min": 0.51636388,
+          "max": 0.616879511,
+          "mean": 0.5706510906835294,
+          "p01": 0.51753191038,
+          "p99": 0.61317733287
+        },
+        {
+          "column": "ax",
+          "dtype": "float64",
+          "n_nan": 3,
+          "n_unique": 1724,
+          "min": -22.4592581,
+          "max": 25.6212559,
+          "mean": 0.2707336221820289,
+          "p01": -2.1847740878,
+          "p99": 4.5624057461
+        },
+        {
+          "column": "ay",
+          "dtype": "float64",
+          "n_nan": 3,
+          "n_unique": 1724,
+          "min": -27.0927296,
+          "max": 5.82259583,
+          "mean": -1.5422861280159865,
+          "p01": -10.852392286,
+          "p99": 2.1202457062
+        },
+        {
+          "column": "az",
+          "dtype": "float64",
+          "n_nan": 3,
+          "n_unique": 1724,
+          "min": -31.1290751,
+          "max": 9.74855804,
+          "mean": -8.772433266082368,
+          "p01": -12.091156201999999,
+          "p99": -0.6157401643800018
+        },
+        {
+          "column": "gx",
+          "dtype": "float64",
+          "n_nan": 3,
+          "n_unique": 1724,
+          "min": -0.933261439,
+          "max": 6.09162116,
+          "mean": 0.026208940731812062,
+          "p01": -0.5292168625,
+          "p99": 1.1581604844999995
+        },
+        {
+          "column": "gy",
+          "dtype": "float64",
+          "n_nan": 3,
+          "n_unique": 1724,
+          "min": -2.03691993,
+          "max": 3.54060618,
+          "mean": 0.012113511093009417,
+          "p01": -0.75124836108,
+          "p99": 0.9618702978599986
+        },
+        {
+          "column": "gz",
+          "dtype": "float64",
+          "n_nan": 3,
+          "n_unique": 1724,
+          "min": -0.777682362,
+          "max": 2.90291516,
+          "mean": 0.01955169230330958,
+          "p01": -0.3743638702,
+          "p99": 0.9687957381499999
+        },
+        {
+          "column": "inn_gpsHpos0",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1250,
+          "min": -2.43968487,
+          "max": -0.00664844075,
+          "mean": -0.8527413701334591,
+          "p01": -2.43968487,
+          "p99": -0.008836125312800001
+        },
+        {
+          "column": "inn_gpsHpos1",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1250,
+          "min": -0.651606256,
+          "max": 9.37623787,
+          "mean": 3.1042423098202834,
+          "p01": -0.56792275782,
+          "p99": 9.37623787
+        },
+        {
+          "column": "inn_gpsVpos",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "p01": 0.0,
+          "p99": 0.0
+        },
+        {
+          "column": "inn_gpsHvel0",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1078,
+          "min": -0.941570029,
+          "max": 0.173424172,
+          "mean": -0.3105450462593991,
+          "p01": -0.93955190416,
+          "p99": 0.15299836013999998
+        },
+        {
+          "column": "inn_gpsHvel1",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1078,
+          "min": -0.210230414,
+          "max": 3.71280146,
+          "mean": 1.363433270399173,
+          "p01": -0.13100272186,
+          "p99": 3.71280146
+        },
+        {
+          "column": "inn_gpsVvel",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1078,
+          "min": -0.440965288,
+          "max": 0.308369449,
+          "mean": -0.09144363626984037,
+          "p01": -0.43042611016,
+          "p99": 0.26037115824
+        },
+        {
+          "column": "inn_baroVpos",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1673,
+          "min": -1.47608857,
+          "max": 1.13119676,
+          "mean": 0.04387324162826436,
+          "p01": -1.1893503084000001,
+          "p99": 1.0028795519
+        },
+        {
+          "column": "inn_heading",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1399,
+          "min": -0.033959316,
+          "max": 0.0487896309,
+          "mean": 0.010782524309489611,
+          "p01": -0.033500976748,
+          "p99": 0.04571016873599999
+        },
+        {
+          "column": "inn_mag0",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 429,
+          "min": -0.00471425303,
+          "max": 0.012746237,
+          "mean": 0.003994719916857388,
+          "p01": -0.0012954877462000001,
+          "p99": 0.011427097
+        },
+        {
+          "column": "inn_mag1",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 429,
+          "min": -0.068550101,
+          "max": 0.0129760533,
+          "mean": -0.00033186604700420744,
+          "p01": -0.042277760426,
+          "p99": 0.008197029338
+        },
+        {
+          "column": "inn_mag2",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 429,
+          "min": -0.0630502075,
+          "max": 0.0231522621,
+          "mean": -0.003911057239203949,
+          "p01": -0.049480332192,
+          "p99": 0.020492948703999994
+        },
+        {
+          "column": "tr_gpsHpos0",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1250,
+          "min": 1.2663297e-07,
+          "max": 0.102336577,
+          "mean": 0.018732265161575504,
+          "p01": 2.5901010688e-06,
+          "p99": 0.09400854511199999
+        },
+        {
+          "column": "tr_gpsHpos1",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "p01": 0.0,
+          "p99": 0.0
+        },
+        {
+          "column": "tr_gpsVpos",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "p01": 0.0,
+          "p99": 0.0
+        },
+        {
+          "column": "tr_gpsHvel0",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1078,
+          "min": 0.0,
+          "max": 0.387475526,
+          "mean": 0.0385055318167939,
+          "p01": 0.0,
+          "p99": 0.32638867988
+        },
+        {
+          "column": "tr_gpsHvel1",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "p01": 0.0,
+          "p99": 0.0
+        },
+        {
+          "column": "tr_gpsVvel",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1078,
+          "min": 0.0,
+          "max": 0.0178376718,
+          "mean": 0.001612800808913251,
+          "p01": 0.0,
+          "p99": 0.016448950508
+        },
+        {
+          "column": "tr_baroVpos",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1673,
+          "min": 0.0,
+          "max": 0.00695509316,
+          "mean": 0.0006248542720792162,
+          "p01": 0.0,
+          "p99": 0.005051812088399996
+        },
+        {
+          "column": "tr_heading",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1399,
+          "min": 0.0,
+          "max": 0.00390606489,
+          "mean": 0.0008042065214652628,
+          "p01": 0.0,
+          "p99": 0.0034444669174
+        },
+        {
+          "column": "tr_mag0",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 427,
+          "min": 0.0,
+          "max": 0.201022017,
+          "mean": 0.007809933996466776,
+          "p01": 0.0,
+          "p99": 0.13440435193999994
+        },
+        {
+          "column": "tr_mag1",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "p01": 0.0,
+          "p99": 0.0
+        },
+        {
+          "column": "tr_mag2",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "p01": 0.0,
+          "p99": 0.0
+        },
+        {
+          "column": "q0",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1723,
+          "min": 0.735168683,
+          "max": 0.84084882,
+          "mean": 0.7897130057289612,
+          "p01": 0.73763685918,
+          "p99": 0.8343622869
+        },
+        {
+          "column": "q1",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1723,
+          "min": -0.072019957,
+          "max": 0.462471939,
+          "mean": 0.09278804159431968,
+          "p01": -0.065754129218,
+          "p99": 0.448675388
+        },
+        {
+          "column": "q2",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1723,
+          "min": -0.168253595,
+          "max": 0.178461551,
+          "mean": -0.017175226696181854,
+          "p01": -0.1649863517,
+          "p99": 0.11003790098
+        },
+        {
+          "column": "q3",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1723,
+          "min": -0.677477461,
+          "max": -0.306227834,
+          "mean": -0.5558599145989552,
+          "p01": -0.6749110333,
+          "p99": -0.31001988048
+        },
+        {
+          "column": "attack_status",
+          "dtype": "str",
+          "n_nan": 24,
+          "n_unique": 4,
+          "top": {
+            "NORMAL": 790,
+            "GPS_SPOOFING": 544,
+            "WEATHER_ANOMALY": 363,
+            "GPS_JAMMING": 6
+          }
+        },
+        {
+          "column": "response_code",
+          "dtype": "float64",
+          "n_nan": 24,
+          "n_unique": 4,
+          "min": 0.0,
+          "max": 7.0,
+          "mean": 2.453904873752202,
+          "p01": 0.0,
+          "p99": 7.0
+        },
+        {
+          "column": "level_detection",
+          "dtype": "float64",
+          "n_nan": 24,
+          "n_unique": 4,
+          "min": 1.0,
+          "max": 4.0,
+          "mean": 2.358191426893717,
+          "p01": 1.0,
+          "p99": 4.0
+        },
+        {
+          "column": "label",
+          "dtype": "int64",
+          "n_nan": 0,
+          "n_unique": 2,
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.3184713375796178,
+          "p01": 0.0,
+          "p99": 1.0
+        },
+        {
+          "column": "is_anomaly",
+          "dtype": "float64",
+          "n_nan": 24,
+          "n_unique": 2,
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.5361127422196125,
+          "p01": 0.0,
+          "p99": 1.0
+        }
+      ],
+      "requirements": {
+        "avgps_required": {
+          "found": {
+            "GPS Latitude": "GPS Latitude",
+            "GPS Longitude": "GPS Longitude",
+            "Velocity (m/s)": "Velocity (m/s)",
+            "Heading (deg)": "Heading (deg)",
+            "Yaw (deg)": "Yaw (deg)"
+          },
+          "missing": [
+            "Yaw Rate (deg/s)",
+            "Steering Angle (deg)"
+          ]
+        },
+        "avgps_time": {
+          "found": {},
+          "missing": [
+            "Run Time",
+            "Hobbs",
+            "Clock Date",
+            "Clock Time"
+          ]
+        },
+        "avgps_label": {
+          "found": {},
+          "missing": [
+            "Data Type"
+          ]
+        },
+        "avgps_optional": {
+          "found": {
+            "Relative Altitude (m)": "Relative Altitude (m)",
+            "Altitude AMSL (m)": "Altitude AMSL (m)",
+            "Roll (deg)": "Roll (deg)",
+            "Pitch (deg)": "Pitch (deg)",
+            "Longitudinal Velocity (m/s)": "Velocity (m/s)",
+            "Lateral Velocity (m/s)": "Velocity (m/s)",
+            "Vertical Velocity (m/s)": "Velocity (m/s)",
+            "GPS HDOP": "GPS HDOP",
+            "GPS VDOP": "GPS VDOP",
+            "Satellite Count": "Satellite Count"
+          },
+          "missing": [
+            "Longitudinal Position (m)",
+            "Lateral Position (m)",
+            "Vertical Position (m)",
+            "Satellite Locks",
+            "Throttle (%)",
+            "Distance To Home (m)",
+            "Travelled Distance (m)",
+            "X-Track Error",
+            "Mission Index",
+            "Distance To GCS (m)",
+            "Temperature (F)",
+            "Longitudinal Vibration",
+            "Lateral Vibration",
+            "Vertical Vibration"
+          ]
+        },
+        "px4_fields": {
+          "found": {
+            "baro_alt_meter": "baroAlt",
+            "eph": "rx_eph",
+            "gyro_rad[0]": "gy",
+            "q[0]": "q0",
+            "q[1]": "q1",
+            "q[2]": "q2",
+            "q[3]": "q3",
+            "vel_d_m_s": "velD",
+            "vel_e_m_s": "velE",
+            "vel_n_m_s": "velN"
+          },
+          "missing": [
+            "accelerometer_m_s2[0]",
+            "accelerometer_m_s2[1]",
+            "accelerometer_m_s2[2]",
+            "altitude_msl_m",
+            "fix_type",
+            "gps_hpos[0]",
+            "gps_hpos[1]",
+            "gps_vpos",
+            "jamming_indicator",
+            "latitude_deg",
+            "longitude_deg",
+            "magnetometer_ga[0]",
+            "magnetometer_ga[1]",
+            "magnetometer_ga[2]",
+            "satellites_used",
+            "vx",
+            "vy",
+            "vz",
+            "x",
+            "y",
+            "z"
+          ]
+        }
+      },
+      "candidates": {
+        "GPS Latitude": [
+          "GPS Latitude",
+          "Relative Altitude (m)"
+        ],
+        "GPS Longitude": [
+          "GPS Longitude"
+        ],
+        "Velocity (m/s)": [
+          "velN",
+          "velE",
+          "velD",
+          "Velocity (m/s)",
+          "inn_gpsHvel0",
+          "inn_gpsHvel1"
+        ],
+        "Heading (deg)": [
+          "Yaw (deg)",
+          "Heading (deg)",
+          "inn_heading",
+          "tr_heading"
+        ],
+        "Yaw (deg)": [
+          "Yaw (deg)",
+          "Heading (deg)",
+          "inn_heading",
+          "tr_heading"
+        ]
+      }
+    },
+    {
+      "file": "my_data\\ulg\\sample\\log_275_2023-10-4-16-03-32.csv",
+      "size_mb": 1.09,
+      "meta": {
+        "encoding": "utf-8-sig",
+        "delimiter": ",",
+        "has_header": true,
+        "rows": 1600,
+        "cols": 69
+      },
+      "time": {
+        "time_column": "timestamp_us",
+        "unit": "us",
+        "median_step_s": 0.02,
+        "rate_hz": 50.0,
+        "duration_s": 31.98,
+        "n_gaps": 0,
+        "gap_positions": [],
+        "max_gap_s": 0.02,
+        "monotonic": true
+      },
+      "label_column": "label",
+      "label_counts": {
+        "0": 1600
+      },
+      "columns": [
+        {
+          "column": "timestamp_us",
+          "dtype": "int64",
+          "n_nan": 0,
+          "n_unique": 1600,
+          "min": 522391487.0,
+          "max": 554371487.0,
+          "mean": 538381487.0,
+          "p01": 522711287.0,
+          "p99": 554051687.0
+        },
+        {
+          "column": "time_s",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 1600,
+          "min": 0.0,
+          "max": 31.98,
+          "mean": 15.99,
+          "p01": 0.31980000000000003,
+          "p99": 31.6602
+        },
+        {
+          "column": "GPS Latitude",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 257,
+          "min": 47.2021815,
+          "max": 47.2022282,
+          "mean": 47.20221723306249,
+          "p01": 47.2021817,
+          "p99": 47.2022281
+        },
+        {
+          "column": "GPS Longitude",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 336,
+          "min": 38.9349692,
+          "max": 38.9350087,
+          "mean": 38.9349942635,
+          "p01": 38.9349693,
+          "p99": 38.9350085
+        },
+        {
+          "column": "Altitude AMSL (m)",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 1600,
+          "min": 45.2113297,
+          "max": 49.4113729,
+          "mean": 47.595019830687505,
+          "p01": 45.21774345,
+          "p99": 49.360287226
+        },
+        {
+          "column": "GPS HDOP",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 5,
+          "min": 0.74000001,
+          "max": 0.810000002,
+          "mean": 0.769137485485625,
+          "p01": 0.74000001,
+          "p99": 0.810000002
+        },
+        {
+          "column": "GPS VDOP",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 5,
+          "min": 0.889999986,
+          "max": 0.959999979,
+          "mean": 0.9169937303162499,
+          "p01": 0.889999986,
+          "p99": 0.959999979
+        },
+        {
+          "column": "Satellite Count",
+          "dtype": "int64",
+          "n_nan": 0,
+          "n_unique": 3,
+          "min": 13.0,
+          "max": 15.0,
+          "mean": 14.30125,
+          "p01": 13.0,
+          "p99": 15.0
+        },
+        {
+          "column": "rx_eph",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 53,
+          "min": 2.2670002,
+          "max": 2.63300014,
+          "mean": 2.5018688637000004,
+          "p01": 2.2670002,
+          "p99": 2.63300014
+        },
+        {
+          "column": "rx_sats",
+          "dtype": "int64",
+          "n_nan": 0,
+          "n_unique": 3,
+          "min": 13.0,
+          "max": 15.0,
+          "mean": 14.30125,
+          "p01": 13.0,
+          "p99": 15.0
+        },
+        {
+          "column": "rx_fix",
+          "dtype": "int64",
+          "n_nan": 0,
+          "n_unique": 1,
+          "min": 3.0,
+          "max": 3.0,
+          "mean": 3.0,
+          "p01": 3.0,
+          "p99": 3.0
+        },
+        {
+          "column": "rx_jam",
+          "dtype": "int64",
+          "n_nan": 0,
+          "n_unique": 7,
+          "min": 7.0,
+          "max": 13.0,
+          "mean": 9.44,
+          "p01": 7.0,
+          "p99": 13.0
+        },
+        {
+          "column": "rx_noise",
+          "dtype": "int64",
+          "n_nan": 0,
+          "n_unique": 5,
+          "min": 103.0,
+          "max": 112.0,
+          "mean": 105.405625,
+          "p01": 103.0,
+          "p99": 112.0
+        },
+        {
+          "column": "rx_svar",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 57,
+          "min": 0.263000011,
+          "max": 0.795000017,
+          "mean": 0.46999939845624994,
+          "p01": 0.263000011,
+          "p99": 0.795000017
+        },
+        {
+          "column": "localN",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1592,
+          "min": -10.6174791,
+          "max": -2.51759005,
+          "mean": -4.463419347952261,
+          "p01": -10.616921456,
+          "p99": -2.5242126325000003
+        },
+        {
+          "column": "localE",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1592,
+          "min": -2.10547398,
+          "max": 3.46173619,
+          "mean": 2.053823833117274,
+          "p01": -2.0897863917,
+          "p99": 3.4558785247
+        },
+        {
+          "column": "localD",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1592,
+          "min": -2.84932858,
+          "max": -0.654410463,
+          "mean": -2.143892817210427,
+          "p01": -2.8475181641000002,
+          "p99": -0.65636304679
+        },
+        {
+          "column": "velN",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1592,
+          "min": -0.926331145,
+          "max": 2.29983148,
+          "mean": 0.12471829872582962,
+          "p01": -0.83085417336,
+          "p99": 2.216965905099999
+        },
+        {
+          "column": "velE",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1592,
+          "min": -0.554600203,
+          "max": 1.22049628,
+          "mean": 0.1766844026718898,
+          "p01": -0.45357868916,
+          "p99": 1.1422676134999994
+        },
+        {
+          "column": "velD",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1592,
+          "min": -1.3051295,
+          "max": 1.18480684,
+          "mean": -0.06239428132270326,
+          "p01": -1.2504512514000001,
+          "p99": 1.0983982363999993
+        },
+        {
+          "column": "Relative Altitude (m)",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1592,
+          "min": 0.654410463,
+          "max": 2.84932858,
+          "mean": 2.143892817210427,
+          "p01": 0.65636304679,
+          "p99": 2.8475181641000002
+        },
+        {
+          "column": "Roll (deg)",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1592,
+          "min": -45.0962806,
+          "max": 7.1835961,
+          "mean": -15.123928653988505,
+          "p01": -44.079386962,
+          "p99": 2.5676634943999685
+        },
+        {
+          "column": "Pitch (deg)",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1592,
+          "min": -33.6597523,
+          "max": 2.14817689,
+          "mean": -8.618266953333805,
+          "p01": -30.90915026,
+          "p99": 1.1021340213999973
+        },
+        {
+          "column": "Yaw (deg)",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1592,
+          "min": 33.9887643,
+          "max": 105.892278,
+          "mean": 69.24197015056532,
+          "p01": 42.03335369,
+          "p99": 97.36687109799996
+        },
+        {
+          "column": "Velocity (m/s)",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1592,
+          "min": 0.00264341189,
+          "max": 2.5256233,
+          "mean": 0.43219690209904527,
+          "p01": 0.0086572414214,
+          "p99": 2.4023406923999993
+        },
+        {
+          "column": "Heading (deg)",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1592,
+          "min": 35.7927479,
+          "max": 106.232266,
+          "mean": 69.28147258775125,
+          "p01": 42.185529396,
+          "p99": 99.01457728599995
+        },
+        {
+          "column": "baroAlt",
+          "dtype": "float64",
+          "n_nan": 6,
+          "n_unique": 1530,
+          "min": -50.3907981,
+          "max": -46.9239995,
+          "mean": -48.46500177841906,
+          "p01": -50.092237832,
+          "p99": -47.170211117
+        },
+        {
+          "column": "baroRaw",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1460,
+          "min": 101892.019,
+          "max": 101928.985,
+          "mean": 101909.39180778895,
+          "p01": 101892.4362,
+          "p99": 101928.3456
+        },
+        {
+          "column": "mx",
+          "dtype": "float64",
+          "n_nan": 7,
+          "n_unique": 1593,
+          "min": 0.0230288338,
+          "max": 0.370044664,
+          "mean": 0.16373071941650974,
+          "p01": 0.02604228132,
+          "p99": 0.35216420691999994
+        },
+        {
+          "column": "my",
+          "dtype": "float64",
+          "n_nan": 7,
+          "n_unique": 1593,
+          "min": -0.413864846,
+          "max": -0.0742717494,
+          "mean": -0.24909467808141872,
+          "p01": -0.39689286232,
+          "p99": -0.08570638388800007
+        },
+        {
+          "column": "mz",
+          "dtype": "float64",
+          "n_nan": 7,
+          "n_unique": 1593,
+          "min": 0.0867703225,
+          "max": 0.419990904,
+          "mean": 0.29799087914249844,
+          "p01": 0.097766779992,
+          "p99": 0.41674516228
+        },
+        {
+          "column": "magRaw",
+          "dtype": "float64",
+          "n_nan": 4,
+          "n_unique": 1596,
+          "min": 0.413512701,
+          "max": 0.49001356,
+          "mean": 0.4457142949254386,
+          "p01": 0.41431988695,
+          "p99": 0.48972204495
+        },
+        {
+          "column": "ax",
+          "dtype": "float64",
+          "n_nan": 7,
+          "n_unique": 1593,
+          "min": -17.7733033,
+          "max": 8.74448586,
+          "mean": -1.5802911748713497,
+          "p01": -5.7397716752,
+          "p99": 1.1392669275999994
+        },
+        {
+          "column": "ay",
+          "dtype": "float64",
+          "n_nan": 7,
+          "n_unique": 1593,
+          "min": -7.75399876,
+          "max": 17.5789539,
+          "mean": 2.35447268352694,
+          "p01": -2.564375202,
+          "p99": 8.339044381999996
+        },
+        {
+          "column": "az",
+          "dtype": "float64",
+          "n_nan": 7,
+          "n_unique": 1593,
+          "min": -26.3405102,
+          "max": 3.6271832,
+          "mean": -8.913870773254866,
+          "p01": -12.842252404,
+          "p99": -3.050978668000004
+        },
+        {
+          "column": "gx",
+          "dtype": "float64",
+          "n_nan": 7,
+          "n_unique": 1593,
+          "min": -1.53700336,
+          "max": 2.764691,
+          "mean": -0.001221270506652482,
+          "p01": -0.77218497652,
+          "p99": 0.9636434254799978
+        },
+        {
+          "column": "gy",
+          "dtype": "float64",
+          "n_nan": 7,
+          "n_unique": 1593,
+          "min": -0.90130581,
+          "max": 2.56531829,
+          "mean": 0.00499649261785248,
+          "p01": -0.43349088588,
+          "p99": 0.6503914919999972
+        },
+        {
+          "column": "gz",
+          "dtype": "float64",
+          "n_nan": 7,
+          "n_unique": 1593,
+          "min": -2.98201005,
+          "max": 1.41296315,
+          "mean": -0.023977257423015198,
+          "p01": -1.3140324968000001,
+          "p99": 1.0705204499999996
+        },
+        {
+          "column": "inn_gpsHpos0",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1592,
+          "min": -0.497539653,
+          "max": 0.564906123,
+          "mean": 0.10105153008631418,
+          "p01": -0.47307578859,
+          "p99": 0.52730625585
+        },
+        {
+          "column": "inn_gpsHpos1",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1592,
+          "min": -0.342491614,
+          "max": 1.05402386,
+          "mean": 0.5718061161871388,
+          "p01": -0.33299836026999996,
+          "p99": 1.0510228658
+        },
+        {
+          "column": "inn_gpsVpos",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "p01": 0.0,
+          "p99": 0.0
+        },
+        {
+          "column": "inn_gpsHvel0",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1592,
+          "min": -0.94616357,
+          "max": 0.652420001,
+          "mean": -0.06136579432240345,
+          "p01": -0.78809527064,
+          "p99": 0.5971302325999999
+        },
+        {
+          "column": "inn_gpsHvel1",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1592,
+          "min": -1.14077352,
+          "max": 0.565499995,
+          "mean": -0.021126970949211052,
+          "p01": -0.87747212579,
+          "p99": 0.5262675016799998
+        },
+        {
+          "column": "inn_gpsVvel",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1592,
+          "min": -0.86050386,
+          "max": 0.735133792,
+          "mean": -0.13181194716875125,
+          "p01": -0.80134818709,
+          "p99": 0.6132183506599994
+        },
+        {
+          "column": "inn_baroVpos",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1568,
+          "min": -0.522671569,
+          "max": 0.907533727,
+          "mean": 0.10933179335350503,
+          "p01": -0.45094864377,
+          "p99": 0.7868370873699992
+        },
+        {
+          "column": "inn_heading",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 995,
+          "min": -0.220985823,
+          "max": 0.132338762,
+          "mean": 0.019394370248454088,
+          "p01": -0.18563800999,
+          "p99": 0.132338762
+        },
+        {
+          "column": "inn_mag0",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 754,
+          "min": -0.0205784644,
+          "max": 0.0136819043,
+          "mean": -0.002847481676600126,
+          "p01": -0.017186280074,
+          "p99": 0.011463334330999995
+        },
+        {
+          "column": "inn_mag1",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 754,
+          "min": -0.0108916951,
+          "max": 0.00427412189,
+          "mean": -0.0035244735387543968,
+          "p01": -0.010139915079,
+          "p99": 0.002521901514099999
+        },
+        {
+          "column": "inn_mag2",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 754,
+          "min": -0.0265450415,
+          "max": 0.022273044,
+          "mean": -0.00187241340587929,
+          "p01": -0.017769662133,
+          "p99": 0.019388368139999973
+        },
+        {
+          "column": "tr_gpsHpos0",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1592,
+          "min": 0.000313864687,
+          "max": 0.00621697319,
+          "mean": 0.0030154712408008793,
+          "p01": 0.00033257850507,
+          "p99": 0.0061811312411
+        },
+        {
+          "column": "tr_gpsHpos1",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "p01": 0.0,
+          "p99": 0.0
+        },
+        {
+          "column": "tr_gpsVpos",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "p01": 0.0,
+          "p99": 0.0
+        },
+        {
+          "column": "tr_gpsHvel0",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1592,
+          "min": 3.80047881e-05,
+          "max": 0.190141108,
+          "mean": 0.023207014476757663,
+          "p01": 0.00010684323626,
+          "p99": 0.14552637189999995
+        },
+        {
+          "column": "tr_gpsHvel1",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "p01": 0.0,
+          "p99": 0.0
+        },
+        {
+          "column": "tr_gpsVvel",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1592,
+          "min": 2.90536924e-05,
+          "max": 0.0701245407,
+          "mean": 0.0090569693460152,
+          "p01": 3.9454014321e-05,
+          "p99": 0.05119797202199983
+        },
+        {
+          "column": "tr_baroVpos",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1568,
+          "min": 0.0,
+          "max": 0.00265400167,
+          "mean": 0.00034671146203001324,
+          "p01": 0.0,
+          "p99": 0.002114837162899999
+        },
+        {
+          "column": "tr_heading",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 993,
+          "min": 0.0,
+          "max": 0.0803064074,
+          "mean": 0.004248880745224033,
+          "p01": 0.0,
+          "p99": 0.06234024683199992
+        },
+        {
+          "column": "tr_mag0",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 751,
+          "min": 0.0,
+          "max": 0.0322098196,
+          "mean": 0.0038653804465343593,
+          "p01": 0.0,
+          "p99": 0.02789980273899999
+        },
+        {
+          "column": "tr_mag1",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "p01": 0.0,
+          "p99": 0.0
+        },
+        {
+          "column": "tr_mag2",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "p01": 0.0,
+          "p99": 0.0
+        },
+        {
+          "column": "q0",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1592,
+          "min": 0.598275741,
+          "max": 0.956199932,
+          "mean": 0.8102385236030151,
+          "p01": 0.6492141313900001,
+          "p99": 0.93342392114
+        },
+        {
+          "column": "q1",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1592,
+          "min": -0.231069544,
+          "max": 0.0512612883,
+          "mean": -0.06361165756313693,
+          "p01": -0.21354932949000002,
+          "p99": 0.024202816027999834
+        },
+        {
+          "column": "q2",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1592,
+          "min": -0.375304801,
+          "max": 0.0516591575,
+          "mean": -0.13361487396236182,
+          "p01": -0.36839136561,
+          "p99": 0.004336072237999707
+        },
+        {
+          "column": "q3",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1592,
+          "min": 0.292232632,
+          "max": 0.784926114,
+          "mean": 0.5351642490251256,
+          "p01": 0.35864798835,
+          "p99": 0.7379720648099997
+        },
+        {
+          "column": "attack_status",
+          "dtype": "str",
+          "n_nan": 28,
+          "n_unique": 2,
+          "top": {
+            "WEATHER_ANOMALY": 1140,
+            "NORMAL": 432
+          }
+        },
+        {
+          "column": "response_code",
+          "dtype": "float64",
+          "n_nan": 28,
+          "n_unique": 2,
+          "min": 0.0,
+          "max": 7.0,
+          "mean": 5.076335877862595,
+          "p01": 0.0,
+          "p99": 7.0
+        },
+        {
+          "column": "level_detection",
+          "dtype": "float64",
+          "n_nan": 28,
+          "n_unique": 2,
+          "min": 1.0,
+          "max": 2.0,
+          "mean": 1.529262086513995,
+          "p01": 1.0,
+          "p99": 2.0
+        },
+        {
+          "column": "label",
+          "dtype": "int64",
+          "n_nan": 0,
+          "n_unique": 1,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "p01": 0.0,
+          "p99": 0.0
+        },
+        {
+          "column": "is_anomaly",
+          "dtype": "float64",
+          "n_nan": 28,
+          "n_unique": 2,
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.7251908396946565,
+          "p01": 0.0,
+          "p99": 1.0
+        }
+      ],
+      "requirements": {
+        "avgps_required": {
+          "found": {
+            "GPS Latitude": "GPS Latitude",
+            "GPS Longitude": "GPS Longitude",
+            "Velocity (m/s)": "Velocity (m/s)",
+            "Heading (deg)": "Heading (deg)",
+            "Yaw (deg)": "Yaw (deg)"
+          },
+          "missing": [
+            "Yaw Rate (deg/s)",
+            "Steering Angle (deg)"
+          ]
+        },
+        "avgps_time": {
+          "found": {},
+          "missing": [
+            "Run Time",
+            "Hobbs",
+            "Clock Date",
+            "Clock Time"
+          ]
+        },
+        "avgps_label": {
+          "found": {},
+          "missing": [
+            "Data Type"
+          ]
+        },
+        "avgps_optional": {
+          "found": {
+            "Relative Altitude (m)": "Relative Altitude (m)",
+            "Altitude AMSL (m)": "Altitude AMSL (m)",
+            "Roll (deg)": "Roll (deg)",
+            "Pitch (deg)": "Pitch (deg)",
+            "Longitudinal Velocity (m/s)": "Velocity (m/s)",
+            "Lateral Velocity (m/s)": "Velocity (m/s)",
+            "Vertical Velocity (m/s)": "Velocity (m/s)",
+            "GPS HDOP": "GPS HDOP",
+            "GPS VDOP": "GPS VDOP",
+            "Satellite Count": "Satellite Count"
+          },
+          "missing": [
+            "Longitudinal Position (m)",
+            "Lateral Position (m)",
+            "Vertical Position (m)",
+            "Satellite Locks",
+            "Throttle (%)",
+            "Distance To Home (m)",
+            "Travelled Distance (m)",
+            "X-Track Error",
+            "Mission Index",
+            "Distance To GCS (m)",
+            "Temperature (F)",
+            "Longitudinal Vibration",
+            "Lateral Vibration",
+            "Vertical Vibration"
+          ]
+        },
+        "px4_fields": {
+          "found": {
+            "baro_alt_meter": "baroAlt",
+            "eph": "rx_eph",
+            "gyro_rad[0]": "gy",
+            "q[0]": "q0",
+            "q[1]": "q1",
+            "q[2]": "q2",
+            "q[3]": "q3",
+            "vel_d_m_s": "velD",
+            "vel_e_m_s": "velE",
+            "vel_n_m_s": "velN"
+          },
+          "missing": [
+            "accelerometer_m_s2[0]",
+            "accelerometer_m_s2[1]",
+            "accelerometer_m_s2[2]",
+            "altitude_msl_m",
+            "fix_type",
+            "gps_hpos[0]",
+            "gps_hpos[1]",
+            "gps_vpos",
+            "jamming_indicator",
+            "latitude_deg",
+            "longitude_deg",
+            "magnetometer_ga[0]",
+            "magnetometer_ga[1]",
+            "magnetometer_ga[2]",
+            "satellites_used",
+            "vx",
+            "vy",
+            "vz",
+            "x",
+            "y",
+            "z"
+          ]
+        }
+      },
+      "candidates": {
+        "GPS Latitude": [
+          "GPS Latitude",
+          "Relative Altitude (m)"
+        ],
+        "GPS Longitude": [
+          "GPS Longitude"
+        ],
+        "Velocity (m/s)": [
+          "velN",
+          "velE",
+          "velD",
+          "Velocity (m/s)",
+          "inn_gpsHvel0",
+          "inn_gpsHvel1"
+        ],
+        "Heading (deg)": [
+          "Yaw (deg)",
+          "Heading (deg)",
+          "inn_heading",
+          "tr_heading"
+        ],
+        "Yaw (deg)": [
+          "Yaw (deg)",
+          "Heading (deg)",
+          "inn_heading",
+          "tr_heading"
+        ]
+      }
+    },
+    {
+      "file": "my_data\\ulg\\sample\\log_322_2022-8-2-19-29-10.csv",
+      "size_mb": 4.45,
+      "meta": {
+        "encoding": "utf-8-sig",
+        "delimiter": ",",
+        "has_header": true,
+        "rows": 6400,
+        "cols": 69
+      },
+      "time": {
+        "time_column": "timestamp_us",
+        "unit": "us",
+        "median_step_s": 0.02,
+        "rate_hz": 50.0,
+        "duration_s": 127.98,
+        "n_gaps": 0,
+        "gap_positions": [],
+        "max_gap_s": 0.02,
+        "monotonic": true
+      },
+      "label_column": "label",
+      "label_counts": {
+        "0": 6400
+      },
+      "columns": [
+        {
+          "column": "timestamp_us",
+          "dtype": "int64",
+          "n_nan": 0,
+          "n_unique": 6400,
+          "min": 1136308728.0,
+          "max": 1264288728.0,
+          "mean": 1200298728.0,
+          "p01": 1137588528.0,
+          "p99": 1263008928.0
+        },
+        {
+          "column": "time_s",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 6400,
+          "min": 0.0,
+          "max": 127.98,
+          "mean": 63.99,
+          "p01": 1.2798,
+          "p99": 126.70020000000001
+        },
+        {
+          "column": "GPS Latitude",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 1997,
+          "min": 47.236526,
+          "max": 47.2367459,
+          "mean": 47.236658409437496,
+          "p01": 47.2365275,
+          "p99": 47.2367458
+        },
+        {
+          "column": "GPS Longitude",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 3193,
+          "min": 38.9246043,
+          "max": 38.9250746,
+          "mean": 38.9248214810625,
+          "p01": 38.924606,
+          "p99": 38.925073800999996
+        },
+        {
+          "column": "Altitude AMSL (m)",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 6332,
+          "min": 9.02801281,
+          "max": 16.257,
+          "mean": 13.783855175643751,
+          "p01": 9.0415698924,
+          "p99": 16.246412725000003
+        },
+        {
+          "column": "GPS HDOP",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 2,
+          "min": 0.589999974,
+          "max": 0.669999957,
+          "mean": 0.5933749732828126,
+          "p01": 0.589999974,
+          "p99": 0.669999957
+        },
+        {
+          "column": "GPS VDOP",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 3,
+          "min": 0.959999979,
+          "max": 1.09000003,
+          "mean": 0.9702015389343748,
+          "p01": 0.959999979,
+          "p99": 1.09000003
+        },
+        {
+          "column": "Satellite Count",
+          "dtype": "int64",
+          "n_nan": 0,
+          "n_unique": 2,
+          "min": 18.0,
+          "max": 19.0,
+          "mean": 18.9578125,
+          "p01": 18.0,
+          "p99": 19.0
+        },
+        {
+          "column": "rx_eph",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 89,
+          "min": 0.418000013,
+          "max": 0.516000032,
+          "mean": 0.47826955302046875,
+          "p01": 0.422000021,
+          "p99": 0.513999999
+        },
+        {
+          "column": "rx_sats",
+          "dtype": "int64",
+          "n_nan": 0,
+          "n_unique": 2,
+          "min": 18.0,
+          "max": 19.0,
+          "mean": 18.9578125,
+          "p01": 18.0,
+          "p99": 19.0
+        },
+        {
+          "column": "rx_fix",
+          "dtype": "int64",
+          "n_nan": 0,
+          "n_unique": 1,
+          "min": 4.0,
+          "max": 4.0,
+          "mean": 4.0,
+          "p01": 4.0,
+          "p99": 4.0
+        },
+        {
+          "column": "rx_jam",
+          "dtype": "int64",
+          "n_nan": 0,
+          "n_unique": 13,
+          "min": 7.0,
+          "max": 19.0,
+          "mean": 9.80328125,
+          "p01": 8.0,
+          "p99": 19.0
+        },
+        {
+          "column": "rx_noise",
+          "dtype": "int64",
+          "n_nan": 0,
+          "n_unique": 11,
+          "min": 82.0,
+          "max": 118.0,
+          "mean": 100.95546875,
+          "p01": 82.0,
+          "p99": 118.0
+        },
+        {
+          "column": "rx_svar",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 83,
+          "min": 0.106000006,
+          "max": 0.21800001,
+          "mean": 0.15169641360421876,
+          "p01": 0.111000009,
+          "p99": 0.216000006
+        },
+        {
+          "column": "localN",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 6392,
+          "min": -25.980774,
+          "max": -1.35980184,
+          "mean": -11.095367352923969,
+          "p01": -25.848023788,
+          "p99": -1.3632154007
+        },
+        {
+          "column": "localE",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 6392,
+          "min": -2.06916846,
+          "max": 33.5750243,
+          "mean": 14.384086039009778,
+          "p01": -1.9510380546000001,
+          "p99": 33.493038649000006
+        },
+        {
+          "column": "localD",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 6391,
+          "min": -0.698421615,
+          "max": 3.50523546,
+          "mean": 0.8627728401079409,
+          "p01": -0.66270247188,
+          "p99": 3.4496440775
+        },
+        {
+          "column": "velN",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 6392,
+          "min": -1.05585347,
+          "max": 1.05579311,
+          "mean": -0.005225498901652213,
+          "p01": -1.0430216347,
+          "p99": 0.98665278133
+        },
+        {
+          "column": "velE",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 6392,
+          "min": -1.03654566,
+          "max": 1.0384455,
+          "mean": -0.00920737361548764,
+          "p01": -1.0170262524,
+          "p99": 1.0242384888
+        },
+        {
+          "column": "velD",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 6392,
+          "min": -1.59723049,
+          "max": 0.70348381,
+          "mean": 0.006245323077480375,
+          "p01": -1.1514055544,
+          "p99": 0.64326619181
+        },
+        {
+          "column": "Relative Altitude (m)",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 6391,
+          "min": -3.50523546,
+          "max": 0.698421615,
+          "mean": -0.8627728401079409,
+          "p01": -3.4496440775,
+          "p99": 0.6627024718800001
+        },
+        {
+          "column": "Roll (deg)",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 6391,
+          "min": -4.65402481,
+          "max": 14.784544,
+          "mean": 0.3200074695485266,
+          "p01": -2.308712919,
+          "p99": 8.249562193000001
+        },
+        {
+          "column": "Pitch (deg)",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 6391,
+          "min": -10.8501597,
+          "max": 8.97980443,
+          "mean": -0.3300391633569115,
+          "p01": -3.983466207,
+          "p99": 3.9637393430000065
+        },
+        {
+          "column": "Yaw (deg)",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 6391,
+          "min": 0.579057998,
+          "max": 359.648754,
+          "mean": 158.89837027995745,
+          "p01": 5.153275685,
+          "p99": 296.7734758000003
+        },
+        {
+          "column": "Velocity (m/s)",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 6391,
+          "min": 0.000392104376,
+          "max": 1.08436574,
+          "mean": 0.8469176793384098,
+          "p01": 0.0097864966195,
+          "p99": 1.0589818457
+        },
+        {
+          "column": "Heading (deg)",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 6392,
+          "min": 0.565542678,
+          "max": 359.631029,
+          "mean": 158.8852406271508,
+          "p01": 5.1751671746,
+          "p99": 296.74056797000014
+        },
+        {
+          "column": "baroAlt",
+          "dtype": "float64",
+          "n_nan": 7,
+          "n_unique": 6267,
+          "min": 37.518935,
+          "max": 42.5841156,
+          "mean": 40.378976781886436,
+          "p01": 37.716052436,
+          "p99": 42.222841916
+        },
+        {
+          "column": "baroRaw",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 5474,
+          "min": 100815.002,
+          "max": 100874.999,
+          "mean": 100840.44514270069,
+          "p01": 100817.624,
+          "p99": 100874.14360000001
+        },
+        {
+          "column": "mx",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 6392,
+          "min": -0.256461045,
+          "max": 0.224176084,
+          "mean": -0.009024702716479071,
+          "p01": -0.2182665304,
+          "p99": 0.20891358048000003
+        },
+        {
+          "column": "my",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 6392,
+          "min": -0.206835105,
+          "max": 0.285108313,
+          "mean": 0.01889320833335998,
+          "p01": -0.19531496232,
+          "p99": 0.26149072927
+        },
+        {
+          "column": "mz",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 6392,
+          "min": 0.367348583,
+          "max": 0.481216426,
+          "mean": 0.45149603744242794,
+          "p01": 0.42051469435,
+          "p99": 0.47357129664
+        },
+        {
+          "column": "magRaw",
+          "dtype": "float64",
+          "n_nan": 5,
+          "n_unique": 6395,
+          "min": 0.53093027,
+          "max": 0.59471807,
+          "mean": 0.5593009871152463,
+          "p01": 0.53599795346,
+          "p99": 0.5913087308399999
+        },
+        {
+          "column": "ax",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 6392,
+          "min": -6.55117249,
+          "max": 7.81190419,
+          "mean": -0.11327409714316833,
+          "p01": -1.7674012764,
+          "p99": 1.4608961922000014
+        },
+        {
+          "column": "ay",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 6392,
+          "min": -13.3692431,
+          "max": 16.262866,
+          "mean": -0.04125860464686515,
+          "p01": -3.7606045983,
+          "p99": 3.692032272800004
+        },
+        {
+          "column": "az",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 6391,
+          "min": -28.9059873,
+          "max": 9.56369781,
+          "mean": -9.753651610906445,
+          "p01": -14.027900462,
+          "p99": -5.238218762499999
+        },
+        {
+          "column": "gx",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 6392,
+          "min": -2.21189058,
+          "max": 2.45221353,
+          "mean": 6.472230506334548e-05,
+          "p01": -0.6953635593199999,
+          "p99": 0.722031743910001
+        },
+        {
+          "column": "gy",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 6391,
+          "min": -1.2381089,
+          "max": 1.00987128,
+          "mean": 0.004674707081913924,
+          "p01": -0.36578433723000003,
+          "p99": 0.4434566525200001
+        },
+        {
+          "column": "gz",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 6392,
+          "min": -0.740812262,
+          "max": 1.09837687,
+          "mean": 0.05091092697546056,
+          "p01": -0.14844036902,
+          "p99": 0.9182795421600002
+        },
+        {
+          "column": "inn_gpsHpos0",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 6392,
+          "min": -0.241196299,
+          "max": 0.103328512,
+          "mean": -0.00948783171154598,
+          "p01": -0.16770808524,
+          "p99": 0.09292559330500001
+        },
+        {
+          "column": "inn_gpsHpos1",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 6392,
+          "min": -0.0998743898,
+          "max": 0.118924885,
+          "mean": -0.014241617833997482,
+          "p01": -0.080234600511,
+          "p99": 0.10796777576000002
+        },
+        {
+          "column": "inn_gpsVpos",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "p01": 0.0,
+          "p99": 0.0
+        },
+        {
+          "column": "inn_gpsHvel0",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 6392,
+          "min": -0.170968395,
+          "max": 0.199423945,
+          "mean": -0.0038481025756667863,
+          "p01": -0.09739995420099999,
+          "p99": 0.11533048759000002
+        },
+        {
+          "column": "inn_gpsHvel1",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 6392,
+          "min": -0.134747443,
+          "max": 0.0981329722,
+          "mean": -0.0003215669805289364,
+          "p01": -0.098572331366,
+          "p99": 0.07626465139100003
+        },
+        {
+          "column": "inn_gpsVvel",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 6392,
+          "min": -0.189304978,
+          "max": 0.358052032,
+          "mean": 0.007425094985806117,
+          "p01": -0.13829285281,
+          "p99": 0.2583831037800001
+        },
+        {
+          "column": "inn_baroVpos",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 6368,
+          "min": -0.722213408,
+          "max": 0.642736666,
+          "mean": -0.026559428876966096,
+          "p01": -0.52205852509,
+          "p99": 0.54850535813
+        },
+        {
+          "column": "inn_heading",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 5573,
+          "min": -0.116128505,
+          "max": 0.130979915,
+          "mean": 0.0039597159925725284,
+          "p01": -0.072201615612,
+          "p99": 0.10335815
+        },
+        {
+          "column": "inn_mag0",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1055,
+          "min": -0.0171005446,
+          "max": 0.0163208563,
+          "mean": -0.002122720831267578,
+          "p01": -0.008943066,
+          "p99": 0.011304401038000005
+        },
+        {
+          "column": "inn_mag1",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1055,
+          "min": -0.0200250483,
+          "max": 0.0114849467,
+          "mean": -0.0010372004040741553,
+          "p01": -0.0076231873359000005,
+          "p99": 0.006893853540600004
+        },
+        {
+          "column": "inn_mag2",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1055,
+          "min": -0.0202145283,
+          "max": 0.0224749291,
+          "mean": 0.00026641405973820454,
+          "p01": -0.0135121644,
+          "p99": 0.013170851809000007
+        },
+        {
+          "column": "tr_gpsHpos0",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 6392,
+          "min": 4.49168968e-07,
+          "max": 0.00837305209,
+          "mean": 0.0005892978398559194,
+          "p01": 6.6155265095e-06,
+          "p99": 0.004266249411700007
+        },
+        {
+          "column": "tr_gpsHpos1",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "p01": 0.0,
+          "p99": 0.0
+        },
+        {
+          "column": "tr_gpsVpos",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "p01": 0.0,
+          "p99": 0.0
+        },
+        {
+          "column": "tr_gpsHvel0",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 6392,
+          "min": 7.03284469e-06,
+          "max": 0.0161594015,
+          "mean": 0.0012981798412801879,
+          "p01": 4.7127157224e-05,
+          "p99": 0.007635049956200009
+        },
+        {
+          "column": "tr_gpsHvel1",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "p01": 0.0,
+          "p99": 0.0
+        },
+        {
+          "column": "tr_gpsVvel",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 6392,
+          "min": 1.76057895e-07,
+          "max": 0.0239727768,
+          "mean": 0.0008542481843492853,
+          "p01": 2.6858365227e-06,
+          "p99": 0.012734514247000017
+        },
+        {
+          "column": "tr_baroVpos",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 6368,
+          "min": 0.0,
+          "max": 0.00168312742,
+          "mean": 0.0002410525222362741,
+          "p01": 1.5933291637000008e-06,
+          "p99": 0.0011406567806000007
+        },
+        {
+          "column": "tr_heading",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 5594,
+          "min": 0.0,
+          "max": 0.028525423,
+          "mean": 0.0016664973795346748,
+          "p01": 0.0,
+          "p99": 0.015573628295000004
+        },
+        {
+          "column": "tr_mag0",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1050,
+          "min": 0.0,
+          "max": 0.0221059674,
+          "mean": 0.0009922134495438583,
+          "p01": 0.0,
+          "p99": 0.015845706133
+        },
+        {
+          "column": "tr_mag1",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "p01": 0.0,
+          "p99": 0.0
+        },
+        {
+          "column": "tr_mag2",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 1,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "p01": 0.0,
+          "p99": 0.0
+        },
+        {
+          "column": "q0",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 6390,
+          "min": -0.999882667,
+          "max": 0.710433568,
+          "mean": -0.2044661292451682,
+          "p01": -0.9989484310000001,
+          "p99": 0.7038072927
+        },
+        {
+          "column": "q1",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 6391,
+          "min": -0.0763356443,
+          "max": 0.0696939391,
+          "mean": 0.006429622818436293,
+          "p01": -0.02774371463,
+          "p99": 0.029285303490000043
+        },
+        {
+          "column": "q2",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 6391,
+          "min": -0.0667072253,
+          "max": 0.121197231,
+          "mean": 0.0036466953048509775,
+          "p01": -0.03124483132,
+          "p99": 0.07582768084000024
+        },
+        {
+          "column": "q3",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 6389,
+          "min": -0.809285528,
+          "max": 0.999890331,
+          "mean": 0.5241572976053701,
+          "p01": -0.8014107153,
+          "p99": 0.998815358
+        },
+        {
+          "column": "attack_status",
+          "dtype": "str",
+          "n_nan": 28,
+          "n_unique": 1,
+          "top": {
+            "NORMAL": 6372
+          }
+        },
+        {
+          "column": "response_code",
+          "dtype": "float64",
+          "n_nan": 28,
+          "n_unique": 1,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "p01": 0.0,
+          "p99": 0.0
+        },
+        {
+          "column": "level_detection",
+          "dtype": "float64",
+          "n_nan": 28,
+          "n_unique": 2,
+          "min": 1.0,
+          "max": 2.0,
+          "mean": 1.225204017576899,
+          "p01": 1.0,
+          "p99": 2.0
+        },
+        {
+          "column": "label",
+          "dtype": "int64",
+          "n_nan": 0,
+          "n_unique": 1,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "p01": 0.0,
+          "p99": 0.0
+        },
+        {
+          "column": "is_anomaly",
+          "dtype": "float64",
+          "n_nan": 28,
+          "n_unique": 1,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "p01": 0.0,
+          "p99": 0.0
+        }
+      ],
+      "requirements": {
+        "avgps_required": {
+          "found": {
+            "GPS Latitude": "GPS Latitude",
+            "GPS Longitude": "GPS Longitude",
+            "Velocity (m/s)": "Velocity (m/s)",
+            "Heading (deg)": "Heading (deg)",
+            "Yaw (deg)": "Yaw (deg)"
+          },
+          "missing": [
+            "Yaw Rate (deg/s)",
+            "Steering Angle (deg)"
+          ]
+        },
+        "avgps_time": {
+          "found": {},
+          "missing": [
+            "Run Time",
+            "Hobbs",
+            "Clock Date",
+            "Clock Time"
+          ]
+        },
+        "avgps_label": {
+          "found": {},
+          "missing": [
+            "Data Type"
+          ]
+        },
+        "avgps_optional": {
+          "found": {
+            "Relative Altitude (m)": "Relative Altitude (m)",
+            "Altitude AMSL (m)": "Altitude AMSL (m)",
+            "Roll (deg)": "Roll (deg)",
+            "Pitch (deg)": "Pitch (deg)",
+            "Longitudinal Velocity (m/s)": "Velocity (m/s)",
+            "Lateral Velocity (m/s)": "Velocity (m/s)",
+            "Vertical Velocity (m/s)": "Velocity (m/s)",
+            "GPS HDOP": "GPS HDOP",
+            "GPS VDOP": "GPS VDOP",
+            "Satellite Count": "Satellite Count"
+          },
+          "missing": [
+            "Longitudinal Position (m)",
+            "Lateral Position (m)",
+            "Vertical Position (m)",
+            "Satellite Locks",
+            "Throttle (%)",
+            "Distance To Home (m)",
+            "Travelled Distance (m)",
+            "X-Track Error",
+            "Mission Index",
+            "Distance To GCS (m)",
+            "Temperature (F)",
+            "Longitudinal Vibration",
+            "Lateral Vibration",
+            "Vertical Vibration"
+          ]
+        },
+        "px4_fields": {
+          "found": {
+            "baro_alt_meter": "baroAlt",
+            "eph": "rx_eph",
+            "gyro_rad[0]": "gy",
+            "q[0]": "q0",
+            "q[1]": "q1",
+            "q[2]": "q2",
+            "q[3]": "q3",
+            "vel_d_m_s": "velD",
+            "vel_e_m_s": "velE",
+            "vel_n_m_s": "velN"
+          },
+          "missing": [
+            "accelerometer_m_s2[0]",
+            "accelerometer_m_s2[1]",
+            "accelerometer_m_s2[2]",
+            "altitude_msl_m",
+            "fix_type",
+            "gps_hpos[0]",
+            "gps_hpos[1]",
+            "gps_vpos",
+            "jamming_indicator",
+            "latitude_deg",
+            "longitude_deg",
+            "magnetometer_ga[0]",
+            "magnetometer_ga[1]",
+            "magnetometer_ga[2]",
+            "satellites_used",
+            "vx",
+            "vy",
+            "vz",
+            "x",
+            "y",
+            "z"
+          ]
+        }
+      },
+      "candidates": {
+        "GPS Latitude": [
+          "GPS Latitude",
+          "Relative Altitude (m)"
+        ],
+        "GPS Longitude": [
+          "GPS Longitude"
+        ],
+        "Velocity (m/s)": [
+          "velN",
+          "velE",
+          "velD",
+          "Velocity (m/s)",
+          "inn_gpsHvel0",
+          "inn_gpsHvel1"
+        ],
+        "Heading (deg)": [
+          "Yaw (deg)",
+          "Heading (deg)",
+          "inn_heading",
+          "tr_heading"
+        ],
+        "Yaw (deg)": [
+          "Yaw (deg)",
+          "Heading (deg)",
+          "inn_heading",
+          "tr_heading"
+        ]
+      }
+    },
+    {
+      "file": "my_data\\ulg\\sample\\log_393_2022-9-22-10-40-22-полетврежиме миссии атака незначительно повлияла-спуфинг.csv",
+      "size_mb": 2.86,
+      "meta": {
+        "encoding": "utf-8-sig",
+        "delimiter": ",",
+        "has_header": true,
+        "rows": 4180,
+        "cols": 69
+      },
+      "time": {
+        "time_column": "timestamp_us",
+        "unit": "us",
+        "median_step_s": 0.02,
+        "rate_hz": 50.0,
+        "duration_s": 83.58,
+        "n_gaps": 0,
+        "gap_positions": [],
+        "max_gap_s": 0.02,
+        "monotonic": true
+      },
+      "label_column": "label",
+      "label_counts": {
+        "0": 2620,
+        "1": 1560
+      },
+      "columns": [
+        {
+          "column": "timestamp_us",
+          "dtype": "int64",
+          "n_nan": 0,
+          "n_unique": 4180,
+          "min": 299677608.0,
+          "max": 383257608.0,
+          "mean": 341467608.0,
+          "p01": 300513408.0,
+          "p99": 382421808.0
+        },
+        {
+          "column": "time_s",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 4180,
+          "min": 0.0,
+          "max": 83.58,
+          "mean": 41.79,
+          "p01": 0.8358,
+          "p99": 82.74419999999999
+        },
+        {
+          "column": "GPS Latitude",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 2728,
+          "min": 47.2363676,
+          "max": 47.2369974,
+          "mean": 47.236671901124396,
+          "p01": 47.236368,
+          "p99": 47.236997220999996
+        },
+        {
+          "column": "GPS Longitude",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 2757,
+          "min": 38.9246241,
+          "max": 38.9252858,
+          "mean": 38.924824868301435,
+          "p01": 38.9246244,
+          "p99": 38.9252829
+        },
+        {
+          "column": "Altitude AMSL (m)",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 4140,
+          "min": 5.11077698,
+          "max": 11.7559229,
+          "mean": 7.9900106109784685,
+          "p01": 5.1370837105,
+          "p99": 11.624426371
+        },
+        {
+          "column": "GPS HDOP",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 23,
+          "min": 0.729999959,
+          "max": 1.20999992,
+          "mean": 1.0163061889854066,
+          "p01": 0.729999959,
+          "p99": 1.19999993
+        },
+        {
+          "column": "GPS VDOP",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 21,
+          "min": 1.04999995,
+          "max": 1.48000002,
+          "mean": 1.3765836971220096,
+          "p01": 1.04999995,
+          "p99": 1.48000002
+        },
+        {
+          "column": "Satellite Count",
+          "dtype": "int64",
+          "n_nan": 0,
+          "n_unique": 9,
+          "min": 7.0,
+          "max": 16.0,
+          "mean": 9.73421052631579,
+          "p01": 7.0,
+          "p99": 16.0
+        },
+        {
+          "column": "rx_eph",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 135,
+          "min": 0.768000007,
+          "max": 10.5190001,
+          "mean": 1.8304558192808615,
+          "p01": 0.771000028,
+          "p99": 9.66300011
+        },
+        {
+          "column": "rx_sats",
+          "dtype": "int64",
+          "n_nan": 0,
+          "n_unique": 9,
+          "min": 7.0,
+          "max": 16.0,
+          "mean": 9.73421052631579,
+          "p01": 7.0,
+          "p99": 16.0
+        },
+        {
+          "column": "rx_fix",
+          "dtype": "int64",
+          "n_nan": 0,
+          "n_unique": 1,
+          "min": 3.0,
+          "max": 3.0,
+          "mean": 3.0,
+          "p01": 3.0,
+          "p99": 3.0
+        },
+        {
+          "column": "rx_jam",
+          "dtype": "int64",
+          "n_nan": 0,
+          "n_unique": 35,
+          "min": 29.0,
+          "max": 83.0,
+          "mean": 62.836602870813394,
+          "p01": 29.0,
+          "p99": 83.0
+        },
+        {
+          "column": "rx_noise",
+          "dtype": "int64",
+          "n_nan": 0,
+          "n_unique": 19,
+          "min": 101.0,
+          "max": 283.0,
+          "mean": 208.17822966507177,
+          "p01": 101.0,
+          "p99": 283.0
+        },
+        {
+          "column": "rx_svar",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 116,
+          "min": 0.17400001,
+          "max": 0.455000013,
+          "mean": 0.2646246534770335,
+          "p01": 0.176000014,
+          "p99": 0.437000006
+        },
+        {
+          "column": "localN",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 4171,
+          "min": -36.3104261,
+          "max": 34.161149,
+          "mean": -2.235177923852265,
+          "p01": -36.26400476,
+          "p99": 34.149066059999996
+        },
+        {
+          "column": "localE",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 4171,
+          "min": 0.604430371,
+          "max": 50.8950438,
+          "mean": 15.679594279282187,
+          "p01": 0.6099706934,
+          "p99": 50.72789871
+        },
+        {
+          "column": "localD",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 4171,
+          "min": -4.65932496,
+          "max": 0.369074316,
+          "mean": -2.3724141617309784,
+          "p01": -4.5562524380000005,
+          "p99": 0.3625821987
+        },
+        {
+          "column": "velN",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 4171,
+          "min": -6.97851175,
+          "max": 7.42876563,
+          "mean": -0.0328918100493217,
+          "p01": -6.741354975,
+          "p99": 7.070488460000001
+        },
+        {
+          "column": "velE",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 4171,
+          "min": -5.59956301,
+          "max": 3.65131027,
+          "mean": -0.012234580323780669,
+          "p01": -5.344528428,
+          "p99": 3.595451182000001
+        },
+        {
+          "column": "velD",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 4171,
+          "min": -1.3355407,
+          "max": 0.825926115,
+          "mean": 0.00463484541725032,
+          "p01": -1.081194027,
+          "p99": 0.7287634833000003
+        },
+        {
+          "column": "Relative Altitude (m)",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 4171,
+          "min": -0.369074316,
+          "max": 4.65932496,
+          "mean": 2.3724141617309784,
+          "p01": -0.36258219869999997,
+          "p99": 4.556252438000001
+        },
+        {
+          "column": "Roll (deg)",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 4171,
+          "min": -18.7553581,
+          "max": 23.5555293,
+          "mean": 0.6356441928860428,
+          "p01": -12.90555159,
+          "p99": 20.135568630000012
+        },
+        {
+          "column": "Pitch (deg)",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 4171,
+          "min": -31.5777963,
+          "max": 18.3268797,
+          "mean": -2.7110489810867633,
+          "p01": -26.85104504,
+          "p99": 14.542164600000008
+        },
+        {
+          "column": "Yaw (deg)",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 4171,
+          "min": 0.776544409,
+          "max": 359.868184,
+          "mean": 105.12302501114577,
+          "p01": 3.462292669,
+          "p99": 329.39050579999997
+        },
+        {
+          "column": "Velocity (m/s)",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 4171,
+          "min": 0.00194026115,
+          "max": 9.25718221,
+          "mean": 2.7589476051385593,
+          "p01": 0.008182503188,
+          "p99": 8.879988628000003
+        },
+        {
+          "column": "Heading (deg)",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 4171,
+          "min": 0.675998305,
+          "max": 359.763337,
+          "mean": 105.1220175614301,
+          "p01": 3.451330738,
+          "p99": 329.4068801
+        },
+        {
+          "column": "baroAlt",
+          "dtype": "float64",
+          "n_nan": 7,
+          "n_unique": 4041,
+          "min": 11.1895788,
+          "max": 18.3534902,
+          "mean": 14.289881959693266,
+          "p01": 11.322924236,
+          "p99": 17.860042479999997
+        },
+        {
+          "column": "baroRaw",
+          "dtype": "float64",
+          "n_nan": 31,
+          "n_unique": 3940,
+          "min": 101104.007,
+          "max": 101193.969,
+          "mean": 101154.01577464449,
+          "p01": 101112.85732,
+          "p99": 101192.2422
+        },
+        {
+          "column": "mx",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 4172,
+          "min": -0.316734993,
+          "max": 0.343079479,
+          "mean": 0.06803908169983293,
+          "p01": -0.30391153636,
+          "p99": 0.33030565004999995
+        },
+        {
+          "column": "my",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 4172,
+          "min": -0.325272143,
+          "max": 0.358509538,
+          "mean": 0.022642295819741615,
+          "p01": -0.27446709794999996,
+          "p99": 0.3182053361899999
+        },
+        {
+          "column": "mz",
+          "dtype": "float64",
+          "n_nan": 8,
+          "n_unique": 4172,
+          "min": 0.320437301,
+          "max": 0.510783418,
+          "mean": 0.44268810784348034,
+          "p01": 0.32968767079,
+          "p99": 0.49902639624999995
+        },
+        {
+          "column": "magRaw",
+          "dtype": "float64",
+          "n_nan": 30,
+          "n_unique": 4150,
+          "min": 0.538807587,
+          "max": 0.589370608,
+          "mean": 0.5578209789472288,
+          "p01": 0.53992157318,
+          "p99": 0.58571674986
+        },
+        {
+          "column": "ax",
+          "dtype": "float64",
+          "n_nan": 7,
+          "n_unique": 4173,
+          "min": -7.38774085,
+          "max": 6.06178737,
+          "mean": -0.7199772956820195,
+          "p01": -3.9390767732,
+          "p99": 1.6930134459999988
+        },
+        {
+          "column": "ay",
+          "dtype": "float64",
+          "n_nan": 7,
+          "n_unique": 4173,
+          "min": -8.37018299,
+          "max": 10.8011384,
+          "mean": 0.09147543177371459,
+          "p01": -4.5613450804,
+          "p99": 4.530642385999992
+        },
+        {
+          "column": "az",
+          "dtype": "float64",
+          "n_nan": 7,
+          "n_unique": 4173,
+          "min": -25.9976358,
+          "max": 14.4036064,
+          "mean": -9.929842666357537,
+          "p01": -17.014616164000003,
+          "p99": -3.575958307600001
+        },
+        {
+          "column": "gx",
+          "dtype": "float64",
+          "n_nan": 7,
+          "n_unique": 4173,
+          "min": -2.06259215,
+          "max": 1.98465431,
+          "mean": 0.008903505099826911,
+          "p01": -0.98835235984,
+          "p99": 1.0020200647999966
+        },
+        {
+          "column": "gy",
+          "dtype": "float64",
+          "n_nan": 7,
+          "n_unique": 4173,
+          "min": -1.27861089,
+          "max": 1.255198,
+          "mean": 0.019031913742213805,
+          "p01": -0.58357948876,
+          "p99": 0.7208388775199995
+        },
+        {
+          "column": "gz",
+          "dtype": "float64",
+          "n_nan": 7,
+          "n_unique": 4173,
+          "min": -1.10721737,
+          "max": 1.04883948,
+          "mean": 0.07510226295706579,
+          "p01": -0.86671017348,
+          "p99": 0.9148938220799995
+        },
+        {
+          "column": "inn_gpsHpos0",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 4171,
+          "min": -1.00914326,
+          "max": 0.333372848,
+          "mean": -0.18040346698017087,
+          "p01": -0.9652203762,
+          "p99": 0.2882935850000007
+        },
+        {
+          "column": "inn_gpsHpos1",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 4171,
+          "min": -0.852905092,
+          "max": 0.514345755,
+          "mean": -0.17402450802867442,
+          "p01": -0.7522343959,
+          "p99": 0.46644697520000006
+        },
+        {
+          "column": "inn_gpsVpos",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 1,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "p01": 0.0,
+          "p99": 0.0
+        },
+        {
+          "column": "inn_gpsHvel0",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 4171,
+          "min": -0.28429595,
+          "max": 0.340197695,
+          "mean": 0.006408251158278567,
+          "p01": -0.2042669911,
+          "p99": 0.23464190960000042
+        },
+        {
+          "column": "inn_gpsHvel1",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 4171,
+          "min": -0.320039607,
+          "max": 0.394907362,
+          "mean": 0.017098503342668134,
+          "p01": -0.1881409236,
+          "p99": 0.2552720776000005
+        },
+        {
+          "column": "inn_gpsVvel",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 4171,
+          "min": -0.320917495,
+          "max": 0.407824146,
+          "mean": 0.012539092971518088,
+          "p01": -0.2560742679,
+          "p99": 0.2895036768
+        },
+        {
+          "column": "inn_baroVpos",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 4049,
+          "min": -1.66200575,
+          "max": 2.58114993,
+          "mean": -0.009687253969794503,
+          "p01": -1.569959371,
+          "p99": 1.7684972020000005
+        },
+        {
+          "column": "inn_heading",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 2076,
+          "min": -0.0746741911,
+          "max": 0.0930976796,
+          "mean": 0.0040235812065569174,
+          "p01": -0.052841550970000005,
+          "p99": 0.0686612725
+        },
+        {
+          "column": "inn_mag0",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 2331,
+          "min": -0.0222696492,
+          "max": 0.0175484568,
+          "mean": -0.0003862355718462775,
+          "p01": -0.0171787888,
+          "p99": 0.0175484568
+        },
+        {
+          "column": "inn_mag1",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 2331,
+          "min": -0.0138497903,
+          "max": 0.0174844347,
+          "mean": -0.0004724727930311589,
+          "p01": -0.01156200787,
+          "p99": 0.012789276500000018
+        },
+        {
+          "column": "inn_mag2",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 2331,
+          "min": -0.0335343296,
+          "max": 0.0274042354,
+          "mean": -0.0010707175564181179,
+          "p01": -0.02498479958,
+          "p99": 0.020261274390000007
+        },
+        {
+          "column": "tr_gpsHpos0",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 4171,
+          "min": 5.16451538e-06,
+          "max": 0.0211058793,
+          "mean": 0.002983144052826883,
+          "p01": 3.398330568e-05,
+          "p99": 0.019399588710000023
+        },
+        {
+          "column": "tr_gpsHpos1",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 1,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "p01": 0.0,
+          "p99": 0.0
+        },
+        {
+          "column": "tr_gpsVpos",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 1,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "p01": 0.0,
+          "p99": 0.0
+        },
+        {
+          "column": "tr_gpsHvel0",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 4171,
+          "min": 4.98061068e-05,
+          "max": 0.0464520902,
+          "mean": 0.004697928800811316,
+          "p01": 0.000150428715,
+          "p99": 0.029808209670000026
+        },
+        {
+          "column": "tr_gpsHvel1",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 1,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "p01": 0.0,
+          "p99": 0.0
+        },
+        {
+          "column": "tr_gpsVvel",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 4171,
+          "min": 3.15107798e-07,
+          "max": 0.0273328521,
+          "mean": 0.0030129364797830275,
+          "p01": 1.0832627550000001e-05,
+          "p99": 0.0155955455
+        },
+        {
+          "column": "tr_baroVpos",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 4049,
+          "min": 0.0,
+          "max": 0.0215079137,
+          "mean": 0.0018356538814115395,
+          "p01": 0.0,
+          "p99": 0.010296327500000006
+        },
+        {
+          "column": "tr_heading",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 2097,
+          "min": 0.0,
+          "max": 0.0143738052,
+          "mean": 0.0006850423462089946,
+          "p01": 0.0,
+          "p99": 0.006617765067000002
+        },
+        {
+          "column": "tr_mag0",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 2326,
+          "min": 0.0,
+          "max": 0.0501041284,
+          "mean": 0.0046216710462433945,
+          "p01": 0.0,
+          "p99": 0.03207488569000009
+        },
+        {
+          "column": "tr_mag1",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 1,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "p01": 0.0,
+          "p99": 0.0
+        },
+        {
+          "column": "tr_mag2",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 1,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "p01": 0.0,
+          "p99": 0.0
+        },
+        {
+          "column": "q0",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 4169,
+          "min": -0.999643121,
+          "max": 0.998976061,
+          "mean": 0.1996416044132117,
+          "p01": -0.9991284727,
+          "p99": 0.9980222293
+        },
+        {
+          "column": "q1",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 4171,
+          "min": -0.156510963,
+          "max": 0.207415238,
+          "mean": 0.006572568880806593,
+          "p01": -0.1271718431,
+          "p99": 0.17247208740000003
+        },
+        {
+          "column": "q2",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 4171,
+          "min": -0.137345329,
+          "max": 0.253004112,
+          "mean": -0.003544774120730185,
+          "p01": -0.09911500327,
+          "p99": 0.21834158040000004
+        },
+        {
+          "column": "q3",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 4171,
+          "min": -0.111941317,
+          "max": 0.99982929,
+          "mean": 0.4217263542901726,
+          "p01": -0.1106046609,
+          "p99": 0.9990294776
+        },
+        {
+          "column": "attack_status",
+          "dtype": "str",
+          "n_nan": 29,
+          "n_unique": 3,
+          "top": {
+            "WEATHER_ANOMALY": 2290,
+            "GPS_SPOOFING": 1560,
+            "NORMAL": 301
+          }
+        },
+        {
+          "column": "response_code",
+          "dtype": "float64",
+          "n_nan": 29,
+          "n_unique": 3,
+          "min": 0.0,
+          "max": 7.0,
+          "mean": 4.9891592387376535,
+          "p01": 0.0,
+          "p99": 7.0
+        },
+        {
+          "column": "level_detection",
+          "dtype": "float64",
+          "n_nan": 29,
+          "n_unique": 3,
+          "min": 1.0,
+          "max": 3.0,
+          "mean": 2.3929173693086003,
+          "p01": 1.0,
+          "p99": 3.0
+        },
+        {
+          "column": "label",
+          "dtype": "int64",
+          "n_nan": 0,
+          "n_unique": 2,
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.37320574162679426,
+          "p01": 0.0,
+          "p99": 1.0
+        },
+        {
+          "column": "is_anomaly",
+          "dtype": "float64",
+          "n_nan": 29,
+          "n_unique": 2,
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.927487352445194,
+          "p01": 0.0,
+          "p99": 1.0
+        }
+      ],
+      "requirements": {
+        "avgps_required": {
+          "found": {
+            "GPS Latitude": "GPS Latitude",
+            "GPS Longitude": "GPS Longitude",
+            "Velocity (m/s)": "Velocity (m/s)",
+            "Heading (deg)": "Heading (deg)",
+            "Yaw (deg)": "Yaw (deg)"
+          },
+          "missing": [
+            "Yaw Rate (deg/s)",
+            "Steering Angle (deg)"
+          ]
+        },
+        "avgps_time": {
+          "found": {},
+          "missing": [
+            "Run Time",
+            "Hobbs",
+            "Clock Date",
+            "Clock Time"
+          ]
+        },
+        "avgps_label": {
+          "found": {},
+          "missing": [
+            "Data Type"
+          ]
+        },
+        "avgps_optional": {
+          "found": {
+            "Relative Altitude (m)": "Relative Altitude (m)",
+            "Altitude AMSL (m)": "Altitude AMSL (m)",
+            "Roll (deg)": "Roll (deg)",
+            "Pitch (deg)": "Pitch (deg)",
+            "Longitudinal Velocity (m/s)": "Velocity (m/s)",
+            "Lateral Velocity (m/s)": "Velocity (m/s)",
+            "Vertical Velocity (m/s)": "Velocity (m/s)",
+            "GPS HDOP": "GPS HDOP",
+            "GPS VDOP": "GPS VDOP",
+            "Satellite Count": "Satellite Count"
+          },
+          "missing": [
+            "Longitudinal Position (m)",
+            "Lateral Position (m)",
+            "Vertical Position (m)",
+            "Satellite Locks",
+            "Throttle (%)",
+            "Distance To Home (m)",
+            "Travelled Distance (m)",
+            "X-Track Error",
+            "Mission Index",
+            "Distance To GCS (m)",
+            "Temperature (F)",
+            "Longitudinal Vibration",
+            "Lateral Vibration",
+            "Vertical Vibration"
+          ]
+        },
+        "px4_fields": {
+          "found": {
+            "baro_alt_meter": "baroAlt",
+            "eph": "rx_eph",
+            "gyro_rad[0]": "gy",
+            "q[0]": "q0",
+            "q[1]": "q1",
+            "q[2]": "q2",
+            "q[3]": "q3",
+            "vel_d_m_s": "velD",
+            "vel_e_m_s": "velE",
+            "vel_n_m_s": "velN"
+          },
+          "missing": [
+            "accelerometer_m_s2[0]",
+            "accelerometer_m_s2[1]",
+            "accelerometer_m_s2[2]",
+            "altitude_msl_m",
+            "fix_type",
+            "gps_hpos[0]",
+            "gps_hpos[1]",
+            "gps_vpos",
+            "jamming_indicator",
+            "latitude_deg",
+            "longitude_deg",
+            "magnetometer_ga[0]",
+            "magnetometer_ga[1]",
+            "magnetometer_ga[2]",
+            "satellites_used",
+            "vx",
+            "vy",
+            "vz",
+            "x",
+            "y",
+            "z"
+          ]
+        }
+      },
+      "candidates": {
+        "GPS Latitude": [
+          "GPS Latitude",
+          "Relative Altitude (m)"
+        ],
+        "GPS Longitude": [
+          "GPS Longitude"
+        ],
+        "Velocity (m/s)": [
+          "velN",
+          "velE",
+          "velD",
+          "Velocity (m/s)",
+          "inn_gpsHvel0",
+          "inn_gpsHvel1"
+        ],
+        "Heading (deg)": [
+          "Yaw (deg)",
+          "Heading (deg)",
+          "inn_heading",
+          "tr_heading"
+        ],
+        "Yaw (deg)": [
+          "Yaw (deg)",
+          "Heading (deg)",
+          "inn_heading",
+          "tr_heading"
+        ]
+      }
+    },
+    {
+      "file": "my_data\\ulg\\sample\\log_549_2023-3-15-13-53-48.csv",
+      "size_mb": 2.13,
+      "meta": {
+        "encoding": "utf-8-sig",
+        "delimiter": ",",
+        "has_header": true,
+        "rows": 3151,
+        "cols": 69
+      },
+      "time": {
+        "time_column": "timestamp_us",
+        "unit": "us",
+        "median_step_s": 0.02,
+        "rate_hz": 50.0,
+        "duration_s": 63.0,
+        "n_gaps": 0,
+        "gap_positions": [],
+        "max_gap_s": 0.02,
+        "monotonic": true
+      },
+      "label_column": "label",
+      "label_counts": {
+        "0": 1970,
+        "1": 1181
+      },
+      "columns": [
+        {
+          "column": "timestamp_us",
+          "dtype": "int64",
+          "n_nan": 0,
+          "n_unique": 3151,
+          "min": 48882649.0,
+          "max": 111882649.0,
+          "mean": 80382649.0,
+          "p01": 49512649.0,
+          "p99": 111252649.0
+        },
+        {
+          "column": "time_s",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 3151,
+          "min": 0.0,
+          "max": 63.0,
+          "mean": 31.5,
+          "p01": 0.63,
+          "p99": 62.370000000000005
+        },
+        {
+          "column": "GPS Latitude",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 1185,
+          "min": 47.3064611,
+          "max": 47.3066961,
+          "mean": 47.30654119139955,
+          "p01": 47.3064614,
+          "p99": 47.3066933
+        },
+        {
+          "column": "GPS Longitude",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 1414,
+          "min": 38.8895334,
+          "max": 38.8900843,
+          "mean": 38.88999928346556,
+          "p01": 38.889553250000006,
+          "p99": 38.8900794
+        },
+        {
+          "column": "Altitude AMSL (m)",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 3151,
+          "min": 79.0881669,
+          "max": 155.05102,
+          "mean": 85.13222943865438,
+          "p01": 79.0941818,
+          "p99": 151.9564225
+        },
+        {
+          "column": "GPS HDOP",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 33,
+          "min": 0.649999976,
+          "max": 99.9899979,
+          "mean": 14.49980610057474,
+          "p01": 0.649999976,
+          "p99": 99.9899979
+        },
+        {
+          "column": "GPS VDOP",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 29,
+          "min": 0.859999955,
+          "max": 99.9899979,
+          "mean": 14.7315991766636,
+          "p01": 0.859999955,
+          "p99": 99.9899979
+        },
+        {
+          "column": "Satellite Count",
+          "dtype": "int64",
+          "n_nan": 0,
+          "n_unique": 13,
+          "min": 0.0,
+          "max": 17.0,
+          "mean": 11.351317042208823,
+          "p01": 0.0,
+          "p99": 17.0
+        },
+        {
+          "column": "rx_eph",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 105,
+          "min": 1.16300011,
+          "max": 110.842003,
+          "mean": 11.590426444141542,
+          "p01": 1.16300011,
+          "p99": 103.64900215
+        },
+        {
+          "column": "rx_sats",
+          "dtype": "int64",
+          "n_nan": 0,
+          "n_unique": 13,
+          "min": 0.0,
+          "max": 17.0,
+          "mean": 11.351317042208823,
+          "p01": 0.0,
+          "p99": 17.0
+        },
+        {
+          "column": "rx_fix",
+          "dtype": "int64",
+          "n_nan": 0,
+          "n_unique": 2,
+          "min": 0.0,
+          "max": 3.0,
+          "mean": 2.5410980641066327,
+          "p01": 0.0,
+          "p99": 3.0
+        },
+        {
+          "column": "rx_jam",
+          "dtype": "int64",
+          "n_nan": 0,
+          "n_unique": 29,
+          "min": 16.0,
+          "max": 72.0,
+          "mean": 29.863852745160266,
+          "p01": 16.0,
+          "p99": 72.0
+        },
+        {
+          "column": "rx_noise",
+          "dtype": "int64",
+          "n_nan": 0,
+          "n_unique": 20,
+          "min": 140.0,
+          "max": 227.0,
+          "mean": 188.9254205014281,
+          "p01": 140.0,
+          "p99": 227.0
+        },
+        {
+          "column": "rx_svar",
+          "dtype": "float64",
+          "n_nan": 0,
+          "n_unique": 115,
+          "min": 0.168000013,
+          "max": 6.14500046,
+          "mean": 0.7880289168156142,
+          "p01": 0.169000015,
+          "p99": 5.937500480000001
+        },
+        {
+          "column": "localN",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 3141,
+          "min": 0.32186185,
+          "max": 18.6386631,
+          "mean": 9.343224190725246,
+          "p01": 0.3423172708,
+          "p99": 18.273751259999997
+        },
+        {
+          "column": "localE",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 3141,
+          "min": -3.83567235,
+          "max": 3.19487863,
+          "mean": 0.5862123924419829,
+          "p01": -3.698729014,
+          "p99": 3.179148438
+        },
+        {
+          "column": "localD",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 3141,
+          "min": -3.99222728,
+          "max": -0.111487403,
+          "mean": -2.6066470750022286,
+          "p01": -3.96723359,
+          "p99": -0.11796223880000005
+        },
+        {
+          "column": "velN",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 3141,
+          "min": -0.362174405,
+          "max": 1.18846635,
+          "mean": 0.24203721213240562,
+          "p01": -0.3156517698,
+          "p99": 1.1096887279999998
+        },
+        {
+          "column": "velE",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 3141,
+          "min": -1.38307381,
+          "max": 1.12566638,
+          "mean": 0.018714351793845667,
+          "p01": -1.02107783,
+          "p99": 1.0783034899999997
+        },
+        {
+          "column": "velD",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 3141,
+          "min": -0.936496074,
+          "max": 1.22732109,
+          "mean": 0.025284040590227413,
+          "p01": -0.8699871542000001,
+          "p99": 1.008731852
+        },
+        {
+          "column": "Relative Altitude (m)",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 3141,
+          "min": 0.111487403,
+          "max": 3.99222728,
+          "mean": 2.6066470750022286,
+          "p01": 0.11796223880000001,
+          "p99": 3.9672335899999998
+        },
+        {
+          "column": "Roll (deg)",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 3141,
+          "min": -8.3421124,
+          "max": 55.1107803,
+          "mean": 10.570282486026624,
+          "p01": -4.241265968,
+          "p99": 53.81791966
+        },
+        {
+          "column": "Pitch (deg)",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 3141,
+          "min": -11.9921043,
+          "max": 8.87005045,
+          "mean": -0.37520660814954787,
+          "p01": -8.645944354,
+          "p99": 7.732559652
+        },
+        {
+          "column": "Yaw (deg)",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 3141,
+          "min": 0.0175168345,
+          "max": 359.987158,
+          "mean": 248.8180010152046,
+          "p01": 0.2385198872,
+          "p99": 359.7563126
+        },
+        {
+          "column": "Velocity (m/s)",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 3141,
+          "min": 0.00428355783,
+          "max": 1.44682233,
+          "mean": 0.42560474874416426,
+          "p01": 0.02701757044,
+          "p99": 1.277499516
+        },
+        {
+          "column": "Heading (deg)",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 3140,
+          "min": 0.000848736499,
+          "max": 359.992582,
+          "mean": 248.8185803741318,
+          "p01": 0.2363400514,
+          "p99": 359.748185
+        },
+        {
+          "column": "baroAlt",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 3047,
+          "min": 80.0486596,
+          "max": 84.2956245,
+          "mean": 82.4329787522597,
+          "p01": 80.148809934,
+          "p99": 84.07515915200001
+        },
+        {
+          "column": "baroRaw",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 2802,
+          "min": 100316.072,
+          "max": 100366.997,
+          "mean": 100338.60810569882,
+          "p01": 100320.46860000001,
+          "p99": 100365.81480000001
+        },
+        {
+          "column": "mx",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 3141,
+          "min": 0.112223616,
+          "max": 0.270962741,
+          "mean": 0.19714597472110792,
+          "p01": 0.12712985200000002,
+          "p99": 0.24970080339999995
+        },
+        {
+          "column": "my",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 3141,
+          "min": -0.12181549,
+          "max": 0.423481307,
+          "mean": 0.10133519104373322,
+          "p01": -0.1129261752,
+          "p99": 0.4060048168
+        },
+        {
+          "column": "mz",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 3141,
+          "min": 0.184557177,
+          "max": 0.502383652,
+          "mean": 0.41639535211811524,
+          "p01": 0.186332758,
+          "p99": 0.497407406
+        },
+        {
+          "column": "magRaw",
+          "dtype": "float64",
+          "n_nan": 6,
+          "n_unique": 3145,
+          "min": 0.503313679,
+          "max": 0.59866252,
+          "mean": 0.5559353076203498,
+          "p01": 0.50529019456,
+          "p99": 0.59159337964
+        },
+        {
+          "column": "ax",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 3142,
+          "min": -9.2948674,
+          "max": 6.32856576,
+          "mean": -0.10895369173070052,
+          "p01": -2.0617940373,
+          "p99": 1.2446595800000013
+        },
+        {
+          "column": "ay",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 3141,
+          "min": -16.2491741,
+          "max": 15.2111858,
+          "mean": -1.565114716037425,
+          "p01": -8.5979543113,
+          "p99": 1.6649828532000015
+        },
+        {
+          "column": "az",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 3142,
+          "min": -33.8222724,
+          "max": 11.6561468,
+          "mean": -9.08337618074093,
+          "p01": -12.120634424,
+          "p99": -4.987013486499993
+        },
+        {
+          "column": "gx",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 3142,
+          "min": -3.85878205,
+          "max": 2.39365867,
+          "mean": 0.017560947550027815,
+          "p01": -0.67403792658,
+          "p99": 0.94798565183
+        },
+        {
+          "column": "gy",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 3142,
+          "min": -1.80884328,
+          "max": 1.03471226,
+          "mean": 0.006581956231994685,
+          "p01": -0.53715868397,
+          "p99": 0.5712226822800014
+        },
+        {
+          "column": "gz",
+          "dtype": "float64",
+          "n_nan": 9,
+          "n_unique": 3142,
+          "min": -0.983014822,
+          "max": 1.72410977,
+          "mean": -0.0013820748347683003,
+          "p01": -0.79145177795,
+          "p99": 0.8707490462300015
+        },
+        {
+          "column": "inn_gpsHpos0",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 2769,
+          "min": -8.61125897,
+          "max": 5.51586913,
+          "mean": -0.1163724018461571,
+          "p01": -7.186246174,
+          "p99": 5.51050282
+        },
+        {
+          "column": "inn_gpsHpos1",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 2769,
+          "min": -6.19175911,
+          "max": 34.2604606,
+          "mean": 1.901767551425495,
+          "p01": -5.742520216,
+          "p99": 29.91616169999999
+        },
+        {
+          "column": "inn_gpsVpos",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 1,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "p01": 0.0,
+          "p99": 0.0
+        },
+        {
+          "column": "inn_gpsHvel0",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 2769,
+          "min": -0.398010244,
+          "max": 0.615635092,
+          "mean": 0.028393175754965968,
+          "p01": -0.262137979,
+          "p99": 0.47416490339999984
+        },
+        {
+          "column": "inn_gpsHvel1",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 2769,
+          "min": -0.382206045,
+          "max": 0.97894223,
+          "mean": 0.03477106238862272,
+          "p01": -0.3146579496,
+          "p99": 0.5659585109999999
+        },
+        {
+          "column": "inn_gpsVvel",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 2769,
+          "min": -0.888574046,
+          "max": 0.760020581,
+          "mean": 0.036510386461377296,
+          "p01": -0.7857032584,
+          "p99": 0.7418602425999999
+        },
+        {
+          "column": "inn_baroVpos",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 3067,
+          "min": -0.760294546,
+          "max": 1.14200095,
+          "mean": 0.09731061385683001,
+          "p01": -0.6414054231999999,
+          "p99": 0.994080232
+        },
+        {
+          "column": "inn_heading",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 2719,
+          "min": -0.063602559,
+          "max": 0.127926385,
+          "mean": 0.0017020934586872787,
+          "p01": -0.05853486488,
+          "p99": 0.11021455439999998
+        },
+        {
+          "column": "inn_mag0",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 579,
+          "min": -0.0192479711,
+          "max": 0.012428439,
+          "mean": 0.0045436629848407805,
+          "p01": -0.0136521761,
+          "p99": 0.01176875501999999
+        },
+        {
+          "column": "inn_mag1",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 579,
+          "min": -0.0199623547,
+          "max": 0.016608435,
+          "mean": 0.0005507479563556608,
+          "p01": -0.005050177892,
+          "p99": 0.011566902259999998
+        },
+        {
+          "column": "inn_mag2",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 579,
+          "min": -0.0330133526,
+          "max": 0.0158198513,
+          "mean": -0.002070061806524667,
+          "p01": -0.02065903282,
+          "p99": 0.011592991219999994
+        },
+        {
+          "column": "tr_gpsHpos0",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 2769,
+          "min": 2.92770067e-05,
+          "max": 0.463250848,
+          "mean": 0.02065375395138497,
+          "p01": 4.873732168e-05,
+          "p99": 0.3587470843999996
+        },
+        {
+          "column": "tr_gpsHpos1",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 1,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "p01": 0.0,
+          "p99": 0.0
+        },
+        {
+          "column": "tr_gpsVpos",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 1,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "p01": 0.0,
+          "p99": 0.0
+        },
+        {
+          "column": "tr_gpsHvel0",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 2769,
+          "min": 5.52759362e-05,
+          "max": 0.152414167,
+          "mean": 0.007827275239824991,
+          "p01": 0.0001689003026,
+          "p99": 0.06199169047999981
+        },
+        {
+          "column": "tr_gpsHvel1",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 1,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "p01": 0.0,
+          "p99": 0.0
+        },
+        {
+          "column": "tr_gpsVvel",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 2769,
+          "min": 4.93457603e-06,
+          "max": 0.0384614864,
+          "mean": 0.0035492734179387673,
+          "p01": 2.0083763900000002e-05,
+          "p99": 0.030562819979999968
+        },
+        {
+          "column": "tr_baroVpos",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 3067,
+          "min": 0.0,
+          "max": 0.00427238274,
+          "mean": 0.0004071028122756205,
+          "p01": 0.0,
+          "p99": 0.003337031167999997
+        },
+        {
+          "column": "tr_heading",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 2717,
+          "min": 0.0,
+          "max": 0.0268691268,
+          "mean": 0.0018863085223630512,
+          "p01": 0.0,
+          "p99": 0.020620529999999995
+        },
+        {
+          "column": "tr_mag0",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 576,
+          "min": 0.0,
+          "max": 0.0476748334,
+          "mean": 0.0015633430620552692,
+          "p01": 0.0,
+          "p99": 0.02518835203999999
+        },
+        {
+          "column": "tr_mag1",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 1,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "p01": 0.0,
+          "p99": 0.0
+        },
+        {
+          "column": "tr_mag2",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 1,
+          "min": 0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "p01": 0.0,
+          "p99": 0.0
+        },
+        {
+          "column": "q0",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 3141,
+          "min": 0.880728819,
+          "max": 0.999973941,
+          "mean": 0.968765130379497,
+          "p01": 0.8843944076,
+          "p99": 0.99992582
+        },
+        {
+          "column": "q1",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 3141,
+          "min": -0.0724975695,
+          "max": 0.448577904,
+          "mean": 0.08871406623538734,
+          "p01": -0.0382525956,
+          "p99": 0.4431409212
+        },
+        {
+          "column": "q2",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 3141,
+          "min": -0.125661449,
+          "max": 0.0715836851,
+          "mean": -0.01374710434456679,
+          "p01": -0.09604589381999999,
+          "p99": 0.06531999857999997
+        },
+        {
+          "column": "q3",
+          "dtype": "float64",
+          "n_nan": 10,
+          "n_unique": 3141,
+          "min": -0.310843142,
+          "max": 0.399958667,
+          "mean": 0.005094632423338199,
+          "p01": -0.2494564972,
+          "p99": 0.3959847528
+        },
+        {
+          "column": "attack_status",
+          "dtype": "str",
+          "n_nan": 30,
+          "n_unique": 4,
+          "top": {
+            "NORMAL": 1935,
+            "GPS_JAMMING": 1021,
+            "GPS_SPOOFING": 160,
+            "WEATHER_ANOMALY": 5
+          }
+        },
+        {
+          "column": "response_code",
+          "dtype": "float64",
+          "n_nan": 30,
+          "n_unique": 4,
+          "min": 0.0,
+          "max": 7.0,
+          "mean": 0.49214995193848127,
+          "p01": 0.0,
+          "p99": 3.0
+        },
+        {
+          "column": "level_detection",
+          "dtype": "float64",
+          "n_nan": 30,
+          "n_unique": 3,
+          "min": 1.0,
+          "max": 4.0,
+          "mean": 2.888176866388978,
+          "p01": 1.0,
+          "p99": 4.0
+        },
+        {
+          "column": "label",
+          "dtype": "int64",
+          "n_nan": 0,
+          "n_unique": 2,
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.37480165026975565,
+          "p01": 0.0,
+          "p99": 1.0
+        },
+        {
+          "column": "is_anomaly",
+          "dtype": "float64",
+          "n_nan": 30,
+          "n_unique": 2,
+          "min": 0.0,
+          "max": 1.0,
+          "mean": 0.3800064082024992,
+          "p01": 0.0,
+          "p99": 1.0
+        }
+      ],
+      "requirements": {
+        "avgps_required": {
+          "found": {
+            "GPS Latitude": "GPS Latitude",
+            "GPS Longitude": "GPS Longitude",
+            "Velocity (m/s)": "Velocity (m/s)",
+            "Heading (deg)": "Heading (deg)",
+            "Yaw (deg)": "Yaw (deg)"
+          },
+          "missing": [
+            "Yaw Rate (deg/s)",
+            "Steering Angle (deg)"
+          ]
+        },
+        "avgps_time": {
+          "found": {},
+          "missing": [
+            "Run Time",
+            "Hobbs",
+            "Clock Date",
+            "Clock Time"
+          ]
+        },
+        "avgps_label": {
+          "found": {},
+          "missing": [
+            "Data Type"
+          ]
+        },
+        "avgps_optional": {
+          "found": {
+            "Relative Altitude (m)": "Relative Altitude (m)",
+            "Altitude AMSL (m)": "Altitude AMSL (m)",
+            "Roll (deg)": "Roll (deg)",
+            "Pitch (deg)": "Pitch (deg)",
+            "Longitudinal Velocity (m/s)": "Velocity (m/s)",
+            "Lateral Velocity (m/s)": "Velocity (m/s)",
+            "Vertical Velocity (m/s)": "Velocity (m/s)",
+            "GPS HDOP": "GPS HDOP",
+            "GPS VDOP": "GPS VDOP",
+            "Satellite Count": "Satellite Count"
+          },
+          "missing": [
+            "Longitudinal Position (m)",
+            "Lateral Position (m)",
+            "Vertical Position (m)",
+            "Satellite Locks",
+            "Throttle (%)",
+            "Distance To Home (m)",
+            "Travelled Distance (m)",
+            "X-Track Error",
+            "Mission Index",
+            "Distance To GCS (m)",
+            "Temperature (F)",
+            "Longitudinal Vibration",
+            "Lateral Vibration",
+            "Vertical Vibration"
+          ]
+        },
+        "px4_fields": {
+          "found": {
+            "baro_alt_meter": "baroAlt",
+            "eph": "rx_eph",
+            "gyro_rad[0]": "gy",
+            "q[0]": "q0",
+            "q[1]": "q1",
+            "q[2]": "q2",
+            "q[3]": "q3",
+            "vel_d_m_s": "velD",
+            "vel_e_m_s": "velE",
+            "vel_n_m_s": "velN"
+          },
+          "missing": [
+            "accelerometer_m_s2[0]",
+            "accelerometer_m_s2[1]",
+            "accelerometer_m_s2[2]",
+            "altitude_msl_m",
+            "fix_type",
+            "gps_hpos[0]",
+            "gps_hpos[1]",
+            "gps_vpos",
+            "jamming_indicator",
+            "latitude_deg",
+            "longitude_deg",
+            "magnetometer_ga[0]",
+            "magnetometer_ga[1]",
+            "magnetometer_ga[2]",
+            "satellites_used",
+            "vx",
+            "vy",
+            "vz",
+            "x",
+            "y",
+            "z"
+          ]
+        }
+      },
+      "candidates": {
+        "GPS Latitude": [
+          "GPS Latitude",
+          "Relative Altitude (m)"
+        ],
+        "GPS Longitude": [
+          "GPS Longitude"
+        ],
+        "Velocity (m/s)": [
+          "velN",
+          "velE",
+          "velD",
+          "Velocity (m/s)",
+          "inn_gpsHvel0",
+          "inn_gpsHvel1"
+        ],
+        "Heading (deg)": [
+          "Yaw (deg)",
+          "Heading (deg)",
+          "inn_heading",
+          "tr_heading"
+        ],
+        "Yaw (deg)": [
+          "Yaw (deg)",
+          "Heading (deg)",
+          "inn_heading",
+          "tr_heading"
+        ]
+      }
+    }
+  ]
+}

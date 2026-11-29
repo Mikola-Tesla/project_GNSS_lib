@@ -1,0 +1,138 @@
+{
+  "subtypes": [
+    {
+      "subtype": "NORMAL",
+      "rows": 292941,
+      "share": 0.5829,
+      "residual_median": 0.0057,
+      "residual_zero_frac": 0.0,
+      "sats_median": 18.0,
+      "no_fix_frac": 0.0167,
+      "hdop_median": 0.66,
+      "auroc_residual": NaN,
+      "auroc_model": NaN,
+      "auprc_residual": NaN
+    },
+    {
+      "subtype": "WEATHER_ANOMALY",
+      "rows": 144300,
+      "share": 0.2866,
+      "residual_median": 0.0096,
+      "residual_zero_frac": 0.0,
+      "sats_median": 15.0,
+      "no_fix_frac": 0.018,
+      "hdop_median": 0.7,
+      "auroc_residual": 0.6638,
+      "auroc_model": 0.4331,
+      "auprc_residual": 0.5006
+    },
+    {
+      "subtype": "GPS_SPOOFING",
+      "rows": 39107,
+      "share": 0.0777,
+      "residual_median": 0.0144,
+      "residual_zero_frac": 0.0,
+      "sats_median": 10.0,
+      "no_fix_frac": 0.0597,
+      "hdop_median": 0.99,
+      "auroc_residual": 0.7287,
+      "auroc_model": 0.4457,
+      "auprc_residual": 0.334
+    },
+    {
+      "subtype": "GPS_JAMMING",
+      "rows": 19944,
+      "share": 0.0397,
+      "residual_median": 0.0149,
+      "residual_zero_frac": 0.0,
+      "sats_median": 9.0,
+      "no_fix_frac": 0.0549,
+      "hdop_median": 1.01,
+      "auroc_residual": 0.7426,
+      "auroc_model": 0.4969,
+      "auprc_residual": 0.2354
+    },
+    {
+      "subtype": "NO_LABELS",
+      "rows": 6534,
+      "share": 0.0132,
+      "residual_median": 0.0056,
+      "residual_zero_frac": 0.0,
+      "sats_median": 15.0,
+      "no_fix_frac": 0.0,
+      "hdop_median": 0.74,
+      "auroc_residual": NaN,
+      "auroc_model": NaN,
+      "auprc_residual": NaN
+    }
+  ],
+  "author": {
+    "rows": 61973,
+    "delta_t_median": 1.0,
+    "normal_median": 0.6391,
+    "attack_median": 0.0,
+    "attack_zero_frac": 0.6115,
+    "normal_zero_frac": 0.0002,
+    "auroc_residual": 0.1676,
+    "auroc_negated": 0.8324,
+    "attack_onset_median": 0.6,
+    "attack_steady_median": 0.0
+  },
+  "folders": [
+    {
+      "folder": "1 нормальный полет",
+      "rows": 179584,
+      "xlsx_nominal_share": 0.7294,
+      "xlsx_degrade_share": 0.2672,
+      "residual_median": 0.0051,
+      "mean_prob": 0.2531,
+      "alarm_frac": 0.0731,
+      "auroc_folder": NaN,
+      "auroc_residual": NaN
+    },
+    {
+      "folder": "2 асинхронные атаки",
+      "rows": 65423,
+      "xlsx_nominal_share": 0.266,
+      "xlsx_degrade_share": 0.5056,
+      "residual_median": 0.011,
+      "mean_prob": 0.1924,
+      "alarm_frac": 0.0304,
+      "auroc_folder": 0.4189,
+      "auroc_residual": 0.7187
+    },
+    {
+      "folder": "3 синхронные атаки",
+      "rows": 127307,
+      "xlsx_nominal_share": 0.5424,
+      "xlsx_degrade_share": 0.2812,
+      "residual_median": 0.0075,
+      "mean_prob": 0.2355,
+      "alarm_frac": 0.0334,
+      "auroc_folder": 0.479,
+      "auroc_residual": 0.6076
+    },
+    {
+      "folder": "4 аномалия гпс",
+      "rows": 80608,
+      "xlsx_nominal_share": 0.5891,
+      "xlsx_degrade_share": 0.3693,
+      "residual_median": 0.0071,
+      "mean_prob": 0.2121,
+      "alarm_frac": 0.0426,
+      "auroc_folder": 0.4399,
+      "auroc_residual": 0.5647
+    },
+    {
+      "folder": "5. Глушение GPS",
+      "rows": 49904,
+      "xlsx_nominal_share": 0.5614,
+      "xlsx_degrade_share": 0.353,
+      "residual_median": 0.0181,
+      "mean_prob": 0.2887,
+      "alarm_frac": 0.0801,
+      "auroc_folder": 0.5453,
+      "auroc_residual": 0.7831
+    }
+  ]
+}
