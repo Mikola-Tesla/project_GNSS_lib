@@ -91,31 +91,29 @@ stationary fraction < 40 %.
 ## Provenance
 
 CARLA 0.9.15 (UE4 4.26), synchronous mode, 100 Hz world tick, Epic quality, Tesla T4.
-LiDAR odometry: KISS-ICP. See `code/` for the full collection + labelling pipeline and
-`code/COLLECTION_PLAN.md` / `code/docs/` for the threat model and metric definitions.
+LiDAR odometry: KISS-ICP. The full collection and labelling pipeline, the threat model
+and the metric definitions are in the author's repository:
+<https://github.com/hussain-azmat/carla-gnss-spoofing> (MIT). It is not shipped here.
 
 ## Code and trained monitor
 
-`code/` and `code/docs/` are the author's own files, taken from
-<https://github.com/hussain-azmat/carla-gnss-spoofing> unchanged; MIT licence, see
-`LICENSE`. `models/` holds the trained GRU monitor (`gru_monitor_v11.pt`) with its
-train-only feature normalization. Result tables for the paper are in the author's
-repository.
-
-The only local additions are in `scripts/` (thin wrappers) and `results_mine/` (our run).
+Only the wrappers in `scripts/` and our run in `results_mine/` are local. `models/` holds
+the author's trained GRU monitor (`gru_monitor_v11.pt`) with its train-only feature
+normalization. Result tables for the paper are in the author's repository.
 
 ## Our run
 
 Everything below was executed on this dataset; results are in `results_mine/`, run logs in `logs_*.txt`.
+The commands below refer to the author's scripts, which are cloned separately.
 
 | step | command | result |
 |---|---|---|
 | unpack the dataset | from the Yandex.Disk archive `carla-gnss-spoofing-benchmark.zip` into `dataset/` and `data/` | `sha256_dataset.txt` |
-| rebuild features | `code/build_features.py` | `features/` (not shipped, ~2 GB) |
+| rebuild features | `code/build_features.py` (author's clone) | `features/` (not shipped, ~2 GB) |
 | evaluate the shipped checkpoint | `python scripts/run_with_shim.py scripts/eval_shipped.py` | `results_mine/metrics_gru_shipped.csv`, `logs_eval_shipped.txt` |
-| baselines | `code/baselines_detect.py` | `results_mine/baselines/`, `logs_baselines.txt` |
-| detectability limits | `code/detectability.py` | `results_mine/detectability/` |
-| attack-resilient fusion | `code/adaptive_fusion.py` | `results_mine/fusion/`, `logs_fusion.txt` |
+| baselines | `code/baselines_detect.py` (author's clone) | `results_mine/baselines/`, `logs_baselines.txt` |
+| detectability limits | `code/detectability.py` (author's clone) | `results_mine/detectability/` |
+| attack-resilient fusion | `code/adaptive_fusion.py` (author's clone) | `results_mine/fusion/`, `logs_fusion.txt` |
 | deployability | `python scripts/run_with_shim.py scripts/eff_check.py` | `results_mine/efficiency/`, `logs_efficiency.txt` |
 | ramp-rate definition check | `python scripts/run_with_shim.py scripts/ramp_check.py` | `results_mine/ramp_check.parquet` |
 | time-to-detect | `python scripts/run_with_shim.py scripts/tte_analysis.py` | `results_mine/error_evolution.parquet` |

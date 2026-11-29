@@ -188,7 +188,7 @@ def main() -> int:
 
     if 'compare' in steps:
         tables = ROOT / 'ho_lln' / 'mydata_run' / 'results' / 'tables'
-        cmd = ['scripts/compare_runs.py', '--out', str(reports / 'compare.md')]
+        cmd = ['scripts/compare_runs.py', '--out', str(reports / 'compare.json')]
         if tables.exists():
             cmd += ['--ho-lln', str(tables)]
         if (reports / 'uav_mini').exists():
@@ -198,8 +198,8 @@ def main() -> int:
         code = run('compare', cmd)
 
     print(f'\n{"=" * 78}')
-    print(f'готово. отчёты: {reports}')
-    for name in ('compare.md', 'uav_readiness.json', 'inspect.json'):
+    print(f'готово. результаты: {reports}')
+    for name in ('compare.json', 'uav_readiness.json', 'inspect.json'):
         p = reports / name
         if p.exists():
             print(f'  {p}')

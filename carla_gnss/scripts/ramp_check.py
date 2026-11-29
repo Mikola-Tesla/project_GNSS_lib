@@ -1,5 +1,5 @@
 ﻿"""
-Check of the ramp-rate definition used by code/detectability.py:
+Check of the ramp-rate definition used by the author's detectability.py:
     ramp_rate = max_offset_m / duration_s
 versus the actual ramp of the injected offset vector:
     slope of |offset(t)| over [onset, t95], where t95 = first time |offset| >= 0.95 max.

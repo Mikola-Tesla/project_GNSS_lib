@@ -56,7 +56,7 @@ python scripts/run_mydata_pipeline.py
 | uav-gnss-triage | `scripts/uav_e6_crossfit.py`, `scripts/uav_e6_mini.py`, `scripts/uav_e6_length_ablation.py` |
 | RNN | `scripts/rnn_mydata.py`, `scripts/rnn_baseline.py`, `scripts/rnn_seed_aggregate.py` |
 | lightweight | `scripts/lightweight_mydata.py`, `scripts/lightweight_author_domain.py`, `scripts/lightweight_site_gap.py` |
-| CARLA | `carla_gnss/code/`, порядок в `carla_gnss/README.md` |
+| CARLA | `carla_gnss/scripts/`, порядок в `carla_gnss/README.md` |
 | генерация полётов в PX4 SIH | `scripts/uav_triage/run_t1.sh`, `run_t3.sh`, `run_mini.sh`, `run_model_t3.sh` |
 
 Скрипты в `scripts/uav_triage/` работают на виртуальной машине Ubuntu: в них пути
@@ -68,7 +68,7 @@ python scripts/run_mydata_pipeline.py
 reports/       шесть готовых отчётов в PDF
 scripts/       код прогона на логах и на данных авторов
 my_data/       результаты прогона: окна, метрики, предсказания
-ho_lln/        HO-LLN: код прогона и результаты в mydata_run/results/
-carla_gnss/    CARLA: код, журналы прогонов и результаты в results_mine/
+ho_lln/        HO-LLN: результаты в mydata_run/results/
+carla_gnss/    CARLA: журналы прогонов и результаты в results_mine/
 mini_results/  итоги мини-прогона uav-gnss-triage (E0, E2, E5)
 ```

@@ -23,6 +23,6 @@ tqdm==4.67.3
 # 1. numpy 2.x удалил np.trapz, а metrics_detect.pr_auc его использует.
 #    Без правки кода расчёт PR-AUC падает с AttributeError; в испытаниях
 #    подмена на np.trapezoid выполнена обёрткой run_with_shim.py.
-# 2. tabulate требуется detectability.py для записи SUMMARY.md,
+# 2. tabulate требуется detectability.py автора для записи сводки SUMMARY.md,
 #    в README не указан; без него скрипт падает после расчёта метрик.
 # 3. pyarrow отсутствовал в исходном окружении, но нужен для parquet.

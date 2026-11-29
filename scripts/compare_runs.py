@@ -2,14 +2,15 @@
 """
 compare_runs.py -- сводное сравнение прогонов: их датасеты против наших.
 
-Читает результаты, которые оставляют конвейеры, и собирает одну Markdown-таблицу:
+Читает результаты, которые оставляют конвейеры, и сводит числовые метрики
+в один JSON (имя прогона -> метрики). Текстовых отчётов не пишет:
   * HO-LLN: results/tables/dataset1_main_comparison.csv (их данные, внутренний тест)
            results/tables/dataset2_external_comparison.csv (внешний тест, наши данные)
   * uav_gnss_triage: reports/*/e6_real_summary.json и e6_real_flight_verdicts.csv
   * любые дополнительные CSV, указанные через --csv имя=путь
 
 Примеры:
-  python scripts/compare_runs.py --ho-lln ho_lln/repo/results/tables --out my_data/reports/compare.md
+  python scripts/compare_runs.py --ho-lln ho_lln/repo/results/tables --out my_data/reports/compare.json
   python scripts/compare_runs.py --ho-lln ho_lln/repo/results/tables --uav uav_gnss_triage/reports/v4_mydata
 """
 from __future__ import annotations
@@ -151,82 +152,9 @@ def segments_block(path: Path) -> list[tuple[str, dict]]:
     return [('наши данные, сегментация', metrics)]
 
 
-HEADER = """# Сравнение прогонов: данные автора против наших логов
-
-Слева направо: чем дальше колонка, тем «новее» данные.
-
-- `AV-GPS Dataset-1` это внутренний тест автора: модель обучалась на других полётах
-  того же датасета. Это верхняя граница качества, с ней сверяются числа отчёта.
-- `Dataset-2 / внешний тест` это наши логи. Модель их не видела: обучалась на данных
-  автора, порог выбирался на валидации автора. Просадка относительно Dataset-1 и есть
-  честная цена переноса на другой борт и другой приёмник. Важно: порог переносится
-  хуже, чем ранжирование. Если AUROC остаётся высоким, а F1 падает и FPR растёт,
-  значит модель по-прежнему отделяет атаку от нормы, но её вероятности сдвинуты и
-  порог 0.6 стал слишком низким для ваших данных.
-- `Dataset-3` онлайн-кейс автора, к нашим данным отношения не имеет, оставлен для полноты.
-- `HO-LLN, внешний набор` это сырые вероятности по нашим строкам без метрик качества:
-  доля строк выше порога и длиннейшая серия подтверждений. Если разметки атак нет,
-  F1 и AUPRC посчитать нельзя, и это нормально: колонка Dataset-2 в таблице тогда
-  пропадает, чтобы нули не читались как провал модели.
-- `uav, сокращённый режим` это вердикты uav_gnss_triage на неполном эталонном наборе.
-  Числа несопоставимы с E6 отчёта (нет кросс-валидации, конформных множеств и гейта).
-- `наши данные, сегментация` это проверка склейки логов: сколько отдельных полётов
-  конвейер увидит внутри одного файла. Если сегментов больше одного, файл содержит
-  несколько полётов подряд, и метрики по нему считаются с оговоркой.
-
-"""
-
-
-LABELS = {
-    # HO-LLN, сырые вероятности на внешнем наборе
-    'строк': 'строк в наборе',
-    'порог theta': 'порог вероятности theta',
-    # uav, сокращённый режим
-    'reference_flights': 'эталонных полётов',
-    'reference_windows': 'эталонных окон',
-    'real_flights': 'наших полётов',
-    'real_windows': 'наших окон',
-    'missing_features': 'отсутствует признаков',
-    'missing_frac_mean': 'доля пустых признаков',
-    'mean_conf': 'средняя уверенность',
-    'frac_with_alert_episode': 'доля полётов с тревогой',
-    'verdicts_reliable': 'вердикты достоверны',
-    'режим': 'режим обучения',
-    # сегментация наших полётов
-    'сегментов': 'сегментов в склейке',
-    'медиана длины сегмента': 'медиана длины сегмента, строк',
-    'самый короткий сегмент': 'самый короткий сегмент, строк',
-    'самый длинный сегмент': 'самый длинный сегмент, строк',
-}
-
-
-def fmt(v) -> str:
-    if v is None:
-        return '-'
-    if isinstance(v, bool):
-        return 'да' if v else 'нет'
-    if isinstance(v, float):
-        return f'{v:.4f}'
-    return str(v)
-
-
-def to_markdown(rows: list[tuple[str, dict]]) -> str:
-    keys, seen = [], set()
-    for _, m in rows:
-        for k in m:
-            if k not in seen:
-                seen.add(k)
-                keys.append(k)
-    if not keys:
-        return '_нет данных для сравнения_\n'
-
-    lines = [HEADER.rstrip(), '',
-             '| Метрика | ' + ' | '.join(n for n, _ in rows) + ' |',
-             '|---|' + '---:|' * len(rows)]
-    for k in keys:
-        cells = [fmt(m.get(k)) for _, m in rows]
-        lines.append(f'| {LABELS.get(k, k)} | ' + ' | '.join(cells) + ' |')
-    return '\n'.join(lines) + '\n'
+def to_records(rows: list[tuple[str, dict]]) -> dict:
+    """Сводит метрики в словарь имя прогона -> метрики."""
+    return {name: m for name, m in rows}
 
 
 def main() -> int:
@@ -237,7 +165,7 @@ def main() -> int:
     ap.add_argument('--segments', default=None,
                     help='JSON от check_segments.py: сколько сегментов в наших полётах')
     ap.add_argument('--csv', action='append', default=[], help='дополнительно: имя=путь к CSV')
-    ap.add_argument('--out', default=None, help='куда записать Markdown')
+    ap.add_argument('--out', default=None, help='куда записать JSON сводки')
     args = ap.parse_args()
 
     rows: list[tuple[str, dict]] = []
@@ -259,12 +187,13 @@ def main() -> int:
             continue
         rows.append((name, numeric_metrics(df)))
 
-    md = to_markdown(rows)
-    print(md)
+    out_json = to_records(rows)
+    print(json.dumps(out_json, ensure_ascii=False, indent=2))
     if args.out:
         out = Path(args.out)
         out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(md, encoding='utf-8')
+        out.write_text(json.dumps(out_json, ensure_ascii=False, indent=2) + '\n',
+                       encoding='utf-8')
         print(f'записано: {out}')
     return 0 if rows else 1
 
