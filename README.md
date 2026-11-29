@@ -47,8 +47,6 @@ git clone https://github.com/chickenbestlover/RNN-Time-series-Anomaly-Detection 
 python scripts/run_mydata_pipeline.py
 ```
 
-Порядок шагов - в разделе 11.1 отчёта 06.
-
 Отдельные прогоны:
 
 | Проект | Чем запускать |
@@ -74,14 +72,3 @@ ho_lln/        HO-LLN: код прогона и результаты в mydata_r
 carla_gnss/    CARLA: код, журналы прогонов и результаты в results_mine/
 mini_results/  итоги мини-прогона uav-gnss-triage (E0, E2, E5)
 ```
-
-Где чей код: четыре проекта запускаются из `scripts/`, свой код автора в
-репозиторий не входит.
-
-| Проект | Код прогона здесь | Результаты здесь | Код автора |
-|---|---|---|---|
-| HO-LLN | `ho_lln/*.py`, `scripts/run_mydata_ho_lln.py` | `ho_lln/mydata_run/results/` | клон `ho_lln/repo/`, в репозиторий не входит |
-| uav-gnss-triage | `scripts/uav_e6_*.py`, `scripts/uav_triage/` | `mini_results/`, `my_data/ulg/reports/uav_*` | клон `uav_gnss_triage/`, в репозиторий не входит |
-| RNN | `scripts/rnn_*.py` | `my_data/reports/rnn_mydata/` | клон `RNN-Time-series-Anomaly-Detection/`, в репозиторий не входит |
-| lightweight | `scripts/lightweight_*.py` | `my_data/reports/lightweight_mydata/` | клон `lightweight_privacy/`, в репозиторий не входит |
-| CARLA | `carla_gnss/scripts/` - наши обвязки, `carla_gnss/code/` - код автора | `carla_gnss/results_mine/` | `carla_gnss/code/`, MIT, см. `carla_gnss/LICENSE` |
